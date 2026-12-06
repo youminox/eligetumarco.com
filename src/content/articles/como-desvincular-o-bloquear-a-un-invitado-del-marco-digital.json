@@ -1,0 +1,134 @@
+{
+  "slug": "como-desvincular-o-bloquear-a-un-invitado-del-marco-digital",
+  "pillar": "solucion-de-problemas-wifi-y-apps",
+  "path": "/solucion-de-problemas-wifi-y-apps/como-desvincular-o-bloquear-a-un-invitado-del-marco-digital/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "desvincular bloquear invitado marco digital",
+  "title": "Cómo Desvincular o Bloquear a un Invitado en el Marco Digital de tus Padres",
+  "seoTitle": "Cómo Desvincular o Bloquear a un Invitado en el Marco Digital de tus Padres | eligetumarco.com",
+  "metaDescription": "Descubre cómo desvincular, eliminar o bloquear a un invitado en marcos Frameo y Aura para proteger la privacidad del álbum de tus padres.",
+  "excerpt": "Si un conocido envió fotos por error o quieres revocar el acceso a un antiguo invitado en el marco de tus padres, te explicamos cómo hacerlo en segundos.",
+  "quickAnswer": "Para bloquear a un invitado en **Frameo**, ve a **Ajustes > Administrar cuentas** en la pantalla del marco y pulsa el icono de papelera junto a su nombre. En **Aura**, puedes eliminar miembros al instante de forma remota desde la app en tu propio teléfono.",
+  "readingMinutes": 5,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: Smartphone app screen removing a connected guest user from a shared digital frame, warm natural daylight, authentic home details, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Pantalla de aplicación móvil eliminando a un usuario invitado de un marco digital compartido"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Compartir un marco entre hijos, nietos y tíos es una maravilla, pero a veces ocurre que alguien reenvía el código de invitación a quien no debía, o simplemente prefieres limitar quién puede publicar en el salón de tus padres. Como vimos en la guía sobre [cómo varios familiares pueden enviar fotos al mismo marco](/enviar-fotos-desde-el-celular-y-familia/como-varios-familiares-pueden-enviar-fotos-al-mismo-marco-digital/), los permisos se gestionan de forma distinta según la marca. Si además sospechas un problema de sincronización tras retirar permisos, revisa [qué hacer si el marco no conecta al Wi-Fi](/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/)."
+    },
+    {
+      "type": "h2",
+      "text": "Control de invitados: diferencia entre Frameo, Aura y Skylight"
+    },
+    {
+      "type": "table",
+      "caption": "Cómo se revoca el acceso de un remitente según el ecosistema",
+      "headers": [
+        "Plataforma",
+        "¿Se puede revocar a distancia?",
+        "Efecto sobre sus fotos ya enviadas"
+      ],
+      "rows": [
+        [
+          "**Aura (Carver / Mason)**",
+          "**Sí, desde la app**",
+          "Puedes elegir conservar o borrar sus fotos"
+        ],
+        [
+          "**Frameo**",
+          "Solo desde la **pantalla del marco**",
+          "Las fotos ya descargadas permanecen hasta borrarlas"
+        ],
+        [
+          "**Skylight Frame**",
+          "**Sí, vía web / app**",
+          "Bloquea su email de la lista blanca; fotos previas quedan"
+        ],
+        [
+          "**Nixplay**",
+          "**Sí, desde la app / web**",
+          "Revoca acceso a la lista de reproducción compartida"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Pasos para revocar acceso y regenerar códigos de seguridad"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Los códigos de Frameo caducan en 12 horas",
+      "text": "Si te preocupa que alguien conserve un código antiguo de **Frameo**, quédate tranquilo: cada código de emparejamiento expira automáticamente a las **12 horas** de generarse."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Localiza la lista de miembros conectados",
+          "text": "En **Aura**, abre la app > Ajustes del marco > Miembros. En **Frameo**, pide a tus padres que toquen Ajustes > **Administrar cuentas**."
+        },
+        {
+          "name": "Elimina al usuario concreto",
+          "text": "Pulsa sobre el nombre o el icono de eliminar junto al invitado que deseas desconectar y confirma la acción."
+        },
+        {
+          "name": "Borra las fotos previas si es necesario",
+          "text": "En Frameo, entra a **Gestionar fotos** para eliminar manualmente las imágenes que esa persona hubiera subido antes."
+        },
+        {
+          "name": "Desactiva temporalmente nuevos códigos",
+          "text": "En **Aura**, desmarca la opción de permitir que otros miembros inviten a terceros sin tu aprobación como administrador."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Buenas prácticas de privacidad para marcos familiares"
+    },
+    {
+      "type": "p",
+      "text": "Establecer quién administra el marco evita malentendidos familiares. En hogares con personas mayores, lo más cómodo es que un solo hijo actúe como administrador principal y apruebe las invitaciones nuevas desde el móvil, algo que **Aura** y **Nixplay** resuelven muy bien sin tocar el marco físico."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Revisa la lista cada año**: limpia cuentas duplicadas de familiares que cambiaron de teléfono.",
+        "**Usa nombres claros**: pide a cada familiar que ponga su nombre real en el perfil de la app para identificarlo fácil.",
+        "**En Skylight usa lista blanca**: activa el filtro de remitentes aprobados para evitar spam por correo."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "¿Buscas un marco donde puedas administrar invitados a distancia desde tu teléfono? Consulta al Asesor IA de eligetumarco.com o compara modelos Aura y Frameo en Amazon en esta página."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿El invitado recibe una notificación si lo elimino de Frameo?",
+      "a": "Frameo no envía una alerta invasiva, pero cuando esa persona intente enviarte una foto nueva verá que el marco ya no aparece disponible en su lista de destinatarios."
+    },
+    {
+      "q": "¿Si bloqueo a alguien, puede seguir viendo las fotos del marco desde su celular?",
+      "a": "En Frameo nadie puede ver las fotos del marco desde la app (solo enviar). En Aura, al eliminarlo como miembro pierde acceso inmediato al álbum compartido."
+    },
+    {
+      "q": "¿Cómo evito que un hermano invite a amigos sin permiso?",
+      "a": "En la app de Aura puedes restringir quién tiene rol de administrador; en Frameo, los códigos solo pueden generarse tocando físicamente la pantalla del marco."
+    }
+  ],
+  "related": [
+    "/enviar-fotos-desde-el-celular-y-familia/como-varios-familiares-pueden-enviar-fotos-al-mismo-marco-digital/",
+    "/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/",
+    "/solucion-de-problemas-wifi-y-apps/como-actualizar-el-firmware-y-software-del-marco-por-wifi-paso-a-paso-en-menos-de-3-minutos/",
+    "/solucion-de-problemas-wifi-y-apps/como-ayudar-a-tus-abuelos-por-videollamada-a-reconectar-el-marco-en-casa-de-abuelos-mayores/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/como-desvincular-o-bloquear-a-un-invitado-del-marco-digital.webp"
+}

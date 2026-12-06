@@ -136,7 +136,6 @@ export default function AmazonAffiliateBox({
               🇪🇸 Amazon.es
             </button>
           </div>
-        </div>
 
         <div className="mt-5 grid items-center gap-6 lg:grid-cols-[1.35fr_1fr]">
           <div>
@@ -265,6 +264,15 @@ export default function AmazonAffiliateBox({
           </div>
         </div>
 
+        <div className="mt-5 grid gap-4 sm:grid-cols-2">
+          {contenders.map((prod, idx) => {
+            const url = buildAmazonUrl(prod, region);
+            return (
+              <div
+                key={prod.id}
+                className="flex flex-col justify-between rounded-2xl border border-white/15 bg-white/5 p-5 backdrop-blur"
+              >
+                <div>
                   <h3 className="mt-3 font-display text-lg font-extrabold text-white leading-snug">
                     {prod.title}
                   </h3>
@@ -370,6 +378,16 @@ export default function AmazonAffiliateBox({
           </div>
         </div>
 
+        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+          <div className="flex items-start gap-3">
+            <CategoryIcon type={primaryProduct.categoryType} />
+            <div>
+              <h3 className="font-display text-base sm:text-lg font-extrabold text-fxink leading-snug">
+                {primaryProduct.title}
+              </h3>
+              <p className="mt-1 text-xs sm:text-sm text-[var(--muted)] leading-relaxed">
+                {primaryProduct.subtitle}
+              </p>
             </div>
           </div>
 
@@ -433,6 +451,18 @@ export default function AmazonAffiliateBox({
           </div>
         </div>
 
+        <div className="space-y-3">
+          {products.slice(0, 3).map((prod, idx) => {
+            const url = buildAmazonUrl(prod, region);
+            return (
+              <div
+                key={prod.id + idx}
+                className="rounded-xl border border-amber-200/80 bg-white p-3.5 shadow-2xs"
+              >
+                <p className="text-[11px] font-bold text-amber-800">{prod.badge}</p>
+                <p className="mt-1 font-display text-xs font-extrabold text-fxink leading-snug">
+                  {prod.title}
+                </p>
                 <a
                   href={url}
                   target="_blank"
@@ -583,7 +613,7 @@ export default function AmazonAffiliateBox({
                 </ul>
               </div>
 
-
+              <div className="mt-5">
                 <a
                   href={url}
                   target="_blank"

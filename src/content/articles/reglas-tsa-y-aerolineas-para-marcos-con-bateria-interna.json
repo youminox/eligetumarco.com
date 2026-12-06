@@ -1,0 +1,133 @@
+{
+  "slug": "reglas-tsa-y-aerolineas-para-marcos-con-bateria-interna",
+  "pillar": "envios-internacionales-y-viajes",
+  "path": "/envios-internacionales-y-viajes/reglas-tsa-y-aerolineas-para-marcos-con-bateria-interna/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "reglas tsa aerolineas marcos bateria interna",
+  "title": "Reglas de Aerolíneas y TSA para Viajar con Marcos Digitales que Tienen Batería",
+  "seoTitle": "Reglas de Aerolíneas y TSA para Viajar con Marcos Digitales que Tienen Batería | eligetumarco.com",
+  "metaDescription": "Normativa TSA y aerolíneas para viajar con marcos digitales que tienen batería interna de litio. Qué va en cabina y qué está prohibido facturar.",
+  "excerpt": "Todo sobre las reglas de la TSA, IATA y aerolíneas para transportar marcos digitales inalámbricos con batería de litio en vuelos nacionales e internacionales.",
+  "quickAnswer": "Si tu marco digital incluye **batería interna recargable de iones de litio** (como modelos portátiles sin cable), la normativa TSA e IATA exige llevarlo **obligatoriamente en el equipaje de mano (cabina)**. Su capacidad habitual (15 a 30 Wh) está muy por debajo del límite de 100 Wh permitido sin permiso especial.",
+  "readingMinutes": 5,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: Airport security tray and carry-on bag holding a cordless battery-powered digital photo frame, warm natural daylight, authentic home details, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Bandeja de seguridad aeroportuaria y equipaje de mano con un marco digital inalámbrico con batería interna"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "La mayoría de marcos digitales populares (Aura, Skylight, Frameo estándar) no llevan batería y funcionan enchufados, por lo que no tienen restricciones de litio. Sin embargo, existen marcos portátiles con batería integrada ideales para moverlos por la casa. Si vas a viajar en avión con uno de ellos —además de tener claras las [reglas de almacenamiento y carga](/almacenamiento-nube-microsd-y-privacidad/cuantas-fotos-caben-en-16gb-32gb-y-64gb-en-un-marco-digital/)—, es vital cumplir las normas de seguridad aérea para que no te lo retiren."
+    },
+    {
+      "type": "h2",
+      "text": "Límites de batería de litio según TSA e IATA"
+    },
+    {
+      "type": "table",
+      "caption": "Normativa aérea para marcos digitales con y sin batería",
+      "headers": [
+        "Tipo de marco",
+        "Equipaje de mano (Cabina)",
+        "Equipaje facturado (Bodega)",
+        "Límite energético"
+      ],
+      "rows": [
+        [
+          "Marco sin batería (Aura, Frameo estándar)",
+          "Permitido",
+          "Permitido (riesgo de golpe)",
+          "Sin límite de litio"
+        ],
+        [
+          "Marco con batería (3,000–5,000 mAh)",
+          "Permitido (Obligatorio aquí)",
+          "Prohibido por seguridad",
+          "~11 a 19 Wh (límite es 100 Wh)"
+        ],
+        [
+          "Marco grande 15\" con batería (10,000 mAh)",
+          "Permitido",
+          "Prohibido por seguridad",
+          "~37 Wh (dentro de límite 100 Wh)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo evitar que el marco se encienda solo dentro de la maleta"
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "Apagado completo antes de embarcar",
+      "text": "Un marco con batería interna en modo reposo puede encenderse y calentarse dentro de una maleta cerrada si algo presiona el botón lateral. Apágalo por completo manteniendo pulsado el botón de encendido hasta seleccionar 'Apagar' antes de pasar el control."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Comprueba si tu marco tiene batería",
+          "text": "Si el marco permanece encendido al desenchufar el cable, tiene batería de litio y debe ir contigo en cabina."
+        },
+        {
+          "name": "Verifica los Wh en la etiqueta trasera",
+          "text": "Casi todos rondan entre 11 Wh y 40 Wh, muy lejos del tope de 100 Wh de la TSA/FAA y aerolíneas europeas o latinoamericanas."
+        },
+        {
+          "name": "Deja la batería entre el 30% y el 50% de carga",
+          "text": "Es el nivel más seguro y estable para viajar en avión y te permite encenderlo si un agente lo solicita."
+        },
+        {
+          "name": "No factures el marco en la puerta de embarque",
+          "text": "Si te piden entregar tu maleta carry-on por falta de espacio arriba, saca el marco antes y llévalo contigo bajo el asiento."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Qué pasa si también llevas un Power Bank para el marco"
+    },
+    {
+      "type": "p",
+      "text": "Algunas familias optan por comprar un marco sin batería (como un Frameo USB-C) y llevar una batería externa (Power Bank) para usarla en sitios sin enchufe. Recuerda que las baterías externas también están estrictamente prohibidas en el equipaje facturado y deben viajar en cabina protegidas contra cortocircuitos. Si estás preparando el regalo antes de volar, revisa nuestra guía de [preconfiguración a distancia](/configuracion-facil-y-regalo-a-distancia/como-preconfigurar-un-marco-digital-wifi-para-regalar-a-distancia/) para dejarlo todo listo."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Los marcos sin batería interna no tienen restricciones de litio, pero igual es mejor llevarlos en cabina por fragilidad.",
+        "Cualquier batería de hasta 100 Wh (aprox. 27,000 mAh a 3.7V) pasa sin autorización previa.",
+        "Protege el botón físico de encendido con cartón o funda rígida para que no se pulse en el trayecto."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Consulta modelos ligeros sin batería (más seguros para envíos y vuelos) en las tarjetas de Amazon de esta página, o pregunta al Asesor IA."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Cómo sé si un marco digital Aura o Skylight tiene batería?",
+      "a": "Los marcos Aura (Carver, Mason, Walden) y Skylight Frame no tienen batería interna; funcionan únicamente enchufados a la corriente, por lo que no tienen restricciones de litio."
+    },
+    {
+      "q": "¿Me pueden quitar un marco con batería en el aeropuerto?",
+      "a": "No, siempre que lo lleves en tu equipaje de mano y su batería sea menor a 100 Wh (todos los marcos portátiles comerciales están muy por debajo de ese límite)."
+    },
+    {
+      "q": "¿Puedo encender el marco durante el vuelo para ordenar fotos?",
+      "a": "Sí, una vez superado el despegue puedes usarlo en modo avión o sin Wi-Fi si ya tiene fotos precargadas en memoria."
+    }
+  ],
+  "related": [
+    "/almacenamiento-nube-microsd-y-privacidad/cuantas-fotos-caben-en-16gb-32gb-y-64gb-en-un-marco-digital/",
+    "/configuracion-facil-y-regalo-a-distancia/como-preconfigurar-un-marco-digital-wifi-para-regalar-a-distancia/",
+    "/envios-internacionales-y-viajes/como-llevar-un-marco-digital-en-equipaje-de-mano-en-avion/",
+    "/envios-internacionales-y-viajes/como-usar-power-bank-con-marco-digital-usb-c-en-apagones/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/reglas-tsa-y-aerolineas-para-marcos-con-bateria-interna.webp"
+}

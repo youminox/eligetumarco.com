@@ -482,6 +482,14 @@ export default function EligeTuMarcoChatWidget() {
                 {m.role === "assistant" &&
                   m.recommendedProducts &&
                   m.recommendedProducts.length > 0 && (
+                    <div className="space-y-2 pl-1">
+                      {m.recommendedProducts.map((prod) => {
+                        const prodUrl = region === "ES" ? prod.urlES : prod.urlUS;
+                        return (
+                          <div
+                            key={prod.id}
+                            className="rounded-2xl border border-[#E7DFD3] bg-white p-3 shadow-sm"
+                          >
                             <p className="mt-1 font-display text-xs font-extrabold text-slate-900 leading-snug">
                               {prod.title}
                             </p>

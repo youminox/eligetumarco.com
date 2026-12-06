@@ -1,0 +1,129 @@
+{
+  "slug": "devoluciones-internacionales-de-amazon-si-el-marco-llega-danado",
+  "pillar": "envios-internacionales-y-viajes",
+  "path": "/envios-internacionales-y-viajes/devoluciones-internacionales-de-amazon-si-el-marco-llega-danado/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "devoluciones internacionales amazon marco danado",
+  "title": "Qué Hacer si un Marco Comprado en Amazon EE. UU. Llega Dañado al Extranjero",
+  "seoTitle": "Qué Hacer si un Marco Comprado en Amazon EE. UU. Llega Dañado al Extranjero | eligetumarco.com",
+  "metaDescription": "Cómo gestionar un reembolso o reemplazo en Amazon EE. UU. si tu marco digital llega con la pantalla rota o defectuoso fuera de Estados Unidos.",
+  "excerpt": "Pasos claros para reclamar un reembolso o reemplazo en Amazon EE. UU. cuando un marco digital llega dañado al extranjero o vía courier.",
+  "quickAnswer": "Si compraste con **envío directo internacional de AmazonGlobal**, Amazon cubre la etiqueta de devolución o reembolsa el importe si el marco llega roto. En cambio, si usaste un **casillero o freight forwarder en Miami**, la responsabilidad de Amazon termina al entregar en Miami: por eso debes **revisar y encender el marco antes de reenviarlo**, o usar el seguro del courier si se dañó en el tramo aéreo.",
+  "readingMinutes": 6,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: Opened shipping box inspecting an intact digital frame screen on a table, warm natural daylight, authentic home details, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Caja de envío abierta sobre una mesa mientras se inspecciona la pantalla de un marco digital nuevo"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Comprar electrónica para enviarla fuera de Estados Unidos siempre conlleva una duda legítima: ¿qué pasa si la pantalla llega estrellada o el marco no enciende? La respuesta depende por completo de cómo viajó el paquete. No es lo mismo usar el envío internacional directo de Amazon que contratar un casillero privado en Florida. Si estás evaluando modelos, revisa primero nuestra guía de [mejores marcos digitales Wi-Fi](/marcos-para-padres-y-abuelos/mejores-marcos-digitales-wifi-para-padres-y-abuelos-amazon/) y ten a mano nuestro checklist de [qué hacer si el marco no conecta al Wi-Fi](/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/) antes de asumir un fallo de fábrica."
+    },
+    {
+      "type": "h2",
+      "text": "Cómo responde Amazon según el método de envío"
+    },
+    {
+      "type": "table",
+      "caption": "Cobertura de devolución ante daño físico o fallo inicial",
+      "headers": [
+        "Método de entrega",
+        "Quién cubre el daño",
+        "Ventana de reclamo",
+        "Qué te pedirán"
+      ],
+      "rows": [
+        [
+          "AmazonGlobal (envío directo a tu país)",
+          "Amazon cubre retorno o reembolso",
+          "30 días desde recepción",
+          "Fotos del daño y etiqueta prepagada DHL/UPS"
+        ],
+        [
+          "Courier / Casillero en Miami",
+          "Amazon solo hasta Miami; luego tu courier",
+          "30 días desde entrega en Miami",
+          "Declaración de valor y fotos al abrir en destino"
+        ],
+        [
+          "Llevado en maleta por familiar",
+          "Garantía estándar dentro de EE. UU.",
+          "30 días desde entrega en EE. UU.",
+          "Retorno desde dirección en EE. UU. (UPS/Whole Foods)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "La regla de oro si usas casillero o familiar viajero"
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "Prueba el marco antes de que salga de EE. UU.",
+      "text": "Si un amigo o familiar recibe el marco en Estados Unidos para llevártelo, pídele que abra la caja, lo enchufe 2 minutos y verifique que la pantalla IPS no tenga grietas ni píxeles muertos. Devolverlo dentro de EE. UU. es gratis y toma un día."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Graba un video continuo al abrir la caja",
+          "text": "Si recibes el marco en el extranjero vía courier, graba el desempaquetado mostrando la guía aérea y el estado de la pantalla en el primer encendido. Es tu mejor prueba ante el seguro."
+        },
+        {
+          "name": "Contacta primero al soporte de la marca si es un fallo de software",
+          "text": "Si la pantalla está intacta pero no pasa del logo o no conecta al Wi-Fi, marcas como Aura o Skylight suelen ofrecer soporte técnico remoto y reemplazos bajo garantía sin pasar por Amazon."
+        },
+        {
+          "name": "Inicia la devolución dentro de los 30 días",
+          "text": "Desde 'Your Orders' en Amazon selecciona 'Item arrived damaged' y habla por chat con soporte si estás fuera de EE. UU. para evaluar opciones de reembolso parcial o retorno."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo evitar que el marco sufra golpes en el trayecto"
+    },
+    {
+      "type": "p",
+      "text": "La mayoría de las roturas ocurren porque los couriers reempacan varias compras juntas en bolsas plásticas sin protección. Solicita siempre a tu casillero que **conserve la caja original de cartón de Amazon** o pague el servicio de reempaque con burbuja para artículos frágiles. Consulta más consejos de logística en [Envíos Internacionales y Viajes](/envios-internacionales-y-viajes/)."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Asegura tu paquete con el courier si el valor del marco supera los $100 USD.",
+        "No tires la caja ni las espumas internas hasta haber probado el marco durante al menos una semana.",
+        "Si vives en España, compra en Amazon.es para disfrutar de devolución local gratuita sin envíos transatlánticos."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Revisa modelos con empaque robusto y buen soporte postventa en las tarjetas de Amazon de esta página o consulta al Asesor IA."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Amazon paga el envío de vuelta desde Latinoamérica si usé un casillero en Miami?",
+      "a": "No. Por política de Amazon, cuando usas un freight forwarder, la cobertura de envío de retorno solo cubre desde la dirección en Estados Unidos donde fue entregado originalmente."
+    },
+    {
+      "q": "¿Qué hago si la pantalla no está rota pero el marco se queda congelado?",
+      "a": "Realiza un reinicio completo desconectándolo 30 segundos y contacta al soporte oficial del fabricante (Aura, Frameo o Skylight) antes de iniciar un retorno costoso."
+    },
+    {
+      "q": "¿Cuántos días tengo para reclamar un marco dañado en Amazon?",
+      "a": "El plazo estándar de devolución en Amazon Estados Unidos es de 30 días naturales a partir de la fecha de entrega registrada."
+    }
+  ],
+  "related": [
+    "/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/",
+    "/marcos-para-padres-y-abuelos/mejores-marcos-digitales-wifi-para-padres-y-abuelos-amazon/",
+    "/envios-internacionales-y-viajes/como-evitar-que-la-aduana-abra-el-marco-preconfigurado-de-regalo/",
+    "/envios-internacionales-y-viajes/comprar-en-amazon-usa-con-tarjeta-internacional-para-familia/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/devoluciones-internacionales-de-amazon-si-el-marco-llega-danado.webp"
+}

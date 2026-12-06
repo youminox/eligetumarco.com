@@ -162,6 +162,18 @@ const PILLAR_SCENE_POOLS: Record<string, string[]> = {
     "home-abuelos-lejos",
     "og-default",
   ],
+  "marcos-para-cuidado-y-accesibilidad": [
+    "cat-marcos-para-cuidado-y-accesibilidad",
+    "cat-marcos-para-padres-y-abuelos",
+    "home-abuelos-lejos",
+    "home-preconfiguracion-regalo",
+  ],
+  "envios-internacionales-y-viajes": [
+    "cat-envios-internacionales-y-viajes",
+    "home-preconfiguracion-regalo",
+    "home-varios-familiares",
+    "home-hero-marcos",
+  ],
 };
 
 function resolveArticleImage(a: Article): string {

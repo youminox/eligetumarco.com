@@ -1,0 +1,135 @@
+{
+  "slug": "como-enviar-fotos-desde-una-computadora-pc-o-mac-sin-celular",
+  "pillar": "enviar-fotos-desde-el-celular-y-familia",
+  "path": "/enviar-fotos-desde-el-celular-y-familia/como-enviar-fotos-desde-una-computadora-pc-o-mac-sin-celular/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "enviar fotos computadora pc mac sin celular",
+  "title": "Cómo Enviar Fotos al Marco Digital desde una Computadora PC o Mac sin Usar Celular",
+  "seoTitle": "Cómo Enviar Fotos al Marco Digital desde una Computadora PC o Mac sin Usar Celular | eligetumarco.com",
+  "metaDescription": "Cómo subir fotos desde tu ordenador Windows o Mac a un marco digital Aura, Skylight, Nixplay o Frameo sin depender del teléfono móvil ni apps.",
+  "excerpt": "Guía paso a paso para enviar carpetas enteras de fotos desde una computadora PC o Mac a tu marco digital usando portales web, correo o tarjeta SD.",
+  "quickAnswer": "Sí puedes enviar fotos desde una **PC o Mac sin usar el celular**: **Aura** ofrece subida directa desde su portal web (`app.auraframes.com`), **Skylight** y **Pix‑Star** reciben fotos adjuntas por **correo electrónico** desde Outlook o Gmail, **Nixplay** dispone de aplicación web en el navegador y **Frameo** acepta carga masiva mediante **tarjeta MicroSD o cable USB**.",
+  "readingMinutes": 6,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: Person sitting at a MacBook uploading curated family folders directly to a digital frame web portal, warm natural daylight, authentic home details, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Persona en una MacBook subiendo carpetas de fotos familiares directamente al portal web de un marco digital"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Muchas personas guardan sus mejores archivos familiares —viajes antiguos, fotos escaneadas o sesiones de cámara— en el disco duro de su computadora Windows o Mac, no en el teléfono. Pasar cientos de archivos al celular solo para reenviarlos resulta tedioso. Por suerte, ecosistemas como [Skylight Frame por email](/resenas-marcos-digitales-wifi/skylight-frame-10-pulgadas-envio-por-email-resena/) o los portales web de Aura y Nixplay permiten subir carpetas completas desde el ordenador, complementando nuestra guía sobre [cómo varios familiares pueden enviar fotos al mismo marco digital](/enviar-fotos-desde-el-celular-y-familia/como-varios-familiares-pueden-enviar-fotos-al-mismo-marco-digital/)."
+    },
+    {
+      "type": "h2",
+      "text": "Métodos disponibles según la marca de tu marco digital"
+    },
+    {
+      "type": "table",
+      "caption": "Cómo enviar fotos desde Windows o Mac sin usar la app móvil",
+      "headers": [
+        "Marca / Sistema",
+        "Método desde PC o Mac",
+        "¿Permite subir muchas a la vez?",
+        "Requiere app móvil inicial"
+      ],
+      "rows": [
+        [
+          "Aura Frames",
+          "Portal web app.auraframes.com",
+          "Sí, arrastrando decenas de fotos",
+          "Solo para la primera vinculación"
+        ],
+        [
+          "Skylight Frame",
+          "Adjuntar en email (@ourskylight.com)",
+          "Sí, hasta ~20 MB por correo",
+          "No, puedes usar solo email y web"
+        ],
+        [
+          "Nixplay",
+          "Portal web app.nixplay.com",
+          "Sí, por listas de reproducción",
+          "Opcional tras crear cuenta"
+        ],
+        [
+          "Frameo",
+          "Tarjeta MicroSD / USB-C desde PC",
+          "Sí, cientos de fotos de golpe",
+          "Solo si envías por Wi‑Fi sin tarjeta"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Paso a paso para subir carpetas desde el navegador o tarjeta"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Organiza por lotes de 20 a 30 fotos",
+      "text": "Si vas a subir 300 fotos desde tu computadora por navegador o correo, hazlo en tandas de 20 o 30 archivos para evitar cortes de conexión y comprobar que todas conservan su fecha y nitidez."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Revisa el formato de archivo en tu Mac o PC",
+          "text": "Asegúrate de que las fotos estén en **JPG o PNG**. Si exportaste desde Apple Photos en Mac, evita el formato HEIC si vas a usar correo electrónico o MicroSD en Frameo."
+        },
+        {
+          "name": "Elige el canal según tu marco",
+          "text": "En Aura o Nixplay inicia sesión en su web oficial y arrastra las imágenes a tu marco; en Skylight redáctalas como adjunto de correo; en Frameo cópialas a una MicroSD (máx. 32 GB FAT32 en muchos modelos)."
+        },
+        {
+          "name": "Comprueba la orientación antes de terminar",
+          "text": "Las fotos antiguas escaneadas a veces quedan giradas 90 grados; rótalas en el visor de Windows o Vista Previa de Mac antes de enviarlas."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Qué marco elegir si casi siempre trabajas desde computadora"
+    },
+    {
+      "type": "p",
+      "text": "Si tu ordenador es el centro de archivo familiar y prefieres no depender de la pantalla pequeña del móvil, un **Aura** (por su subida web ilimitada y gratuita) o un **Skylight** (por la sencillez universal del correo electrónico) son las opciones más cómodas. Revisa las tarjetas de Amazon en esta página o explora [más guías de envío familiar](/enviar-fotos-desde-el-celular-y-familia/)."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Cuidado con el peso RAW:** si tienes fotos de cámara profesional en RAW (.CR2, .NEF, .ARW), expórtalas primero a JPG de calidad 85‑90 %.",
+        "**Usa nombres de archivo limpios:** evita caracteres especiales si vas a cargar fotos por tarjeta MicroSD en un marco Frameo.",
+        "**Carpetas de respaldo:** guarda en tu PC una carpeta «Ya enviadas al marco» para no repetir envíos meses después."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compara los marcos compatibles con subida web y correo en nuestras tarjetas de Amazon, o pídele recomendación directa a nuestro Asesor IA."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo enviar fotos a un marco Frameo desde mi PC sin tarjeta SD?",
+      "a": "Frameo no tiene un portal web oficial gratuito para subir fotos desde el navegador; sin celular, la vía directa en PC/Mac es copiar las fotos a una tarjeta MicroSD (o memoria USB según el modelo) e importarla en el marco."
+    },
+    {
+      "q": "¿Cuántas fotos puedo adjuntar en un solo correo a Skylight?",
+      "a": "Depende del límite de tu proveedor de correo (en Gmail son 25 MB por mensaje), lo que equivale normalmente a entre 5 y 12 fotos JPG estándar por envío."
+    },
+    {
+      "q": "¿La subida web de Aura tiene algún coste adicional?",
+      "a": "No, el acceso al portal web de Aura y su almacenamiento en la nube siguen siendo gratuitos ($0/mes) para los propietarios del marco."
+    }
+  ],
+  "related": [
+    "/resenas-marcos-digitales-wifi/skylight-frame-10-pulgadas-envio-por-email-resena/",
+    "/enviar-fotos-desde-el-celular-y-familia/como-varios-familiares-pueden-enviar-fotos-al-mismo-marco-digital/",
+    "/enviar-fotos-desde-el-celular-y-familia/administrar-multiples-marcos-padres-suegros-tios-desde-una-app/",
+    "/enviar-fotos-desde-el-celular-y-familia/automatizar-envio-de-fotos-con-atajos-de-siri-en-iphone/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/como-enviar-fotos-desde-una-computadora-pc-o-mac-sin-celular.webp"
+}

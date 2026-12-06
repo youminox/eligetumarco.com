@@ -1,0 +1,134 @@
+{
+  "slug": "como-filtrar-redes-invitadas-y-aislamiento-ap-en-casas",
+  "pillar": "solucion-de-problemas-wifi-y-apps",
+  "path": "/solucion-de-problemas-wifi-y-apps/como-filtrar-redes-invitadas-y-aislamiento-ap-en-casas/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "aislamiento ap red invitados marco wifi",
+  "title": "Por Qué el Celular No Encuentra el Marco en el Mismo Wi‑Fi (AP Isolation y Red Invitados)",
+  "seoTitle": "Por Qué el Celular No Encuentra el Marco en el Mismo Wi‑Fi (AP Isolation y Red Invitados) | eligetumarco.com",
+  "metaDescription": "Descubre por qué el aislamiento AP (AP Isolation) o conectar el marco a una red Wi-Fi de invitados impide que tu celular lo encuentre en casa.",
+  "excerpt": "El marco y tu móvil están conectados al Wi-Fi de casa, pero la app no logra detectarlo. Revisa si están en la red de invitados o con AP Isolation activo.",
+  "quickAnswer": "Si tu celular no detecta el marco estando en la misma casa, verifica que ninguno de los dos esté en la **red Wi‑Fi de Invitados** y desactiva el **Aislamiento de cliente (AP Isolation)** en el router. Esta función bloquea la comunicación directa entre dispositivos de la misma red.",
+  "readingMinutes": 5,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: Smartphone and digital frame connected on the main home SSID rather than guest Wi-Fi, warm natural daylight, authentic home details, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Teléfono y marco digital conectados al mismo SSID principal en lugar de la red de invitados"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Configuras el marco en casa de tus padres usando la red principal, o te conectas a la red «Casa_Invitados» para no pedir la clave larga, y de repente la aplicación de **Aura** o **Nixplay** dice que no encuentra el dispositivo cercano. Aunque ambos tengan internet, los routers modernos aíslan por seguridad la red de invitados (y a veces activan **AP Isolation**), impidiendo que dos equipos se vean entre sí. Si ya revisaste [qué hacer si el marco no conecta al Wi-Fi](/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/) y cómo [varios familiares envían fotos al mismo marco](/enviar-fotos-desde-el-celular-y-familia/como-varios-familiares-pueden-enviar-fotos-al-mismo-marco-digital/), aquí tienes cómo resolver el bloqueo local."
+    },
+    {
+      "type": "h2",
+      "text": "Diferencia entre red principal, red de invitados y AP Isolation"
+    },
+    {
+      "type": "table",
+      "caption": "Impacto de las políticas de aislamiento del router en marcos Wi‑Fi",
+      "headers": [
+        "Configuración de red",
+        "Comportamiento del marco",
+        "Solución"
+      ],
+      "rows": [
+        [
+          "**Red Wi‑Fi de Invitados**",
+          "Aísla clientes; falla emparejamiento local o mDNS",
+          "Conectar marco y móvil al **SSID principal**"
+        ],
+        [
+          "**AP / Client Isolation activo**",
+          "El móvil no descubre el marco por Bluetooth/LAN",
+          "Desactivar *AP Isolation* en ajustes Wi‑Fi del router"
+        ],
+        [
+          "**VPN activa en el teléfono**",
+          "La app busca el marco fuera de la red local",
+          "Pausar VPN durante la configuración inicial"
+        ],
+        [
+          "**Modo Mesh con nodos separados**",
+          "Móvil en 5 GHz y marco en 2.4 GHz aislados",
+          "Asegurar que no haya doble NAT entre nodos"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo comprobar y corregir el aislamiento en 4 pasos"
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "Ojo con los repetidores Wi‑Fi mal configurados",
+      "text": "Si tus padres usan un extensor Wi‑Fi antiguo con un nombre distinto (`Casa_EXT`), a veces crea una subred separada. Asegúrate de conectar el teléfono temporalmente al mismo punto de acceso que el marco al configurarlo."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Comprueba el nombre exacto del SSID",
+          "text": "Verifica en Ajustes del teléfono y del marco que ambos estén en la red principal (no en `_Guest` o `_Invitados`)."
+        },
+        {
+          "name": "Pausa cualquier VPN en tu móvil",
+          "text": "Apps como NordVPN, Proton o iCloud Private Relay pueden interferir con el descubrimiento local; desactívalas 5 minutos al emparejar."
+        },
+        {
+          "name": "Desactiva AP Isolation en el router",
+          "text": "En el panel del router (`192.168.1.1`), busca en *Wireless / Avanzado* la casilla **AP Isolation** o **Aislamiento de clientes** y déjala desmarcada."
+        },
+        {
+          "name": "Prueba a enviar una foto usando datos móviles",
+          "text": "Una vez emparejado, desconecta tu móvil del Wi‑Fi y envía una foto por 4G/5G: si llega al marco, la nube ya funciona sin depender de la red local."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Por qué Frameo casi nunca sufre este problema"
+    },
+    {
+      "type": "p",
+      "text": "A diferencia de configuraciones basadas en descubrimiento mDNS local, **Frameo** vincula el teléfono mediante un código numérico de 10 dígitos a través de internet, por lo que no necesita que tu celular y el marco compartan la misma red física. Aun así, evitar la red de invitados siempre mejora la estabilidad."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**En residencias de mayores**: muchas redes comunitarias tienen AP Isolation fijo; en esos casos **Frameo** o **Skylight** por email funcionan mejor.",
+        "**Activa Bluetooth en el móvil**: marcos como **Aura** usan Bluetooth LE en el primer minuto para pasar la clave Wi‑Fi al marco.",
+        "**Concede permisos de «Red local» en iOS**: si iPhone pregunta «¿Permitir buscar dispositivos en red local?», pulsa **Permitir**."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "¿Tu familia vive en una residencia o casa con red compartida compleja? Consulta al Asesor IA de eligetumarco.com o compara modelos fáciles de vincular en Amazon en esta página."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Es seguro desactivar AP Isolation en la red principal de casa de mis padres?",
+      "a": "Sí. En la red doméstica privada es lo normal (necesario para usar impresoras Wi‑Fi, Chromecast o marcos digitales). El aislamiento solo suele usarse en redes de invitados o cafeterías."
+    },
+    {
+      "q": "¿Puedo conectar el marco a una red Wi‑Fi de hotel o residencia que pide aceptar términos en navegador?",
+      "a": "Los marcos sin navegador web integrado (como Aura) no pueden pulsar «Aceptar» en portales cautivos; necesitarás un router de viaje o compartir datos desde un móvil."
+    },
+    {
+      "q": "¿Por qué iPhone me pide permiso de Red Local para la app del marco?",
+      "a": "iOS bloquea por privacidad que las apps busquen dispositivos en tu Wi‑Fi a menos que aceptes ese permiso explícitamente."
+    }
+  ],
+  "related": [
+    "/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/",
+    "/enviar-fotos-desde-el-celular-y-familia/como-varios-familiares-pueden-enviar-fotos-al-mismo-marco-digital/",
+    "/solucion-de-problemas-wifi-y-apps/como-actualizar-el-firmware-y-software-del-marco-por-wifi-paso-a-paso-en-menos-de-3-minutos/",
+    "/solucion-de-problemas-wifi-y-apps/como-ayudar-a-tus-abuelos-por-videollamada-a-reconectar-el-marco-en-casa-de-abuelos-mayores/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/como-filtrar-redes-invitadas-y-aislamiento-ap-en-casas.webp"
+}

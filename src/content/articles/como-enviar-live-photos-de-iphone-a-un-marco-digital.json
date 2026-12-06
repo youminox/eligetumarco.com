@@ -1,0 +1,129 @@
+{
+  "slug": "como-enviar-live-photos-de-iphone-a-un-marco-digital",
+  "pillar": "enviar-fotos-desde-el-celular-y-familia",
+  "path": "/enviar-fotos-desde-el-celular-y-familia/como-enviar-live-photos-de-iphone-a-un-marco-digital/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "enviar live photos iphone marco digital",
+  "title": "Live Photos de iPhone en Marcos Digitales: Cómo Enviarlas como Foto o Mini Video",
+  "seoTitle": "Live Photos de iPhone en Marcos Digitales: Cómo Enviarlas como Foto o Mini Video | eligetumarco.com",
+  "metaDescription": "Cómo se comportan las Live Photos de iPhone en marcos digitales Aura, Frameo y Skylight, y cómo elegir el fotograma clave o mandarlas con movimiento.",
+  "excerpt": "Descubre cómo enviar Live Photos de iPhone a un marco digital Wi-Fi: qué marcas reproducen el movimiento y cómo elegir la mejor toma fija.",
+  "quickAnswer": "Por defecto, la mayoría de los marcos digitales (como **Frameo y Skylight**) muestran las **Live Photos de iPhone como una fotografía fija** usando el fotograma clave. En cambio, **Aura** permite reproducir el **mini video con movimiento** (o desactivar el movimiento si prefieres imagen fija). Antes de enviar una Live Photo donde alguien parpadeó, cambia la 'Foto clave' directamente en la app Fotos de tu iPhone.",
+  "readingMinutes": 5,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: iPhone screen selecting the key frame of a Live Photo to send to a Wi-Fi digital frame, warm natural daylight, authentic home details, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Pantalla de iPhone ajustando la foto clave de una Live Photo antes de enviarla a un marco digital"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Si usas iPhone, casi todas tus fotos recientes probablemente sean **Live Photos** que capturan 1.5 segundos antes y después del disparo. Al mandarlas al marco digital de tus abuelos, a veces surge una sorpresa: el marco muestra justo el instante en que el niño cerró los ojos, o te preguntas si el movimiento se reproducirá en la pantalla del salón. Aprende primero cómo encuadrarlas bien en [proporción 4:3 vs 16:10 en marcos digitales](/guia-de-pantallas-resolucion-y-formatos/proporcion-4-3-vs-16-10-en-marcos-digitales-fotos-de-celular/) y organiza a tu familia en [cómo varios familiares pueden enviar fotos al mismo marco](/enviar-fotos-desde-el-celular-y-familia/como-varios-familiares-pueden-enviar-fotos-al-mismo-marco-digital/)."
+    },
+    {
+      "type": "h2",
+      "text": "Cómo interpreta cada marco una Live Photo de iPhone"
+    },
+    {
+      "type": "table",
+      "caption": "Comportamiento de las Live Photos según la app del marco",
+      "headers": [
+        "Ecosistema",
+        "Muestra movimiento",
+        "Reproduce sonido",
+        "Qué toma si es fija"
+      ],
+      "rows": [
+        [
+          "Aura (Carver / Mason)",
+          "Sí, opcional al aparecer en pantalla",
+          "Opcional (puede silenciarse)",
+          "La foto clave seleccionada en iOS"
+        ],
+        [
+          "Frameo",
+          "No (la convierte en foto fija)",
+          "No",
+          "La foto clave guardada en el iPhone"
+        ],
+        [
+          "Skylight",
+          "No (envía imagen fija JPG)",
+          "No",
+          "La foto clave del momento del envío"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo cambiar la 'Foto clave' en iPhone antes de enviarla"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Salva fotos donde alguien parpadeó",
+      "text": "En tu iPhone, abre la Live Photo, pulsa 'Editar' y toca el icono de los círculos concéntricos (Live). Desliza la barra inferior hasta el milisegundo exacto donde todos sonríen, toca 'Convertir en foto clave' y guarda antes de enviarla al marco."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Elige si la quieres fija o en movimiento",
+          "text": "En Aura puedes dejar que la Live Photo cobre vida suavemente al mostrarse. Si prefieres que un marco Frameo o Skylight la muestre en movimiento, conviértela primero en video dentro de tu iPhone."
+        },
+        {
+          "name": "Convierte a video en 2 toques (si usas Frameo)",
+          "text": "En la app Fotos de iPhone, toca los tres puntos arriba a la derecha de una Live Photo y elige 'Guardar como video'. Luego envía ese clip corto a Frameo."
+        },
+        {
+          "name": "Revisa el audio antes de mandar",
+          "text": "Las Live Photos graban el audio ambiente del salón. Si había ruido o conversaciones privadas de fondo, silencia el clip antes de enviarlo."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Efectos Larga Exposición y Rebote de iOS"
+    },
+    {
+      "type": "p",
+      "text": "Si aplicaste el efecto **Larga exposición** (ideal para cascadas o luces nocturnas) o **Bucle** en tu iPhone, la mayoría de las apps externas leen el archivo base si no lo exportas primero. Duplicar la toma como foto fija o video antes de subirla garantiza que tus padres vean exactamente el efecto que editaste. Más trucos móviles en [Enviar Fotos desde el Celular y Familia](/enviar-fotos-desde-el-celular-y-familia/)."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Desactiva la reproducción automática de audio en el marco si está en un dormitorio o sala tranquila.",
+        "Las Live Photos convertidas a foto fija ocupan mucho menos espacio en marcos de 16 GB o 32 GB.",
+        "La app de Aura respeta muy bien la calidad de las Live Photos de iPhone gracias a su optimización nativa en iOS."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Descubre qué marcos reproducen Live Photos y videos cortos con mayor fluidez en las tarjetas de Amazon de esta página o consulta al Asesor IA."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿El formato HEIC de las Live Photos da error al enviarlo desde la app del marco?",
+      "a": "No cuando envías desde las apps oficiales (Aura, Frameo, Skylight), ya que ellas mismas convierten el archivo automáticamente. Solo da error si copias archivos .HEIC crudos en una MicroSD."
+    },
+    {
+      "q": "¿Las Live Photos gastan mucha memoria en un marco Frameo?",
+      "a": "No, porque Frameo extrae únicamente la imagen fija en JPG al enviarla, ocupando apenas 1 o 2 MB por foto."
+    },
+    {
+      "q": "¿Puedo desactivar el sonido de las Live Photos en Aura?",
+      "a": "Sí. Desde la configuración del marco en la app Aura puedes silenciar los videos y Live Photos para que solo se vea el movimiento."
+    }
+  ],
+  "related": [
+    "/guia-de-pantallas-resolucion-y-formatos/proporcion-4-3-vs-16-10-en-marcos-digitales-fotos-de-celular/",
+    "/enviar-fotos-desde-el-celular-y-familia/como-varios-familiares-pueden-enviar-fotos-al-mismo-marco-digital/",
+    "/enviar-fotos-desde-el-celular-y-familia/motion-photos-de-samsung-y-pixel-en-marcos-digitales/",
+    "/enviar-fotos-desde-el-celular-y-familia/automatizar-envio-de-fotos-con-atajos-de-siri-en-iphone/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/como-enviar-live-photos-de-iphone-a-un-marco-digital.webp"
+}

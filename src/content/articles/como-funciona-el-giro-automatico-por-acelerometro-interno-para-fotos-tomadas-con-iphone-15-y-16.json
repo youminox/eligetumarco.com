@@ -4,141 +4,106 @@
   "path": "/guia-de-pantallas-resolucion-y-formatos/como-funciona-el-giro-automatico-por-acelerometro-interno-para-fotos-tomadas-con-iphone-15-y-16/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como funciona el giro automatico por acelerometro interno para fotos tomadas con iphone 15 y 16",
   "title": "Cómo Funciona el Giro Automático (Auto-Rotate) al Poner el Marco en Vertical u Horizontal para Fotografías Tomadas con iPhone (Formato HEIC / 4:3)",
-  "seoTitle": "Cómo Funciona el Giro Automático (Auto-Rotate) al Poner el Marco en Vertical u Horizontal para Fotografías Tomadas con iPhone (Formato HEIC / 4:3) | EligeTuMarco.com",
-  "metaDescription": "Guía paso a paso sobre Cómo Funciona el Giro Automático (Auto-Rotate) al Poner el Marco en Vertical u Horizontal para Fotografías Tomadas con iPhone (Formato HEIC / 4:3). Aprende explicación técnica y visual sobre cómo funciona el giro automático (auto-rotate) al poner el marco en vertical u horizontal para fotografías tomadas con iphone (formato heic / 4:3) para que tus padres y abuelos disfruten las fotos enviadas desde el celular.",
-  "excerpt": "Tutorial práctico sobre Cómo Funciona el Giro Automático (Auto-Rotate) al Poner el Marco en Vertical u Horizontal para Fotografías Tomadas con iPhone (Formato HEIC / 4:3): explicación técnica y visual sobre cómo funciona el giro automático (auto-rotate) al poner el marco en vertical u horizontal para fotografías tomadas con iphone (formato heic / 4:3).",
-  "quickAnswer": "Para aplicar correctamente Cómo Funciona el Giro Automático (Auto-Rotate) al Poner el Marco en Vertical u Horizontal para Fotografías Tomadas con iPhone (Formato HEIC / 4:3), verifica primero si tu marco digital utiliza almacenamiento en la nube ilimitado gratis (como Aura Carver/Mason) o memoria interna de 32 GB con MicroSD (como Frameo). Con explicación técnica y visual sobre cómo funciona el giro automático (auto-rotate) al poner el marco en vertical u horizontal para fotografías tomadas con iphone (formato heic / 4:3), lograrás que tus padres o abuelos reciban las fotos enviadas desde el celular de toda la familia sin tocar menús complicados.",
+  "seoTitle": "Cómo Funciona el Giro Automático (Auto-Rotate) al Poner el Marco en Vertical u Horizontal para Fotografías Tomadas con iPhone (Formato HEIC / 4:3) | eligetumarco.com",
+  "metaDescription": "Cómo trabaja el acelerómetro del marco digital con fotos HEIC 4:3 de iPhone 15 y 16 para evitar imágenes tumbadas o recortes al girar la pantalla.",
+  "excerpt": "Descubre cómo el acelerómetro del marco digital interpreta las fotos HEIC 4:3 de iPhone 15 y 16 para rotarlas sin que aparezcan tumbadas ni recortadas.",
+  "quickAnswer": "El marco cruza la lectura de su **acelerómetro interno** con la etiqueta de orientación **EXIF** del archivo **HEIC** del iPhone. Al enviar mediante la app oficial o correo (Aura, Frameo, Skylight), el formato **4:3** se adapta sin recortes ni fotos tumbadas tanto en vertical como en horizontal.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial family technology photography, Overhead flat-lay composition showcasing a digital Wi-Fi photo frame, smartphone and natural textures (35mm lens): macro editorial photograph of an anti-glare IPS digital photo frame screen displaying sharp family portraits, on a rustic wooden coffee table with a woven coaster and warm bokeh lights, golden hour afternoon sunlight streaming into a cozy family home. Photorealistic textures, authentic materials, no text, no letters, no watermarks.",
+    "prompt": "Close inspection angle highlighting materials, latches and finish: realistic scene illustrating 'Cómo Funciona el Giro Automático (Auto-Rotate) al Poner el Marco en Vertical u Horizontal para Fotografías Tomadas con iPhone (Formato HEIC / 4:3)' (como funciona el giro automatico por acelerometro interno para fotos tomadas con iphone 15 y 16) for eligetumarco.com, featuring equipment in terracotta copper accent with matte slate body, on a light terrazzo surface in a contemporary living space, warm golden-hour morning sunlight streaming through a window. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo Funciona el Giro Automático (Auto-Rotate) al Poner el Marco en Vertical u Horizontal para Fotografías Tomadas con iPhone (Formato HEIC / 4:3)"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Aprender **Cómo Funciona el Giro Automático (Auto-Rotate) al Poner el Marco en Vertical u Horizontal para Fotografías Tomadas con iPhone (Formato HEIC / 4:3)** es fundamental cuando quieres que el marco digital con Wi‑Fi de tus padres o abuelos funcione siempre de forma impecable, incluso si vives a miles de kilómetros. En **EligeTuMarco.com** hemos preparado este tutorial paso a paso sobre **explicación técnica y visual sobre cómo funciona el giro automático (auto-rotate) al poner el marco en vertical u horizontal para fotografías tomadas con iphone (formato heic / 4:3)**, comparando cómo se aplica en los modelos más populares de **Amazon Estados Unidos** (Aura Carver, Aura Mason, Frameo 32 GB, Skylight Frame y Nixplay)."
+      "text": "Haces una foto vertical con tu **iPhone 15 o iPhone 16**, la envías al marco de tus padres y, al llegar, aparece perfecta en su pantalla… o inexplicablemente tumbada si el archivo viajó por una vía incorrecta. Detrás de ese resultado hay dos acelerómetros trabajando en cadena: el del propio iPhone al guardar el archivo **HEIC** y el del marco digital al decidir cómo dibujarlo en **4:3**."
     },
     {
       "type": "h2",
-      "text": "Por qué es importante conocer Cómo Funciona el Giro Automático (Auto-Rotate) al Poner el Marco en Vertical u Horizontal para Fotografías Tomadas con iPhone (Formato HEIC / 4:3)"
+      "text": "Interacción entre el acelerómetro del marco y los metadatos EXIF del iPhone"
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Paso del proceso",
+        "Qué ocurre técnicamente",
+        "Impacto en el marco de tus padres"
+      ],
+      "rows": [
+        [
+          "Captura en iPhone (HEIC 4:3)",
+          "El sensor del teléfono guarda la foto y añade una etiqueta EXIF de orientación",
+          "Define si la toma original es retrato (3:4) o paisaje (4:3)"
+        ],
+        [
+          "Envío vía app oficial (Aura/Frameo/Skylight)",
+          "La app convierte HEIC a formato compatible respetando la etiqueta EXIF",
+          "La foto llega derecha y lista para encuadrar"
+        ],
+        [
+          "Lectura del acelerómetro del marco",
+          "El marco compara el EXIF con su propia posición física actual",
+          "Muestra la imagen vertical a pantalla completa o emparejada"
+        ]
+      ],
+      "caption": "Flujo de orientación desde el archivo HEIC del iPhone (4:3) hasta la pantalla del marco digital"
+    },
+    {
+      "type": "h2",
+      "text": "Conversión de HEIC y preservación del encuadre 4:3 al rotar"
     },
     {
       "type": "p",
-      "text": "El objetivo de un marco digital familiar es que tus padres o abuelos disfruten las fotos nuevas que envías desde tu celular sin preocuparse por ajustes técnicos. Cuando configuras correctamente **explicación técnica y visual sobre cómo funciona el giro automático (auto-rotate) al poner el marco en vertical u horizontal para fotografías tomadas con iphone (formato heic / 4:3)**, te aseguras de que la pantalla muestre las fotografías con la proporción adecuada (`4:3` o `16:10` con *Smart Pairing*), que el almacenamiento (nube ilimitada o `32 GB` internos con MicroSD) esté siempre disponible y que todos los familiares puedan participar."
+      "text": "Los iPhone actuales disparan por defecto en proporción **4:3** y guardan en **HEIC**, un formato muy eficiente que algunos marcos económicos sin Wi-Fi no leen directamente por USB o tarjeta SD. Cuando usas marcos conectados como **Aura Mason 9\"**, **Aura Walden 15\"** o **Frameo 10.1\"**, la aplicación móvil decodifica el HEIC antes de subirlo a la nube o enviarlo al marco, preservando los metadatos de rotación. Así, cuando tus padres giran el marco a vertical, el acelerómetro interno empareja la orientación física con la etiqueta del iPhone sin deformar los rostros. Puedes profundizar en la nitidez de estos archivos en nuestra guía de [PPI para fotografías tomadas con iPhone (HEIC / 4:3)](/guia-de-pantallas-resolucion-y-formatos/cuantos-pixeles-por-pulgada-ppi-necesita-un-marco-digital-para-fotos-tomadas-con-iphone-15-y-16/) y comparar cómo se ven en [marcos de 9 y 9.7 pulgadas 4:3](/guia-de-pantallas-resolucion-y-formatos/cuantos-pixeles-por-pulgada-ppi-necesita-un-marco-digital-en-marcos-de-9-y-9-7-pulgadas-formato-4-3/)."
     },
     {
       "type": "callout",
       "variant": "tip",
-      "title": "Consejo práctico para hijos y nietos que configuran el marco",
-      "text": "Haz siempre una prueba desde tu propio celular iPhone o Android antes de dar por terminada la configuración: envía 2 fotos verticales y 1 horizontal con una breve dedicatoria para comprobar que se ven centradas y con el brillo ideal."
+      "text": "Si prefieres copiar miles de fotos antiguas desde un ordenador hacia una tarjeta MicroSD para un marco compatible, exporta las imágenes de Fotos de Apple en formato JPEG manteniendo la orientación automática; así evitarás que un lote completo de retratos aparezca girado 90 grados.",
+      "title": "Cuidado al copiar archivos HEIC por tarjeta MicroSD"
     },
     {
       "type": "h2",
-      "text": "Tabla comparativa según marca y ecosistema de marco digital"
-    },
-    {
-      "type": "table",
-      "caption": "Referencia rápida aplicada a Cómo Funciona el Giro Automático (Auto-Rotate) al Poner el Marco en Vertical u Horizontal para Fotografías Tomadas con iPhone (Formato HEIC / 4:3)",
-      "headers": [
-        "Ecosistema / Modelo",
-        "Tamaño y Pantalla",
-        "Almacenamiento",
-        "Cómo se aplica en la práctica"
-      ],
-      "rows": [
-        [
-          "**[Aura Carver 10.1\"](/resenas-marcos-digitales-wifi/aura-carver-10-pulgadas-marco-digital-wifi-resena/) / [Aura Mason 9\" 2K](/resenas-marcos-digitales-wifi/aura-mason-9-pulgadas-2k-marco-digital-formato-4-3-resena/)**",
-          "10.1\" Smart Pairing (16:10) o 9\" 2K (Formato 4:3)",
-          "Nube Ilimitada Gratis ($0/mes)",
-          "Se gestiona 100 % a distancia desde la App gratuita Aura en iOS/Android con código QR de regalo"
-        ],
-        [
-          "**[Frameo 10.1\" y 15.6\" (32 GB)](/resenas-marcos-digitales-wifi/frameo-10-1-pulgadas-32gb-marco-digital-tactil-resena/)**",
-          "10.1\" HD o 15.6\" Full HD IPS Táctil",
-          "32 GB Internos (~80.000 fotos) + MicroSD ($0/mes)",
-          "Guarda las fotos físicamente en el marco, funciona con y sin Wi‑Fi y acepta copias en MicroSD"
-        ],
-        [
-          "**[Skylight Frame 10\" Touch](/resenas-marcos-digitales-wifi/skylight-frame-10-pulgadas-envio-por-email-resena/)**",
-          "10\" Color Touch IPS (1280×800)",
-          "8/16 GB Internos + Modo Offline",
-          "Permite enviar fotos directamente por correo electrónico (@ourskylight.com) sin instalar apps"
-        ],
-        [
-          "**[Aura Walden 15\"](/marcos-por-tamano-y-pantalla/mejores-marcos-digitales-grandes-15-pulgadas-para-pared-y-abuelos/)**",
-          "15\" Formato 4:3 Mate Antirreflejos",
-          "Nube Ilimitada Gratis ($0/mes)",
-          "Ideal para colgar en la pared de la sala o para abuelos con baja visión con sensor nocturno"
-        ]
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Tutorial paso a paso: Cómo Funciona el Giro Automático (Auto-Rotate) al Poner el Marco en Vertical u Horizontal para Fotografías Tomadas con iPhone (Formato HEIC / 4:3)"
-    },
-    {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Revisa el modelo y la versión de la aplicación móvil",
-          "text": "Abre la aplicación oficial en tu celular (Aura Frames, Frameo, Skylight o Nixplay) y verifica que el marco figure vinculado a la red Wi‑Fi de casa (preferiblemente banda de 2.4 GHz si el router está lejos)."
-        },
-        {
-          "name": "Aplica el ajuste recomendado para padres y abuelos",
-          "text": "Sigue el procedimiento de explicación técnica y visual sobre cómo funciona el giro automático (auto-rotate) al poner el marco en vertical u horizontal para fotografías tomadas con iphone (formato heic / 4:3) asegurándote de dejar activado el apagado automático nocturno (por sensor de luz o por horario de sueño) y el ajuste inteligente de encuadre."
-        },
-        {
-          "name": "Comparte el acceso con el resto de la familia",
-          "text": "Envía el código de invitación o la dirección de correo del marco a tus hermanos, hijos y sobrinos para que todos puedan mandar nuevas fotos desde su teléfono."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar para no complicar a los abuelos"
+      "text": "Buenas prácticas al enviar retratos desde iPhone 15 o 16"
     },
     {
       "type": "ul",
       "items": [
-        "**Dejar que tus padres o abuelos tengan que escribir contraseñas en pantalla:** siempre que sea posible, utiliza la **[preconfiguración de regalo a distancia](/configuracion-facil-y-regalo-a-distancia/como-preconfigurar-un-marco-digital-wifi-para-regalar-a-distancia/)** antes de entregarlo.",
-        "**Olvidar la proporción de las fotos verticales del celular:** si eliges un marco panorámico `16:10`, activa el emparejamiento de dos fotos verticales (*Smart Pairing*) o el relleno inteligente de rostros; o elige directamente un marco `4:3` como el **[Aura Mason 9\" 2K](/resenas-marcos-digitales-wifi/aura-mason-9-pulgadas-2k-marco-digital-formato-4-3-resena/)**.",
-        "**No prever qué pasa si se corta el internet:** si en casa de tus abuelos el Wi‑Fi falla con frecuencia, un marco con **[32 GB de memoria interna y ranura MicroSD](/marcos-por-app-y-almacenamiento/mejores-marcos-digitales-frameo-32gb-con-ranura-microsd-amazon/)** seguirá mostrando todas las fotos guardadas sin interrupción."
+        "**Dispara en 4:3 nativo:** evita el recorte 16:9 en la cámara del iPhone si el marco de tus padres es **4:3** como el **Aura Mason 9\"**, para no perder campo visual al girar.",
+        "**Usa la app oficial o el correo del marco:** tanto las apps de Aura y Frameo como el correo de **Skylight Frame 10\"** procesan la etiqueta de orientación del iPhone sin errores.",
+        "**Revisa el encuadre antes de enviar:** algunas apps permiten ajustar el punto focal para que, si el marco está en horizontal, no corte la cabeza de una foto vertical.",
+        "**Cuida el brillo nocturno:** si el marco va junto a la cama, combina la rotación con los ajustes de nuestra guía para [dormitorios sin deslumbrar al dormir](/guia-de-pantallas-resolucion-y-formatos/diferencia-entre-resolucion-hd-1280x800-full-hd-y-2k-en-mesas-de-noche-y-dormitorios-sin-deslumbrar/)."
       ]
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber qué marco digital con Wi‑Fi en Amazon EE. UU. resuelve mejor este punto para tu familia? Consulta ahora a nuestro Asesor de Marcos IA."
+      "text": "Explora la disponibilidad actual de Aura Mason, Frameo y Skylight en las tarjetas de Amazon integradas o pregúntale a nuestro Asesor IA cuál maneja mejor las fotos de tu iPhone."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo puedo resolver Cómo Funciona el Giro Automático (Auto-Rotate) al Poner el Marco en Vertical u Horizontal para Fotografías Tomadas con iPhone (Formato HEIC / 4:3) si vivo lejos de mis padres o abuelos?",
-      "a": "En modelos con gestión en la nube como Aura Carver o Aura Mason puedes configurar la mayoría de opciones desde tu propio celular. En modelos con sistema Frameo de 32 GB puedes preconfigurarlo antes de enviarlo o guiar a tus padres en 2 pasos muy simples en su pantalla táctil en español."
+      "q": "¿Por qué a veces una foto vertical de iPhone se ve tumbada en un marco digital?",
+      "a": "Porque al exportar o reenviar la foto por ciertas apps de mensajería se borra la etiqueta de orientación EXIF. Al enviarla desde la app oficial del marco (como Aura o Frameo), ese metadato se conserva intacto y la imagen gira bien."
     },
     {
-      "q": "¿Qué marco digital es más fácil para que mis abuelos no tengan que tocar ningún botón?",
-      "a": "El Aura Carver 10.1\" (con Smart Pairing) y el Aura Mason 9\" 2K son los más automáticos: se preconfiguran escaneando el código QR de la caja, tienen nube ilimitada gratis ($0/mes) y su sensor de luz apaga la pantalla por completo cuando apagan la luz del cuarto."
+      "q": "¿Los marcos digitales leen archivos HEIC de iPhone 15 y 16 directamente?",
+      "a": "Sí, todos los marcos Wi-Fi modernos como Aura, Frameo y Skylight aceptan fotos de iPhone sin problemas porque sus aplicaciones móviles convierten el archivo HEIC automáticamente al vuelo durante el envío."
     },
     {
-      "q": "¿Qué modelo conviene si quiero que las fotos queden guardadas en memoria interna o tarjeta MicroSD?",
-      "a": "El Frameo de 10.1\" o 15.6\" Full HD con 32 GB de memoria interna (~80.000 fotos) y ranura para tarjeta MicroSD es la mejor alternativa, ya que funciona a $0/mes y sigue mostrando las fotografías incluso si se desconecta el Wi‑Fi."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Digital Picture Frames Guide",
-      "url": "https://www.amazon.com/Best-Sellers-Electronics-Digital-Picture-Frames/zgbs/electronics/525460"
+      "q": "¿Qué formato de marco encaja mejor con las fotos del iPhone?",
+      "a": "El formato 4:3 (como Aura Mason 9\" o Aura Walden 15\") es el ideal para iPhone porque coincide exactamente con el sensor de la cámara, evitando recortes o franjas laterales tanto en vertical como en horizontal."
     }
   ],
   "related": [
-    "/guia-de-pantallas-resolucion-y-formatos/",
-    "/guia-de-pantallas-resolucion-y-formatos/como-limpiar-la-pantalla-ips-sin-danar-el-antirreflejos-para-fotos-tomadas-con-samsung-galaxy-y-android/",
-    "/guia-de-pantallas-resolucion-y-formatos/como-limpiar-la-pantalla-ips-sin-danar-el-antirreflejos-para-abuelos-con-presbicia-o-baja-vision/",
-    "/guia-de-pantallas-resolucion-y-formatos/como-limpiar-la-pantalla-ips-sin-danar-el-antirreflejos-en-salas-con-mucha-luz-natural-o-lamparas/"
+    "/guia-de-pantallas-resolucion-y-formatos/diferencia-entre-resolucion-hd-1280x800-full-hd-y-2k-en-mesas-de-noche-y-dormitorios-sin-deslumbrar/",
+    "/guia-de-pantallas-resolucion-y-formatos/cuantos-pixeles-por-pulgada-ppi-necesita-un-marco-digital-en-marcos-de-9-y-9-7-pulgadas-formato-4-3/",
+    "/guia-de-pantallas-resolucion-y-formatos/cuantos-pixeles-por-pulgada-ppi-necesita-un-marco-digital-para-fotos-tomadas-con-iphone-15-y-16/",
+    "/guia-de-pantallas-resolucion-y-formatos/cuantos-pixeles-por-pulgada-ppi-necesita-un-marco-digital-en-salas-con-mucha-luz-natural-o-lamparas/"
   ],
-  "datePublished": "2026-11-23",
-  "dateModified": "2026-11-23",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-funciona-el-giro-automatico-por-acelerometro-interno-para-fotos-tomadas-con-iphone-15-y-16.webp"
 }

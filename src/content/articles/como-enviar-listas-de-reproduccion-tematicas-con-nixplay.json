@@ -1,0 +1,135 @@
+{
+  "slug": "como-enviar-listas-de-reproduccion-tematicas-con-nixplay",
+  "pillar": "enviar-fotos-desde-el-celular-y-familia",
+  "path": "/enviar-fotos-desde-el-celular-y-familia/como-enviar-listas-de-reproduccion-tematicas-con-nixplay/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "listas reproduccion tematicas nixplay",
+  "title": "Cómo Crear Listas de Reproducción Temáticas Familiares en Marcos Digitales Nixplay",
+  "seoTitle": "Cómo Crear Listas de Reproducción Temáticas Familiares en Marcos Digitales Nixplay | eligetumarco.com",
+  "metaDescription": "Cómo crear y programar listas de reproducción temáticas en marcos digitales Nixplay para organizar fotos familiares por viajes, nietos o estaciones.",
+  "excerpt": "Aprende a usar playlists temáticas en Nixplay para agrupar fotos de cada nieto o viaje y alternar qué lista se muestra en el marco de tus padres.",
+  "quickAnswer": "En **Nixplay**, puedes organizar las fotos en **listas de reproducción temáticas** (por ejemplo, «Nietos», «Viajes 2026», «Navidad») desde la app móvil o el portal web y asignar una o varias listas activas a cada marco. Así mantienes el orden sin borrar fotos y puedes activar álbumes específicos con un solo toque.",
+  "readingMinutes": 6,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: Smartphone displaying multiple curated family playlists synced to a Nixplay 10.1-inch frame, warm natural daylight, authentic home details, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Teléfono móvil mostrando varias listas de reproducción familiares sincronizadas con un marco digital Nixplay"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "A diferencia de otros marcos que mezclan todas las fotos en una única galería continua, Nixplay hereda la lógica de las listas de reproducción musicales: te permite separar álbumes por temas y decidir cuáles están activos en cada momento. Esto resulta muy práctico si administras varios envíos familiares como explicamos en [nuestra guía de envío múltiple](/enviar-fotos-desde-el-celular-y-familia/como-varios-familiares-pueden-enviar-fotos-al-mismo-marco-digital/) y vigilas el espacio disponible según [cuántas fotos caben en 16 GB, 32 GB y 64 GB](/almacenamiento-nube-microsd-y-privacidad/cuantas-fotos-caben-en-16gb-32gb-y-64gb-en-un-marco-digital/)."
+    },
+    {
+      "type": "h2",
+      "text": "Ventajas y límites actuales de las listas en Nixplay"
+    },
+    {
+      "type": "table",
+      "caption": "Organización por listas en Nixplay frente a alternativas sin suscripción",
+      "headers": [
+        "Función",
+        "Nixplay (App / Web)",
+        "Aura Frames",
+        "Frameo"
+      ],
+      "rows": [
+        [
+          "Múltiples listas por tema",
+          "Sí, nativo en app y web",
+          "Álbumes simples en galería",
+          "Carpetas/leyendas básicas"
+        ],
+        [
+          "Activar/desactivar álbum completo",
+          "Sí, en 1 toque",
+          "Mediante ocultar fotos",
+          "Ocultar individual o importar USB"
+        ],
+        [
+          "Límite gratuito en la nube",
+          "Limitado en plan gratis (planes Plus)",
+          "Ilimitado gratis ($0/mes)",
+          "32 GB locales gratis ($0/mes)"
+        ],
+        [
+          "Ideal para",
+          "Quienes aman ordenar por carpetas",
+          "Simplicidad total sin cuotas",
+          "Independencia local y MicroSD"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Paso a paso para crear y asignar una lista temática en Nixplay"
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "Revisa los límites del plan gratuito de Nixplay antes de subir miles de fotos",
+      "text": "Nixplay ha ajustado el almacenamiento gratuito en su nube frente a sus planes de pago (Nixplay Plus). Si buscas almacenamiento ilimitado a $0/mes o 32 GB locales sin cuotas, compara también Aura y Frameo."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Crea la lista en la app o en app.nixplay.com",
+          "text": "Pulsa «Playlists > Crear nueva» y ponle un nombre claro como «Verano en la playa» o «Cumpleaños Abuela»."
+        },
+        {
+          "name": "Sube o mueve fotos a esa lista",
+          "text": "Añade las imágenes seleccionadas desde tu móvil o PC e invita si lo deseas a otros familiares a aportar a esa lista compartida."
+        },
+        {
+          "name": "Asigna la lista al marco de tus padres",
+          "text": "En la configuración del marco, marca qué listas están reproduciéndose actualmente y desmarca las que quieras guardar en pausa."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cuándo conviene Nixplay y cuándo preferir Aura o Frameo"
+    },
+    {
+      "type": "p",
+      "text": "Si ya tienes un marco Nixplay en casa o valoras muchísimo poder encender y apagar álbumes completos por temática desde la web, las listas de reproducción son su punto más fuerte. Sin embargo, si estás comprando un marco nuevo y quieres olvidarte para siempre de suscripciones o límites en la nube, **Aura** (nube ilimitada gratis) y **Frameo** (32 GB locales gratis) suelen ofrecer mejor relación valor‑precio. Compara las opciones en Amazon en esta página."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Nombra las listas con año:** «Viaje a Italia 2025» evita confusiones cuando pasan los meses.",
+        "**Mantén una lista fija «Favoritas de siempre»:** combínala con listas temporales para que nunca falten los clásicos familiares.",
+        "**Control de brillo y sueño:** aprovecha el portal web de Nixplay para programar los horarios de apagado nocturno."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compara Nixplay, Aura y Frameo en nuestras tarjetas de Amazon para elegir el sistema sin sorpresas que mejor encaje contigo, o pregunta al Asesor IA."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo reproducir dos listas temáticas al mismo tiempo en un marco Nixplay?",
+      "a": "Sí, puedes seleccionar múltiples listas activas para que el marco vaya alternando fotos de todas ellas."
+    },
+    {
+      "q": "¿Necesito pagar Nixplay Plus para usar listas de reproducción?",
+      "a": "Puedes crear listas en la cuenta básica, aunque el número de fotos, playlists compartidas o almacenamiento extendido depende de las condiciones del plan gratuito vs. Nixplay Plus."
+    },
+    {
+      "q": "¿Aura o Frameo tienen listas de reproducción iguales?",
+      "a": "Aura y Frameo se enfocan en una galería principal más sencilla para no complicar a los abuelos, usando opciones de «Ocultar» o filtro de recientes en lugar de playlists complejas."
+    }
+  ],
+  "related": [
+    "/enviar-fotos-desde-el-celular-y-familia/como-varios-familiares-pueden-enviar-fotos-al-mismo-marco-digital/",
+    "/almacenamiento-nube-microsd-y-privacidad/cuantas-fotos-caben-en-16gb-32gb-y-64gb-en-un-marco-digital/",
+    "/enviar-fotos-desde-el-celular-y-familia/administrar-multiples-marcos-padres-suegros-tios-desde-una-app/",
+    "/enviar-fotos-desde-el-celular-y-familia/automatizar-envio-de-fotos-con-atajos-de-siri-en-iphone/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/como-enviar-listas-de-reproduccion-tematicas-con-nixplay.webp"
+}

@@ -1,0 +1,139 @@
+{
+  "slug": "como-enviar-dibujos-digitales-y-collages-hechos-en-canva",
+  "pillar": "enviar-fotos-desde-el-celular-y-familia",
+  "path": "/enviar-fotos-desde-el-celular-y-familia/como-enviar-dibujos-digitales-y-collages-hechos-en-canva/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "enviar collages dibujos canva marco digital",
+  "title": "Cómo Crear Collages y Tarjetas de Cumpleaños en Canva para Enviar al Marco Digital",
+  "seoTitle": "Cómo Crear Collages y Tarjetas de Cumpleaños en Canva para Enviar al Marco Digital | eligetumarco.com",
+  "metaDescription": "Cómo diseñar collages familiares y tarjetas de cumpleaños en Canva con las medidas exactas para enviarlas al marco digital de tus padres.",
+  "excerpt": "Tutorial para crear tarjetas de cumpleaños, anuncios de embarazo o collages familiares en Canva con proporciones exactas y texto legible en marcos Wi-Fi.",
+  "quickAnswer": "Para que un collage o tarjeta hecha en **Canva** se lea perfectamente en un marco digital sin cortarse, crea un diseño personalizado en **1600 × 1200 px (4:3)** o **1920 × 1200 px (16:10)** según la pantalla del marco, deja un **margen de seguridad de al menos 10 %** en todos los bordes, usa tipografía grande (**mínimo 48 pt**) y descárgalo en **JPG o PNG** estándar.",
+  "readingMinutes": 6,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: Tablet displaying a colorful family birthday collage template sent to a living room digital frame, warm natural daylight, authentic home details, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Tableta mostrando un collage familiar de cumpleaños diseñado en Canva listo para enviarse a un marco digital de sala"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Un marco digital no sirve solo para fotos sueltas: es un lienzo perfecto para sorprender a tus padres con una tarjeta de cumpleaños diseñada por los nietos, un collage de las vacaciones o un anuncio especial. El error más común al usar Canva es elegir una plantilla vertical de Instagram Stories (`9:16`) que luego sale recortada en pantalla. Aquí te enseñamos a acertar a la primera combinando la [guía de proporción 4:3 vs 16:10](/guia-de-pantallas-resolucion-y-formatos/proporcion-4-3-vs-16-10-en-marcos-digitales-fotos-de-celular/) y el [envío familiar](/enviar-fotos-desde-el-celular-y-familia/como-varios-familiares-pueden-enviar-fotos-al-mismo-marco-digital/)."
+    },
+    {
+      "type": "h2",
+      "text": "Medidas recomendadas en Canva según el marco de tus padres"
+    },
+    {
+      "type": "table",
+      "caption": "Lienzos exactos en Canva para evitar recortes en marcos digitales",
+      "headers": [
+        "Tipo de marco",
+        "Proporción",
+        "Medida en Canva (px)",
+        "Ejemplo de modelo"
+      ],
+      "rows": [
+        [
+          "Marcos 4:3 (cuadrados)",
+          "4:3 horizontal",
+          "1600 × 1200 px (o 2048 × 1536)",
+          "Aura Mason 9\" 2K / Aura Walden 15\""
+        ],
+        [
+          "Marcos 16:10 (panorámicos)",
+          "16:10 horizontal",
+          "1920 × 1200 px (o 1280 × 800)",
+          "Aura Carver 10.1\" / Frameo 10.1\""
+        ],
+        [
+          "Marcos 16:9 Full HD",
+          "16:9 horizontal",
+          "1920 × 1080 px",
+          "Frameo 15.6\" Full HD"
+        ],
+        [
+          "Emparejamiento doble (Smart Pairing)",
+          "3:4 vertical",
+          "1200 × 1600 px",
+          "Aura Carver (junta 2 tarjetas verticales)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Reglas de diseño para que los abuelos lo lean sin gafas"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Usa Canva en modo «Presentación 4:3» o «Tamaño personalizado»",
+      "text": "Evita las plantillas de «Post de Instagram (1:1)» o «Historia (9:16)» si el marco está en horizontal; en un marco 16:10 perderías casi la mitad del texto arriba y abajo."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Crea el lienzo con el tamaño exacto del marco",
+          "text": "En Canva pulsa «Crear un diseño > Tamaño personalizado» e introduce `1920 × 1200` (panorámico) o `1600 × 1200` (4:3)."
+        },
+        {
+          "name": "Activa los márgenes de seguridad",
+          "text": "No pegues texto ni caras a los bordes; deja un margen interior generoso porque muchos marcos aplican un ligero zoom de encuadre (overscan)."
+        },
+        {
+          "name": "Elige alto contraste y pocas palabras",
+          "text": "Texto oscuro sobre fondo crema o blanco sobre fondo sólido funciona mucho mejor que letras finas encima de una foto con muchos detalles."
+        },
+        {
+          "name": "Descarga en JPG/PNG y envía como foto normal",
+          "text": "Guárdalo en tu carrete como imagen estática (no PDF) y envíalo con la app del marco."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Ideas de tarjetas digitales que emocionan a distancia"
+    },
+    {
+      "type": "p",
+      "text": "Desde el dibujo escaneado de un nieto integrado en una postal de Canva hasta un collage de «Resumen del año 2026», estas piezas destacan muchísimo cuando se alternan con fotos cotidianas. Revisa los marcos con mejor nitidez de texto en las tarjetas de Amazon de esta página o visita [nuestro hub de envío familiar](/enviar-fotos-desde-el-celular-y-familia/)."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Proyéctalo unos días antes:** si es para un cumpleaños, envía la tarjeta la noche anterior para que sea lo primero que vean al desayunar.",
+        "**Evita animaciones en Canva si envías por email:** exporta como JPG/PNG estático para asegurar compatibilidad total en todos los marcos.",
+        "**Guarda tu plantilla:** duplica el mismo diseño cambiando solo la foto y la fecha para futuras celebraciones."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Descubre qué marco de Amazon ofrece mayor nitidez para leer tarjetas y collages familiares, o pregúntale a nuestro Asesor IA."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo enviar un diseño animado de Canva en MP4 al marco?",
+      "a": "Sí, si lo descargas como MP4 de menos de 15 segundos y usas Frameo o Aura, aunque para tarjetas con texto es más práctico usar JPG estático para que tus padres tengan tiempo de leerlo."
+    },
+    {
+      "q": "¿Por qué se cortaron las letras de mi collage en el marco de mis padres?",
+      "a": "Probablemente diseñaste en proporción 1:1 o 9:16 y el marco recortó los bordes al ajustarlo a 16:10, o dejaste el texto muy pegado al borde del lienzo."
+    },
+    {
+      "q": "¿En qué formato conviene descargar desde Canva: PNG o JPG?",
+      "a": "PNG ofrece bordes de texto más limpios y nítidos si el archivo pesa menos de 10 MB; JPG (calidad máxima) también funciona sin problemas en todos los marcos."
+    }
+  ],
+  "related": [
+    "/guia-de-pantallas-resolucion-y-formatos/proporcion-4-3-vs-16-10-en-marcos-digitales-fotos-de-celular/",
+    "/enviar-fotos-desde-el-celular-y-familia/como-varios-familiares-pueden-enviar-fotos-al-mismo-marco-digital/",
+    "/enviar-fotos-desde-el-celular-y-familia/administrar-multiples-marcos-padres-suegros-tios-desde-una-app/",
+    "/enviar-fotos-desde-el-celular-y-familia/automatizar-envio-de-fotos-con-atajos-de-siri-en-iphone/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/como-enviar-dibujos-digitales-y-collages-hechos-en-canva.webp"
+}

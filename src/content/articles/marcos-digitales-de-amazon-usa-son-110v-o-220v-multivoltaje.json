@@ -1,0 +1,139 @@
+{
+  "slug": "marcos-digitales-de-amazon-usa-son-110v-o-220v-multivoltaje",
+  "pillar": "envios-internacionales-y-viajes",
+  "path": "/envios-internacionales-y-viajes/marcos-digitales-de-amazon-usa-son-110v-o-220v-multivoltaje/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "marcos digitales amazon usa 110v 220v multivoltaje",
+  "title": "¿Los Marcos Digitales de Amazon EE. UU. Son 110V o Multivoltaje (100–240V) para 220V?",
+  "seoTitle": "¿Los Marcos Digitales de Amazon EE. UU. Son 110V o Multivoltaje (100–240V) para 220V? | eligetumarco.com",
+  "metaDescription": "¿Los marcos digitales comprados en Amazon EE. UU. sirven en países de 220V? Aprende a leer la etiqueta 100-240V antes de enchufarlo.",
+  "excerpt": "Descubre si los marcos digitales vendidos en Amazon Estados Unidos son multivoltaje (100-240V) y cómo evitar quemar el cargador al llevarlos a países de 220V.",
+  "quickAnswer": "Casi el 95% de los marcos digitales modernos vendidos en Amazon EE. UU. (Aura, Frameo, Skylight, Pix-Star) incluyen **cargadores multivoltaje de 100–240V (50/60 Hz)**. Funcionan perfectamente en países de 220V como España, Argentina, Chile o Perú usando solo un **adaptador simple de clavija**, sin transformador pesado.",
+  "readingMinutes": 5,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: Close-up of a digital photo frame power adapter label clearly showing 100-240V universal input, warm natural daylight, authentic home details, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Primer plano de la etiqueta de un cargador de marco digital mostrando entrada universal 100-240V 50/60Hz"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Una de las mayores preocupaciones al comprar un regalo tecnológico en Amazon Estados Unidos para enviarlo a padres en Europa o Sudamérica es si la corriente eléctrica de 220V–240V quemará el aparato al instante. Antes de elegir modelo en nuestra guía de [mejores marcos digitales Wi-Fi para padres y abuelos](/marcos-para-padres-y-abuelos/mejores-marcos-digitales-wifi-para-padres-y-abuelos-amazon/), conviene comprobar cómo funcionan sus fuentes de alimentación."
+    },
+    {
+      "type": "h2",
+      "text": "Cómo verificar si tu marco es 100–240V o solo 110V"
+    },
+    {
+      "type": "table",
+      "caption": "Voltaje habitual por marca de marco digital en Amazon EE. UU.",
+      "headers": [
+        "Marca / Tipo",
+        "Voltaje de entrada (Input)",
+        "Salida al marco (Output)",
+        "¿Necesita transformador en 220V?"
+      ],
+      "rows": [
+        [
+          "Aura Frames (Carver, Mason, Walden)",
+          "100–240V ~ 50/60 Hz",
+          "5V DC o 12V DC según modelo",
+          "No, solo adaptador de clavija"
+        ],
+        [
+          "Marcos Frameo (10.1\" y 15.6\")",
+          "100–240V ~ 50/60 Hz",
+          "5V/2A (USB-C/DC) o 12V/2A",
+          "No, solo adaptador de clavija"
+        ],
+        [
+          "Skylight Frame 10\" y 15\"",
+          "100–240V ~ 50/60 Hz",
+          "5V/2A o 12V DC",
+          "No, solo adaptador de clavija"
+        ],
+        [
+          "Modelos antiguos o muy genéricos",
+          "Revisar etiqueta (raro 110V fijo)",
+          "Variable",
+          "Solo si la etiqueta dice 110-120V únicamente"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Dónde mirar exactamente antes de enchufar en el país de destino"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Busca las palabras mágicas: INPUT 100-240V",
+      "text": "En la letra pequeña del cargador negro o blanco que viene en la caja debe poner exactamente 'INPUT: 100-240V ~ 50/60Hz'. Si aparece ese rango, puedes enchufarlo en Madrid, Buenos Aires, Lima, Bogotá o Santiago sin riesgo eléctrico."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Saca el cargador de la caja antes de enviarlo",
+          "text": "Si vas a [preconfigurar el marco antes de regalarlo](/configuracion-facil-y-regalo-a-distancia/como-preconfigurar-un-marco-digital-wifi-para-regalar-a-distancia/), aprovecha para leer la etiqueta de entrada del adaptador."
+        },
+        {
+          "name": "Comprueba la frecuencia 50/60 Hz",
+          "text": "Estados Unidos usa 60 Hz y Europa/Cono Sur 50 Hz; las fuentes conmutadas modernas admiten ambas frecuencias sin problema."
+        },
+        {
+          "name": "Añade un adaptador físico firme",
+          "text": "La clavija plana americana (Tipo A) necesita un adaptador ajustado para que no quede floja y haga chispas en el enchufe de pared."
+        },
+        {
+          "name": "Considera marcos con USB-C",
+          "text": "Si el marco se alimenta por USB-C de 5V, tus padres pueden usar directamente un cargador local de celular de 5V/2A."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Qué pasa si por error te toca un cargador de 110V fijo"
+    },
+    {
+      "type": "p",
+      "text": "Aunque es rarísimo hoy en día, si compraste un marco de liquidación antigua cuya etiqueta indica únicamente '110-120V AC', nunca lo enchufes a 220V porque se quemará la fuente. Tampoco hace falta comprar un transformador pesado: basta con fijarte en el voltaje de salida ('OUTPUT: 5V 2A' o '12V 2A') y comprar un adaptador local económico de 220V que entregue exactamente esos mismos voltios y al menos los mismos amperios."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Las marcas Aura, Frameo y Skylight fabrican sus cargadores con diseño universal 100–240V.",
+        "Algunas cajas de Aura Carver incluso incluyen cabezales intercambiables para EE. UU., Reino Unido y Europa.",
+        "Nunca uses un adaptador de voltaje de secador de pelo (de los baratos de viaje): dañan los circuitos electrónicos."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Revisa los marcos digitales multivoltaje recomendados en las tarjetas de Amazon de esta página, o consulta al Asesor IA si viajas a un país específico."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Un marco digital de Amazon EE. UU. se calienta más al usarlo en 220V?",
+      "a": "No, las fuentes conmutadas universales 100-240V regulan la corriente internamente y trabajan con la misma temperatura y eficiencia en 110V que en 220V."
+    },
+    {
+      "q": "¿El adaptador de clavija cambia el voltaje?",
+      "a": "No. Un adaptador físico pequeño (de patas planas a patas redondas) solo adapta la forma del enchufe; el aparato debe ser multivoltaje 100-240V para soportar 220V."
+    },
+    {
+      "q": "¿Los marcos de 15 o 21 pulgadas también son multivoltaje?",
+      "a": "Sí, la inmensa mayoría de modelos de 15.6 pulgadas usan fuentes externas tipo portátil de 100-240V con salida de 12V DC."
+    }
+  ],
+  "related": [
+    "/marcos-para-padres-y-abuelos/mejores-marcos-digitales-wifi-para-padres-y-abuelos-amazon/",
+    "/configuracion-facil-y-regalo-a-distancia/como-preconfigurar-un-marco-digital-wifi-para-regalar-a-distancia/",
+    "/envios-internacionales-y-viajes/que-adaptador-de-enchufe-necesitas-en-espana-y-latinoamerica/",
+    "/envios-internacionales-y-viajes/que-hacer-si-el-cargador-se-dana-fuera-de-usa-reemplazo-local/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/marcos-digitales-de-amazon-usa-son-110v-o-220v-multivoltaje.webp"
+}

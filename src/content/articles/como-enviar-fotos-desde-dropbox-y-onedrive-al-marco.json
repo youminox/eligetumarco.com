@@ -1,0 +1,129 @@
+{
+  "slug": "como-enviar-fotos-desde-dropbox-y-onedrive-al-marco",
+  "pillar": "enviar-fotos-desde-el-celular-y-familia",
+  "path": "/enviar-fotos-desde-el-celular-y-familia/como-enviar-fotos-desde-dropbox-y-onedrive-al-marco/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "enviar fotos dropbox onedrive marco digital",
+  "title": "Cómo Enviar Fotos desde Carpetas Compartidas de Dropbox y OneDrive al Marco Digital",
+  "seoTitle": "Cómo Enviar Fotos desde Carpetas Compartidas de Dropbox y OneDrive al Marco Digital | eligetumarco.com",
+  "metaDescription": "Cómo aprovechar carpetas familiares en Dropbox o OneDrive para subir fotos en alta resolución a un marco digital Wi-Fi desde PC, Mac o móvil.",
+  "excerpt": "Aprende a llevar fotos guardadas en Dropbox o Microsoft OneDrive al marco digital de tus padres sin duplicar archivos en tu celular.",
+  "quickAnswer": "Para enviar fotos desde **Dropbox o OneDrive** a un marco digital sin llenar la memoria de tu teléfono, usa el **portal web desde computadora** en marcas que lo admiten (como **Aura Web Uploader o Skylight**) o selecciona las imágenes en la app móvil de Dropbox/OneDrive y pulsa **Compartir > Frameo**. Si tienes miles de fotos en OneDrive, también puedes copiarlas en PC a una MicroSD.",
+  "readingMinutes": 5,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: Cloud storage icons concept on a tablet syncing folders to a tabletop digital photo frame, warm natural daylight, authentic home details, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Tableta organizando carpetas en la nube junto a un marco digital de escritorio"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Muchas familias guardan sus copias de seguridad fotográficas en **Dropbox** o en **Microsoft OneDrive** (especialmente si usan Windows o Microsoft 365) en lugar de Apple Photos o Google Fotos. Cuando llega el momento de alimentar el marco digital de los abuelos, surge la duda de cómo mandar esas carpetas sin tener que descargar gigas enteros en el teléfono. Revisa antes [cuántas fotos caben en 16 GB, 32 GB y 64 GB](/almacenamiento-nube-microsd-y-privacidad/cuantas-fotos-caben-en-16gb-32gb-y-64gb-en-un-marco-digital/) y [cómo varios familiares pueden enviar fotos al mismo marco](/enviar-fotos-desde-el-celular-y-familia/como-varios-familiares-pueden-enviar-fotos-al-mismo-marco-digital/)."
+    },
+    {
+      "type": "h2",
+      "text": "Métodos disponibles según tu plataforma de marco digital"
+    },
+    {
+      "type": "table",
+      "caption": "Flujo de trabajo desde Dropbox y OneDrive hacia el marco",
+      "headers": [
+        "Ecosistema",
+        "Envío desde PC / Mac",
+        "Envío desde App Móvil",
+        "Ventaja principal"
+      ],
+      "rows": [
+        [
+          "Aura",
+          "Subida directa en app.auraframes.com",
+          "Exportar de Dropbox/OneDrive a Aura",
+          "Mantiene álbumes en nube ilimitada"
+        ],
+        [
+          "Frameo",
+          "Copiar carpeta a MicroSD (hasta 32/64 GB)",
+          "Compartir desde app hacia Frameo",
+          "No depende de internet para grandes lotes"
+        ],
+        [
+          "Skylight",
+          "Adjuntar en correo o portal Skylight Web",
+          "Compartir enlace/archivo por email",
+          "Muy rápido desde cualquier navegador"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "El truco de la carpeta sincronizada en Windows o Mac"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Usa el Explorador de Archivos o Finder",
+      "text": "Si tienes Dropbox o OneDrive instalado en tu computadora, tus carpetas en la nube aparecen como carpetas normales. Solo tienes que arrastrar las mejores fotos desde allí directo al cargador web de Aura o copiarlas en segundos a una tarjeta MicroSD para Frameo."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Crea una subcarpeta llamada 'Selección Marco'",
+          "text": "Dentro de tu carpeta compartida familiar en Dropbox o OneDrive, copia o etiqueta solo las fotos nítidas en formato JPG/PNG para no mezclar documentos ni capturas."
+        },
+        {
+          "name": "Comprueba que las fotos no estén en formato RAW",
+          "text": "Si un familiar fotógrafo subió archivos .CR2, .NEF o .DNG a Dropbox, expórtalos a JPG antes de enviarlos porque los marcos Wi-Fi no leen archivos RAW."
+        },
+        {
+          "name": "Sube en tandas de 20 a 50 fotos",
+          "text": "Al usar cargadores web o la app móvil, subir lotes medianos evita errores de sesión y te permite revisar el encuadre rápidamente."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Qué hacer si usas OneDrive en familia con hermanos"
+    },
+    {
+      "type": "p",
+      "text": "Si tus hermanos y tú ya tienen una carpeta compartida en OneDrive o Dropbox donde vuelcan fotos de Navidad o vacaciones, una buena rutina es designar a una persona cada mes para revisar esa carpeta y empujar las 15 mejores fotos al marco de los padres desde la computadora en 5 minutos. Explora más flujos familiares en [Enviar Fotos desde el Celular y Familia](/enviar-fotos-desde-el-celular-y-familia/)."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Evita archivos TIFF o PSD pesados: conviértelos siempre a JPG estándar.",
+        "En iOS, puedes añadir Dropbox y OneDrive dentro de la app 'Archivos' para seleccionarlos directo desde el selector de algunas apps.",
+        "Si usas Skylight Plus, puedes subir lotes desde el navegador web sin pasar por el correo electrónico."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Encuentra marcos con subida web desde computadora o ranura MicroSD en las tarjetas de Amazon de esta página o consulta al Asesor IA."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo conectar Dropbox o OneDrive de forma automática con Aura o Frameo?",
+      "a": "No existe una sincronización automática continua nativa con Dropbox o OneDrive como la que ofrece Google Fotos en algunos modelos; debes subirlas manualmente desde la web, app o MicroSD."
+    },
+    {
+      "q": "¿Se pierden las fotos si luego las borro de Dropbox?",
+      "a": "No. Una vez enviadas a Aura (en su propia nube) o a Frameo (en su memoria interna de 32 GB), las fotos permanecen en el marco aunque limpies tu Dropbox."
+    },
+    {
+      "q": "¿Puedo enviar videos guardados en OneDrive al marco?",
+      "a": "Sí, siempre que estén en formato MP4 o MOV y no superen la duración máxima admitida por el marco (normalmente 15 segundos en Frameo o 30 segundos en Aura)."
+    }
+  ],
+  "related": [
+    "/almacenamiento-nube-microsd-y-privacidad/cuantas-fotos-caben-en-16gb-32gb-y-64gb-en-un-marco-digital/",
+    "/enviar-fotos-desde-el-celular-y-familia/como-varios-familiares-pueden-enviar-fotos-al-mismo-marco-digital/",
+    "/enviar-fotos-desde-el-celular-y-familia/sincronizar-fotos-de-facebook-con-marcos-digitales-wifi/",
+    "/enviar-fotos-desde-el-celular-y-familia/automatizar-envio-de-fotos-con-atajos-de-siri-en-iphone/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/como-enviar-fotos-desde-dropbox-y-onedrive-al-marco.webp"
+}

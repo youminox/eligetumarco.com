@@ -1,0 +1,134 @@
+{
+  "slug": "preconfigurar-idioma-y-zona-horaria-antes-de-viajar-con-el-marco",
+  "pillar": "envios-internacionales-y-viajes",
+  "path": "/envios-internacionales-y-viajes/preconfigurar-idioma-y-zona-horaria-antes-de-viajar-con-el-marco/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "preconfigurar idioma zona horaria antes viajar marco",
+  "title": "Checklist Pre‑Viaje: Cómo Dejar Listo el Marco Digital Antes de Subir al Avión",
+  "seoTitle": "Checklist Pre‑Viaje: Cómo Dejar Listo el Marco Digital Antes de Subir al Avión | eligetumarco.com",
+  "metaDescription": "Checklist pre-viaje para dejar listo un marco digital antes de subir al avión: idioma español, zona horaria, modo noche y fotos precargadas.",
+  "excerpt": "Lista paso a paso para preconfigurar idioma, zona horaria, horario de descanso y enlaces familiares en un marco digital antes de viajar a visitar a tus padres.",
+  "quickAnswer": "Antes de meter el marco digital en tu maleta, déjalo configurado con **idioma español**, la **zona horaria exacta de la ciudad de tus padres** (clave para el modo noche), al menos **50 fotos precargadas** y el código de invitación compartido con el resto de la familia.",
+  "readingMinutes": 5,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: Traveler packing a pre-configured digital photo frame next to a smartphone and passport, warm natural daylight, authentic home details, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Viajero empacando un marco digital ya preconfigurado junto a un teléfono inteligente y un pasaporte"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Uno de los mejores regalos al viajar a ver a tus padres es entregarles el marco digital funcionando desde el primer minuto. Como explicamos en nuestra guía de [preconfiguración a distancia](/configuracion-facil-y-regalo-a-distancia/como-preconfigurar-un-marco-digital-wifi-para-regalar-a-distancia/), preparar el equipo en tu casa te evita perder horas valiosas de tu visita peleando con descargas lentas. Aquí tienes el checklist definitivo previo al vuelo."
+    },
+    {
+      "type": "h2",
+      "text": "Checklist técnico antes de cerrar la maleta"
+    },
+    {
+      "type": "table",
+      "caption": "Ajustes que debes dejar listos antes de viajar con el marco",
+      "headers": [
+        "Ajuste",
+        "Por qué configurarlo antes",
+        "Valor recomendado"
+      ],
+      "rows": [
+        [
+          "Idioma del sistema",
+          "Evita menús en inglés que confundan a mayores",
+          "Español"
+        ],
+        [
+          "Zona horaria (Timezone)",
+          "El modo noche usa la hora local del marco",
+          "Ciudad de destino (ej. Madrid, Lima, CDMX)"
+        ],
+        [
+          "Horario de sueño (Sleep Mode)",
+          "Que no ilumine la habitación de madrugada",
+          "Apagado 22:30 / Encendido 07:30"
+        ],
+        [
+          "Actualizaciones de firmware",
+          "En casas con Wi-Fi lento puede tardar 30 min",
+          "Actualizar al 100% en tu casa"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Invita a hermanos, primos y nietos antes del viaje"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Sorpresa colectiva al encenderlo en destino",
+      "text": "Genera el código Frameo o el enlace de invitación de Aura unos días antes de volar y compártelo en el grupo familiar de WhatsApp, siguiendo nuestra guía sobre [cómo varios familiares pueden enviar fotos al mismo marco](/enviar-fotos-desde-el-celular-y-familia/como-varios-familiares-pueden-enviar-fotos-al-mismo-marco-digital/). Así, apenas conectes el marco al Wi-Fi de tus padres, empezarán a aparecer fotos de toda la familia."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Enciende el marco y actualiza el software en casa",
+          "text": "Conéctalo a tu Wi-Fi rápido para que descargue cualquier actualización del sistema operativo antes del viaje."
+        },
+        {
+          "name": "Cambia el idioma a español y pon la hora de destino",
+          "text": "Aunque en tu casa marque otra hora, deja ya seleccionada la zona horaria donde vivirán tus padres."
+        },
+        {
+          "name": "Sube un álbum base de 50 a 100 fotos",
+          "text": "Si el marco guarda fotos en memoria local (Frameo/Uhale), ya funcionará incluso antes de conectarlo al Wi-Fi de ellos."
+        },
+        {
+          "name": "Apaga y empaca en equipaje de mano",
+          "text": "Mantén pulsado el botón de apagado completo y protégelo entre ropa suave dentro de tu mochila o maleta de cabina."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Qué hacer apenas llegues a casa de tus padres"
+    },
+    {
+      "type": "p",
+      "text": "Cuando llegues a su casa, solo te tomará dos minutos entrar en Ajustes > Wi-Fi, elegir la red de tus padres y escribir su contraseña. Si el marco tiene pantalla táctil, aprovecha para subir el tamaño de fuente de los pies de foto y ajustar el intervalo de transición a 15 o 30 segundos para que puedan mirar cada recuerdo con calma."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Desactiva los sonidos de notificación si el marco estará en el dormitorio.",
+        "Si llevas un adaptador de enchufe para 220V, pruébalo primero con el cargador.",
+        "Deja anotado en una tarjetita el código del marco por si algún familiar nuevo quiere unirse después."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Encuentra los marcos más fáciles de preconfigurar para viajar en las tarjetas de Amazon de esta página, o consulta al Asesor IA."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Si cambio la zona horaria antes de viajar, el marco seguirá funcionando en mi Wi-Fi?",
+      "a": "Sí, cambiar la zona horaria no afecta la conexión Wi-Fi; simplemente asegura que el reloj y la programación nocturna coincidan con el país de tus padres al llegar."
+    },
+    {
+      "q": "¿Se borran las fotos precargadas si desconecto el marco varios días durante el viaje?",
+      "a": "No, en marcos con memoria interna (Frameo, Uhale, Skylight) las fotos quedan guardadas de forma permanente aunque el marco pase semanas desenchufado."
+    },
+    {
+      "q": "¿Puedo preconfigurar un marco Aura antes de viajar si no conozco el Wi-Fi de mis padres?",
+      "a": "En Aura las fotos se almacenan en la nube, así que puedes vincular tu cuenta y cargar el álbum en la app; al llegar a casa de tus padres solo conectas el marco al Wi-Fi mediante Bluetooth desde tu celular."
+    }
+  ],
+  "related": [
+    "/configuracion-facil-y-regalo-a-distancia/como-preconfigurar-un-marco-digital-wifi-para-regalar-a-distancia/",
+    "/enviar-fotos-desde-el-celular-y-familia/como-varios-familiares-pueden-enviar-fotos-al-mismo-marco-digital/",
+    "/envios-internacionales-y-viajes/como-llevar-un-marco-digital-en-equipaje-de-mano-en-avion/",
+    "/envios-internacionales-y-viajes/que-pasa-con-la-hora-de-verano-dst-en-marcos-enviados-al-extranjero/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/preconfigurar-idioma-y-zona-horaria-antes-de-viajar-con-el-marco.webp"
+}

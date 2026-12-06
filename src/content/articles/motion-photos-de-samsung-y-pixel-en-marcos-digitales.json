@@ -1,0 +1,129 @@
+{
+  "slug": "motion-photos-de-samsung-y-pixel-en-marcos-digitales",
+  "pillar": "enviar-fotos-desde-el-celular-y-familia",
+  "path": "/enviar-fotos-desde-el-celular-y-familia/motion-photos-de-samsung-y-pixel-en-marcos-digitales/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "motion photos samsung pixel marcos digitales",
+  "title": "Motion Photos de Android (Samsung y Pixel) en Marcos Digitales: Guía de Envío",
+  "seoTitle": "Motion Photos de Android (Samsung y Pixel) en Marcos Digitales: Guía de Envío | eligetumarco.com",
+  "metaDescription": "Cómo enviar Motion Photos o Fotos en Movimiento de Samsung Galaxy y Google Pixel a marcos digitales Frameo, Aura y Skylight sin perder el mejor instante.",
+  "excerpt": "Aprende cómo se muestran las Motion Photos de Samsung y Google Pixel en un marco digital y cómo exportarlas en movimiento o en su mejor fotograma.",
+  "quickAnswer": "Las **Motion Photos (Foto en movimiento)** de teléfonos **Samsung Galaxy y Google Pixel** guardan un clip corto incrustado dentro del mismo archivo JPG. Al enviarlas a un marco digital (**Frameo, Aura o Skylight**), se muestran como **imagen fija estándar**; si quieres que el marco reproduzca ese segundo de movimiento, expórtalo primero como **video MP4** desde Samsung Gallery o Google Fotos.",
+  "readingMinutes": 5,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: Android smartphone capturing a moving child portrait and sending it to a digital frame, warm natural daylight, authentic home details, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Teléfono Android enviando una fotografía en movimiento de un niño hacia un marco digital familiar"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Quienes usan Android —especialmente teléfonos Samsung Galaxy o Google Pixel— suelen tener activada la opción de **Foto en movimiento** (*Motion Photo* o *Top Shot*). Es fantástica para capturar sonrisas espontáneas de niños o mascotas, pero al compartirla con un marco digital Wi-Fi conviene saber qué parte del archivo llega realmente a la pantalla de tus padres. Revisa también [cómo varios familiares pueden enviar fotos al mismo marco](/enviar-fotos-desde-el-celular-y-familia/como-varios-familiares-pueden-enviar-fotos-al-mismo-marco-digital/) y nuestra reseña del [Frameo 10.1 pulgadas de 32 GB](/resenas-marcos-digitales-wifi/frameo-10-1-pulgadas-32gb-marco-digital-tactil-resena/)."
+    },
+    {
+      "type": "h2",
+      "text": "Qué llega al marco cuando mandas una Motion Photo de Android"
+    },
+    {
+      "type": "table",
+      "caption": "Compatibilidad de Motion Photos en los principales ecosistemas",
+      "headers": [
+        "Teléfono / App origen",
+        "Envío directo a Frameo / Aura",
+        "Cómo mandar el clip en movimiento",
+        "Ventaja del JPG incrustado"
+      ],
+      "rows": [
+        [
+          "Samsung Galaxy (Galería)",
+          "Envía el fotograma principal fijo",
+          "Tocar 'Ver foto en movimiento' > Guardar como video",
+          "Cero errores de compatibilidad"
+        ],
+        [
+          "Google Pixel (Google Fotos)",
+          "Envía la toma principal fija",
+          "Menú > Exportar > Video",
+          "Permite elegir 'Mejor toma' antes de enviar"
+        ],
+        [
+          "Envío por email a Skylight",
+          "Adjunta solo la foto fija JPG",
+          "Enviar el MP4 exportado (requiere Plus)",
+          "Archivo ligero de 2–4 MB"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Usa 'Mejor toma' en Google Pixel y Samsung antes de enviar"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Elige el instante sin ojos cerrados",
+      "text": "Si en la foto principal el abuelo o el niño salieron movidos, abre la imagen en Google Fotos o Samsung Gallery, desliza hacia arriba (o pulsa 'Ver foto en movimiento'), elige un fotograma nítido del clip y guárdalo como copia antes de mandarlo al marco."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Revisa si prefieres foto fija o video corto",
+          "text": "Las fotos fijas son más relajadas para ver en el salón todo el día; reserva la exportación a video MP4 solo para risas, soplar velas o primeros pasos."
+        },
+        {
+          "name": "Exporta como video desde la galería Android",
+          "text": "En Google Fotos pulsa los tres puntos > Exportar > Video. En Samsung Gallery abre la foto, pulsa los tres puntos > Exportar > Video."
+        },
+        {
+          "name": "Sube el MP4 resultante desde la app del marco",
+          "text": "Tanto Frameo como Aura aceptan ese clip MP4 de 2 o 3 segundos sin necesidad de recortarlo."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cuidado con el peso si compartes por MicroSD"
+    },
+    {
+      "type": "p",
+      "text": "Al ser archivos JPG con un pequeño video escondido dentro, las Motion Photos pesan entre 6 MB y 12 MB en lugar de 3 MB. Si usas la app del marco por Wi-Fi, la app lo comprime y no hay problema; si copias cientos de archivos directo a una tarjeta MicroSD para Frameo, recuerda que siguen ocupando poco frente a 32 GB disponibles. Más consejos Android en [Enviar Fotos desde el Celular y Familia](/enviar-fotos-desde-el-celular-y-familia/)."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Desactiva la exportación en GIF si quieres buena calidad: elige siempre Video MP4.",
+        "En Samsung, puedes desactivar 'Foto en movimiento' para paisajes o arquitectura y ahorrar espacio.",
+        "Si tus familiares tienen iPhone y tú Android, ambos pueden enviar fotos al mismo marco sin notar ninguna diferencia."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Explora marcos compatibles con Android iOS y videos cortos en las tarjetas de Amazon de esta página o consulta al Asesor IA."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Aura reproduce el movimiento de las Motion Photos de Samsung como hace con las Live Photos de iPhone?",
+      "a": "No de forma automática con el formato de Samsung/Pixel; la app toma la imagen fija principal a menos que la exportes como video MP4."
+    },
+    {
+      "q": "¿Se ven borrosas las Motion Photos en un marco digital?",
+      "a": "No, la imagen principal tiene la resolución completa de la cámara. Solo los fotogramas secundarios extraídos de 'Mejor toma' pueden tener una resolución ligeramente menor, aunque suficiente para pantallas de 10 pulgadas."
+    },
+    {
+      "q": "¿Puedo enviar una Motion Photo por correo electrónico a Skylight?",
+      "a": "Sí, Skylight la recibirá y mostrará sin problemas como una fotografía fija normal."
+    }
+  ],
+  "related": [
+    "/enviar-fotos-desde-el-celular-y-familia/como-varios-familiares-pueden-enviar-fotos-al-mismo-marco-digital/",
+    "/resenas-marcos-digitales-wifi/frameo-10-1-pulgadas-32gb-marco-digital-tactil-resena/",
+    "/enviar-fotos-desde-el-celular-y-familia/como-enviar-live-photos-de-iphone-a-un-marco-digital/",
+    "/enviar-fotos-desde-el-celular-y-familia/como-enviar-fotos-de-telegram-al-marco-digital-de-abuelos/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/motion-photos-de-samsung-y-pixel-en-marcos-digitales.webp"
+}

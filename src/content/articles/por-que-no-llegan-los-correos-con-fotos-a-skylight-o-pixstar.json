@@ -1,0 +1,134 @@
+{
+  "slug": "por-que-no-llegan-los-correos-con-fotos-a-skylight-o-pixstar",
+  "pillar": "solucion-de-problemas-wifi-y-apps",
+  "path": "/solucion-de-problemas-wifi-y-apps/por-que-no-llegan-los-correos-con-fotos-a-skylight-o-pixstar/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "no llegan correos fotos skylight pixstar",
+  "title": "No Llegan los Emails con Fotos a Skylight o Pix‑Star: Lista Blanca y Tamaño Máximo",
+  "seoTitle": "No Llegan los Emails con Fotos a Skylight o Pix‑Star: Lista Blanca y Tamaño Máximo | eligetumarco.com",
+  "metaDescription": "Soluciona por qué no llegan las fotos enviadas por correo electrónico a tu marco Skylight o Pix-Star revisando tamaño de adjuntos, spam y lista blanca.",
+  "excerpt": "Enviaste fotos por email al marco Skylight o Pix-Star de tus padres, pero nunca aparecen en pantalla. Revisa los límites de peso y la lista de remitentes aprobados.",
+  "quickAnswer": "Si los correos con fotos no llegan a **Skylight** o **Pix‑Star**, comprueba que el peso total del email no supere los **20–25 MB**, que las imágenes vayan como **adjuntos JPEG** (no incrustadas ni en enlace de Google Drive) y que tu dirección esté aprobada en la **lista blanca de remitentes**.",
+  "readingMinutes": 5,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: Smartphone email screen showing approved sender whitelist confirmation for a digital frame, warm natural daylight, authentic home details, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Pantalla de correo en teléfono mostrando confirmación de remitente aprobado para marco digital"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "La gran ventaja de marcos como **Skylight** o **Pix‑Star** es que cualquier tío o nieto puede mandar recuerdos enviando un simple correo electrónico, sin instalar aplicaciones. Pero cuando ese email se pierde en el camino sin dar error aparente, suele haber un filtro de seguridad o un límite de tamaño detrás. Si ya conoces cómo funciona este sistema en la [reseña de Skylight Frame 10 pulgadas con envío por email](/resenas-marcos-digitales-wifi/skylight-frame-10-pulgadas-envio-por-email-resena/) y comprobaste que el marco sí tiene red según [qué hacer si el marco no conecta al Wi-Fi](/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/), revisa estos cuatro puntos."
+    },
+    {
+      "type": "h2",
+      "text": "Causas por las que Skylight o Pix‑Star rechazan un correo"
+    },
+    {
+      "type": "table",
+      "caption": "Errores comunes al enviar fotos por email a marcos digitales",
+      "headers": [
+        "Motivo del bloqueo",
+        "Qué ocurre",
+        "Cómo solucionarlo"
+      ],
+      "rows": [
+        [
+          "**Adjunto supera 20 – 25 MB**",
+          "El servidor rechaza el email silenciosamente",
+          "Enviar máximo **5–8 fotos** por correo"
+        ],
+        [
+          "**Remitente no aprobado**",
+          "Falta confirmar enlace en primer envío",
+          "Revisar carpeta **Spam** del remitente o aprobar en portal"
+        ],
+        [
+          "**Fotos pegadas en el cuerpo / enlaces**",
+          "Google Drive, iCloud Link o firma con logo",
+          "Adjuntar archivos **.JPG** reales"
+        ],
+        [
+          "**Correo mal escrito**",
+          "Confusión con `@ourskylight.com`",
+          "Guardar la dirección exacta en Contactos"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo verificar la lista blanca y probar un envío limpio"
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "El correo de confirmación suele caer en Spam",
+      "text": "Cuando un familiar escribe por primera vez al correo de **Skylight** (si la lista blanca está activa) o de **Pix‑Star**, el sistema puede enviarle un email automático pidiendo confirmar que es humano. Si no pulsa ese enlace, sus fotos quedarán retenidas."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Comprueba la dirección exacta del marco",
+          "text": "Verifica en los ajustes del marco o en tu portal web que estés escribiendo a `tunombre@ourskylight.com` (no `@gmail.com`) o tu dirección `@mypixstar.com`."
+        },
+        {
+          "name": "Revisa la lista de remitentes autorizados",
+          "text": "Entra al panel web o app de administración y añade manualmente los correos de toda la familia a la **Lista Blanca (Approved Senders)**."
+        },
+        {
+          "name": "Envía 2 fotos JPEG ligeras de prueba",
+          "text": "Haz una prueba adjuntando solo 2 fotos en formato **JPEG** (menos de 5 MB en total) y sin firma de imagen corporativa en tu correo."
+        },
+        {
+          "name": "Verifica si el iPhone envió un enlace de Mail Drop",
+          "text": "Si adjuntas 20 fotos desde iPhone, Apple Mail las convierte en un enlace de iCloud (*Mail Drop*); los marcos no descargan enlaces, solo adjuntos directos."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Consejos para enviar fotos desde Outlook, Gmail o Yahoo"
+    },
+    {
+      "type": "p",
+      "text": "Si envías desde **Gmail** o **Apple Mail**, elige el tamaño «Grande» o «Mediano» cuando el teléfono pregunte cómo adjuntar: cada foto pesará alrededor de 1 MB, lucirá perfecta en la pantalla de 10 pulgadas y podrás mandar hasta 15 por correo sin rozar el límite de 25 MB."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Evita firmas con iconos sociales**: Skylight a veces interpreta el logo de tu empresa en la firma como una foto y lo muestra en el marco.",
+        "**Usa el asunto como dedicatoria**: escribe una frase corta en el campo *Asunto* para que aparezca como subtítulo.",
+        "**Videos en Skylight**: requieren suscripción Skylight Plus; si no la tienes, envía únicamente fotografías."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "¿Quieres comparar si a tu familia le conviene más envío por correo (Skylight) o por app sin suscripción (Aura / Frameo)? Consulta al Asesor IA de eligetumarco.com o revisa los modelos en Amazon en esta página."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Cuánto tarda en aparecer una foto enviada por email en Skylight?",
+      "a": "Normalmente entre **1 y 3 minutos** si el marco está conectado a un Wi‑Fi estable."
+    },
+    {
+      "q": "¿Puedo enviar fotos en formato HEIC por correo a Skylight?",
+      "a": "Los servidores modernos suelen convertirlas, pero si notas que faltan fotos de iPhone, configura el envío en JPEG o «Tamaño grande» en Apple Mail."
+    },
+    {
+      "q": "¿Cómo evito que lleguen correos basura al marco de mis padres?",
+      "a": "Activa siempre el modo **Solo remitentes aprobados** en el panel de administración y nunca publiques la dirección email del marco en redes sociales."
+    }
+  ],
+  "related": [
+    "/resenas-marcos-digitales-wifi/skylight-frame-10-pulgadas-envio-por-email-resena/",
+    "/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/",
+    "/solucion-de-problemas-wifi-y-apps/como-actualizar-el-firmware-y-software-del-marco-por-wifi-paso-a-paso-en-menos-de-3-minutos/",
+    "/solucion-de-problemas-wifi-y-apps/como-ayudar-a-tus-abuelos-por-videollamada-a-reconectar-el-marco-en-casa-de-abuelos-mayores/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/por-que-no-llegan-los-correos-con-fotos-a-skylight-o-pixstar.webp"
+}

@@ -1,0 +1,133 @@
+{
+  "slug": "peso-volumetrico-y-medidas-de-cajas-de-marcos-en-courier",
+  "pillar": "envios-internacionales-y-viajes",
+  "path": "/envios-internacionales-y-viajes/peso-volumetrico-y-medidas-de-cajas-de-marcos-en-courier/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "peso volumetrico medidas cajas marcos courier",
+  "title": "Peso y Medidas de Cajas de Marcos Digitales (9\", 10.1\" y 15.6\") para Envíos Courier",
+  "seoTitle": "Peso y Medidas de Cajas de Marcos Digitales (9\", 10.1\" y 15.6\") para Envíos Courier | eligetumarco.com",
+  "metaDescription": "Peso real, peso volumétrico y medidas de cajas de marcos digitales de 9\", 10.1\" y 15.6\" para calcular el costo exacto en couriers y casilleros.",
+  "excerpt": "Datos reales de peso y dimensiones de cajas de marcos digitales (9, 10.1 y 15.6 pulgadas) para calcular el flete en casilleros de Miami y couriers.",
+  "quickAnswer": "Un marco digital de **9 o 10.1 pulgadas** en su caja original pesa entre **0.9 y 1.3 kg (2 a 2.8 lb)** y suele cobrarse por peso real en la mayoría de couriers. En cambio, un marco de **15.6 pulgadas** tiene una caja grande cuyo **peso volumétrico** puede duplicar la tarifa (entre 3.5 y 5 kg facturables).",
+  "readingMinutes": 5,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: Three neatly stacked retail boxes of 9-inch, 10.1-inch and 15.6-inch digital frames with tape measure, warm natural daylight, authentic home details, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Tres cajas de marcos digitales de 9, 10.1 y 15.6 pulgadas apiladas ordenadamente junto a una cinta métrica"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Cuando compras un marco digital en Amazon EE. UU. y lo envías a través de un casillero en Miami hacia Perú, Ecuador, Panamá o Venezuela, el costo del flete aéreo no siempre depende solo del peso en báscula. Muchos couriers cobran el mayor entre el peso físico y el peso volumétrico. Conocer las medidas aproximadas antes de comprar —especialmente si estás valorando un modelo grande de nuestra guía de [marcos digitales de 15 pulgadas](/marcos-por-tamano-y-pantalla/mejores-marcos-digitales-grandes-15-pulgadas-para-pared-y-abuelos/)— te ayuda a evitar sorpresas en la factura."
+    },
+    {
+      "type": "h2",
+      "text": "Peso físico y medidas de caja según el tamaño del marco"
+    },
+    {
+      "type": "table",
+      "caption": "Estimación de peso y volumen de envío por tamaño de marco (en caja original)",
+      "headers": [
+        "Tamaño de marco",
+        "Medidas aprox. de caja",
+        "Peso físico aprox.",
+        "Peso volumétrico (L×A×H / 166 lb)"
+      ],
+      "rows": [
+        [
+          "9 pulgadas (ej. Aura Mason)",
+          "27 × 23 × 7 cm",
+          "1.0 kg (2.2 lb)",
+          "~1.6 lb (paga peso físico)"
+        ],
+        [
+          "10.1 pulgadas (Frameo / Aura Carver)",
+          "32 × 23 × 7 cm",
+          "1.1 – 1.3 kg (2.4–2.8 lb)",
+          "~1.9 lb (paga peso físico)"
+        ],
+        [
+          "15.6 pulgadas (Frameo / Walden)",
+          "45 × 34 × 9 cm",
+          "2.4 – 2.9 kg (5.3–6.4 lb)",
+          "~5.0 – 6.2 lb (ojo con caja Amazon extra)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "El peligro de la caja exterior sobredimensionada de Amazon"
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "Pide reempaque si Amazon usa una caja gigante",
+      "text": "A veces Amazon envía un marco de 10 pulgadas dentro de una caja enorme llena de bolsas de aire. Si tu courier factura por peso volumétrico sin reempacar, podrías pagar el triple de envío. Activa la opción 'Reempaque / Quitar caja exterior' si tu casillero lo permite (manteniendo siempre la caja original del marco)."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Revisa 'Product Dimensions' y 'Item Weight' en Amazon",
+          "text": "Ten en cuenta que el peso del producto solo es menor que el 'Shipping Weight' con caja y cargador."
+        },
+        {
+          "name": "Calcula el peso volumétrico de tu courier",
+          "text": "En EE. UU. la fórmula aérea estándar es (Largo × Ancho × Alto en pulgadas) / 166 para libras, o en cm / 5000 para kilos."
+        },
+        {
+          "name": "Evita consolidar con objetos pesados que aplasten",
+          "text": "Si consolidas el marco con ropa o libros en tu casillero, pide protección adicional alrededor del cristal."
+        },
+        {
+          "name": "Valora si compensa pasar de 10.1\" a 15.6\"",
+          "text": "Un marco de 15.6 pulgadas suele costar entre $35 y $60 USD adicionales solo en flete internacional frente a uno de 10.1\"."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "El tamaño más rentable para enviar por courier"
+    },
+    {
+      "type": "p",
+      "text": "Si buscas el equilibrio perfecto entre buena visibilidad para tus padres y un costo de envío razonable por casillero, los marcos de 9 pulgadas 4:3 como el [Aura Mason 2K](/resenas-marcos-digitales-wifi/aura-mason-9-pulgadas-2k-marco-digital-formato-4-3-resena/) o los de 10.1 pulgadas son imbatibles: pesan poco más de dos libras, viajan bien protegidos en sus cajas compactas y rara vez disparan recargos por volumen."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Un marco de 10.1\" suele costar entre $15 y $28 USD de flete Miami-Latam.",
+        "No retires la caja original de fábrica del marco porque lleva la espuma moldeada que protege el panel.",
+        "Si tu courier cobra seguro opcional (1%–3%), vale la pena activarlo en marcos de más de $150 USD."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Consulta las fichas y dimensiones de los marcos de 9\", 10.1\" y 15.6\" en las tarjetas de Amazon de esta página, o pregunta al Asesor IA."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo pedirle a mi casillero que bote la caja de fábrica del marco para ahorrar peso?",
+      "a": "No es recomendable: la caja original del marco contiene los moldes de espuma o cartón que protegen el cristal. Lo ideal es quitar únicamente la caja marrón exterior de Amazon si es muy grande."
+    },
+    {
+      "q": "¿Cuánto pesa aproximadamente un Aura Carver de 10.1 pulgadas con caja?",
+      "a": "El paquete de fábrica completo pesa alrededor de 1.25 kg (2.75 libras), incluyendo el marco, su cable trenzado y el embalaje protector."
+    },
+    {
+      "q": "¿Los marcos de 15 pulgadas caben en casilleros estándar de envío aéreo?",
+      "a": "Sí, entran sin problema en carga aérea estándar de courier, pero su tarifa será proporcionalmente más alta por el volumen de la caja."
+    }
+  ],
+  "related": [
+    "/marcos-por-tamano-y-pantalla/mejores-marcos-digitales-grandes-15-pulgadas-para-pared-y-abuelos/",
+    "/resenas-marcos-digitales-wifi/aura-mason-9-pulgadas-2k-marco-digital-formato-4-3-resena/",
+    "/envios-internacionales-y-viajes/como-enviar-marco-a-ecuador-costa-rica-panama-y-caribe/",
+    "/envios-internacionales-y-viajes/proteger-pantalla-de-marco-de-15-pulgadas-en-mudanzas/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/peso-volumetrico-y-medidas-de-cajas-de-marcos-en-courier.webp"
+}

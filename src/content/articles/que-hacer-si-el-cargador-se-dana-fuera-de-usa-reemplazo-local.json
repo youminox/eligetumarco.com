@@ -1,0 +1,134 @@
+{
+  "slug": "que-hacer-si-el-cargador-se-dana-fuera-de-usa-reemplazo-local",
+  "pillar": "envios-internacionales-y-viajes",
+  "path": "/envios-internacionales-y-viajes/que-hacer-si-el-cargador-se-dana-fuera-de-usa-reemplazo-local/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "cargador dana fuera usa reemplazo local marco",
+  "title": "Cómo Conseguir un Cargador Compatible si el Original Falla en Otro País (Voltaje y Polaridad)",
+  "seoTitle": "Cómo Conseguir un Cargador Compatible si el Original Falla en Otro País (Voltaje y Polaridad) | eligetumarco.com",
+  "metaDescription": "Cómo conseguir un cargador compatible para tu marco digital si el original se daña en otro país: voltaje, amperaje, polaridad y conector exactos.",
+  "excerpt": "Guía de emergencia para reemplazar un cargador dañado o perdido de un marco digital fuera de EE. UU. sin quemar el equipo: voltios, amperios y polaridad.",
+  "quickAnswer": "Si el cargador del marco digital se daña fuera de EE. UU., no compres cualquiera al azar: el reemplazo debe tener el **mismo voltaje exacto (5V o 12V)**, **amperaje igual o superior (ej. 2A o 3A)** y **polaridad positiva al centro**. Si tu marco usa **USB-C**, cualquier cargador certificado de celular de 5V/2A sirve.",
+  "readingMinutes": 5,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: Close-up of DC barrel power tips and voltage polarity diagram beside a digital frame, warm natural daylight, authentic home details, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Primer plano de puntas de cargador DC y diagrama de polaridad eléctrica junto a un marco digital"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Un pico de voltaje durante una tormenta o una mascota que muerde el cable pueden dejar el marco digital apagado justo cuando tus padres están en otro país. Como vimos en nuestra guía sobre [problemas de conexión y encendido](/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/), una fuente defectuosa también provoca reinicios continuos. Por suerte, conseguir un reemplazo local en cualquier tienda de electrónica es fácil si respetas tres reglas eléctricas básicas."
+    },
+    {
+      "type": "h2",
+      "text": "Las 3 reglas de oro para comprar un cargador de reemplazo"
+    },
+    {
+      "type": "table",
+      "caption": "Reglas de compatibilidad para sustituir el cargador de un marco digital",
+      "headers": [
+        "Parámetro",
+        "Regla obligatoria",
+        "Ejemplo correcto (original 5V 2A)"
+      ],
+      "rows": [
+        [
+          "Voltaje (V)",
+          "Debe ser EXACTO al original",
+          "5V (nunca pongas 9V ni 12V)"
+        ],
+        [
+          "Amperaje (A)",
+          "Igual o MAYOR al original",
+          "2A, 2.4A o 3A (nunca 1A)"
+        ],
+        [
+          "Polaridad (solo clavija redonda)",
+          "Positivo al centro (estándar)",
+          "Símbolo -( o + al centro"
+        ],
+        [
+          "Diámetro punta DC",
+          "Debe encajar firme sin bailar",
+          "Común: 3.5×1.35 mm o 5.5×2.1 mm"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "El error mortal de confundir un cargador de 5V con uno de 12V"
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "La punta redonda puede entrar igual y quemar el marco",
+      "text": "Muchos routers y decodificadores de TV usan enchufes redondos de 12V que entran físicamente en marcos Frameo de 5V. Si conectas 12V en un marco de 5V, quemarás la placa madre al instante. Lee siempre la etiqueta del marco trasero antes de enchufar."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Lee la entrada de corriente en la parte trasera del marco",
+          "text": "Si el cargador original se perdió, busca junto al orificio del marco donde suele poner 'DC IN: 5V 2A' o '12V 1.5A'."
+        },
+        {
+          "name": "Lleva el marco o el cable dañado a la tienda local",
+          "text": "En una tienda de electrónica o ferretería podrán medir exactamente el diámetro de la punta redonda."
+        },
+        {
+          "name": "Elige adaptadores universales regulados con cuidado",
+          "text": "Si compras un adaptador multivoltaje con selector, fija el selector en el voltaje correcto y asegúralo con cinta para que nadie lo mueva."
+        },
+        {
+          "name": "Si el marco tiene puerto USB-C",
+          "text": "Basta con un cargador de teléfono estándar de marca conocida (5V/2A o superior) y un cable USB-A a USB-C nuevo."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Qué pasa si el marco es de 32 GB y sospechas que la memoria sufrió"
+    },
+    {
+      "type": "p",
+      "text": "Si el marco se apagó por un corte de luz y consigues el cargador correcto, en la gran mayoría de casos volverá a encender mostrando todas sus fotos intactas. Si tienes dudas sobre cómo respaldar tus recuerdos en el futuro, consulta nuestra guía de [capacidad y copias de seguridad](/almacenamiento-nube-microsd-y-privacidad/cuantas-fotos-caben-en-16gb-32gb-y-64gb-en-un-marco-digital/)."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Un amperaje mayor (ej. usar 3A en un marco que pide 2A) es 100% seguro: el marco solo toma lo que necesita.",
+        "Un voltaje mayor (ej. 12V en lugar de 5V) daña el equipo de inmediato.",
+        "En marcas como Aura Carver puedes contactar a soporte para confirmar las medidas exactas de su conector DC."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Revisa modelos modernos con carga USB-C fácil de reemplazar en las tarjetas de Amazon de esta página, o consulta al Asesor IA."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo usar el cargador de una tablet o iPad en un marco digital?",
+      "a": "Solo si el marco se conecta mediante cable USB (USB-C o microUSB) y pide 5V. Si el marco usa clavija redonda DC, nunca uses cargadores sin comprobar voltios y diámetro."
+    },
+    {
+      "q": "¿Por qué el marco enciende un segundo y se apaga con el cargador nuevo?",
+      "a": "Eso suele ocurrir cuando el cargador nuevo entrega el voltaje correcto (5V) pero no tiene suficientes amperios (por ejemplo, es de 1A cuando el marco necesita 2A)."
+    },
+    {
+      "q": "¿Dónde consigo el cable original si es un modelo Aura o Skylight?",
+      "a": "Tanto Aura como Skylight venden cables de repuesto en sus tiendas oficiales o por Amazon en EE. UU., aunque en el extranjero un equivalente certificado con el mismo voltaje y punta funciona igual."
+    }
+  ],
+  "related": [
+    "/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/",
+    "/almacenamiento-nube-microsd-y-privacidad/cuantas-fotos-caben-en-16gb-32gb-y-64gb-en-un-marco-digital/",
+    "/envios-internacionales-y-viajes/diferencias-entre-marcos-con-enchufe-usb-c-vs-clavija-fija/",
+    "/envios-internacionales-y-viajes/marcos-digitales-de-amazon-usa-son-110v-o-220v-multivoltaje/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/que-hacer-si-el-cargador-se-dana-fuera-de-usa-reemplazo-local.webp"
+}

@@ -1,0 +1,134 @@
+{
+  "slug": "solucion-cuando-la-app-dice-dispositivo-ya-vinculado-a-otra-cuenta",
+  "pillar": "solucion-de-problemas-wifi-y-apps",
+  "path": "/solucion-de-problemas-wifi-y-apps/solucion-cuando-la-app-dice-dispositivo-ya-vinculado-a-otra-cuenta/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "dispositivo ya vinculado otra cuenta marco",
+  "title": "Error «Marco Ya Vinculado a Otra Cuenta»: Cómo Liberarlo Paso a Paso",
+  "seoTitle": "Error «Marco Ya Vinculado a Otra Cuenta»: Cómo Liberarlo Paso a Paso | eligetumarco.com",
+  "metaDescription": "Resuelve el error 'Dispositivo ya vinculado a otra cuenta' en marcos Aura, Nixplay o Skylight comprados reacondicionados o regalados hoy.",
+  "excerpt": "Si compraste un marco de segunda mano o reacondicionado y la app dice que ya pertenece a otra cuenta, así puedes liberar el número de serie paso a paso.",
+  "quickAnswer": "El aviso **«Marco ya vinculado a otra cuenta»** aparece en equipos **Aura**, **Nixplay** o **Skylight** que no fueron desvinculados por el dueño anterior. Si no puedes contactar al vendedor, envía una foto de la etiqueta trasera con el **número de serie** y tu **recibo de Amazon** al soporte oficial para liberarlo.",
+  "readingMinutes": 5,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: Smartphone showing frame serial number verification screen for account unlinking, warm natural daylight, authentic home details, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Teléfono mostrando pantalla de verificación de número de serie para desvincular un marco digital"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Comprar un marco reacondicionado en Amazon Warehouse o heredar uno de otro familiar es una gran forma de ahorrar, hasta que intentas configurarlo y la aplicación te bloquea con el mensaje de **dispositivo ya vinculado a otra cuenta**. A diferencia de Frameo —que usa códigos locales temporales—, marcas basadas en la nube como **Aura**, **Nixplay** y **Skylight** asocian el número de serie de fábrica a un correo propietario. Si ya seguiste los pasos de [qué hacer si el marco no conecta al Wi-Fi](/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/) o estás aprendiendo a [preconfigurar un marco para regalar a distancia](/configuracion-facil-y-regalo-a-distancia/como-preconfigurar-un-marco-digital-wifi-para-regalar-a-distancia/), aquí tienes cómo desbloquearlo legalmente."
+    },
+    {
+      "type": "h2",
+      "text": "Cómo gestiona cada marca el bloqueo por cuenta anterior"
+    },
+    {
+      "type": "table",
+      "caption": "Requisitos para liberar un marco digital vinculado a otro propietario",
+      "headers": [
+        "Marca",
+        "¿Basta con resetear el marco?",
+        "Cómo se libera la propiedad"
+      ],
+      "rows": [
+        [
+          "**Nixplay**",
+          "**No** (bloqueo en servidor)",
+          "El dueño anterior lo borra en su app o soporte pide factura + S/N"
+        ],
+        [
+          "**Aura (Carver / Mason)**",
+          "**Parcial**",
+          "Restablecer en app dueño o contactar soporte con número de serie"
+        ],
+        [
+          "**Skylight Frame**",
+          "**No**",
+          "Ticket de soporte con el email antiguo o recibo de compra"
+        ],
+        [
+          "**Frameo / Dragon Touch**",
+          "**Sí (100 % local)**",
+          "Un restablecimiento de fábrica borra todas las cuentas vinculadas"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Pasos para solicitar la liberación al soporte oficial"
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "Conserva siempre el comprobante de compra",
+      "text": "Por seguridad y para evitar reventa de equipos robados, **Nixplay** y **Aura** exigirán una captura del pedido de Amazon o ticket de tienda antes de desvincular un número de serie."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Localiza el número de serie (S/N)",
+          "text": "Busca la etiqueta blanca en la parte trasera del marco o en la base; haz una foto nítida donde se lea completo."
+        },
+        {
+          "name": "Pide al familiar o vendedor que lo desvincule",
+          "text": "Si era de un pariente, basta con que entre a su app, vaya a Ajustes del marco y pulse **Eliminar marco** o **Desvincular**."
+        },
+        {
+          "name": "Abre ticket en el soporte oficial",
+          "text": "Si es reacondicionado de Amazon, escribe al soporte de **Aura** o **Nixplay** adjuntando: foto del S/N, factura PDF y el correo de tu nueva cuenta."
+        },
+        {
+          "name": "Completa la nueva vinculación",
+          "text": "En 24-48 horas hábiles te confirmarán la liberación; reinicia el marco y sigue el asistente de bienvenida desde cero."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Alternativa rápida si compraste en Amazon Warehouse"
+    },
+    {
+      "type": "p",
+      "text": "Si el vendedor de segunda mano no responde o necesitas el marco listo para un cumpleaños esta misma semana, recuerda que en Amazon puedes solicitar cambio por otra unidad dentro de los 30 días indicando «Artículo previamente registrado». Así evitas esperar trámites de soporte."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Revisa antes de regalar**: enciende siempre un marco reacondicionado en tu casa antes de enviarlo a tus padres.",
+        "**Frameo no tiene este bloqueo**: si compras usado sin factura, un equipo Frameo se limpia con un simple reset de fábrica.",
+        "**Verifica el correo en Skylight**: si cambiaste el nombre del marco (`@ourskylight.com`), soporte puede reasignarlo."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "¿Prefieres estrenar un marco nuevo libre de bloqueos y listo para configurar a distancia? Consulta al Asesor IA de eligetumarco.com o revisa modelos nuevos en Amazon en esta página."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Un restablecimiento de fábrica con el botón trasero libera una cuenta de Nixplay?",
+      "a": "No. El botón físico borra la configuración Wi‑Fi local, pero el vínculo entre el número de serie y el correo vive en los servidores de Nixplay."
+    },
+    {
+      "q": "¿Cuánto tarda el soporte de Aura en desvincular un marco reacondicionado?",
+      "a": "Habitualmente entre 1 y 2 días laborables una vez que envías la foto del número de serie y el comprobante de compra."
+    },
+    {
+      "q": "¿Puedo vincular el mismo marco Aura a dos cuentas familiares distintas?",
+      "a": "El marco tiene un propietario o administradores, pero puedes invitar a ilimitados familiares gratis a ese mismo marco sin desvincularlo."
+    }
+  ],
+  "related": [
+    "/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/",
+    "/configuracion-facil-y-regalo-a-distancia/como-preconfigurar-un-marco-digital-wifi-para-regalar-a-distancia/",
+    "/solucion-de-problemas-wifi-y-apps/como-actualizar-el-firmware-y-software-del-marco-por-wifi-paso-a-paso-en-menos-de-3-minutos/",
+    "/solucion-de-problemas-wifi-y-apps/como-ayudar-a-tus-abuelos-por-videollamada-a-reconectar-el-marco-en-casa-de-abuelos-mayores/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/solucion-cuando-la-app-dice-dispositivo-ya-vinculado-a-otra-cuenta.webp"
+}

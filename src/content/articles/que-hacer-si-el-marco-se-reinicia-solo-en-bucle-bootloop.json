@@ -1,0 +1,134 @@
+{
+  "slug": "que-hacer-si-el-marco-se-reinicia-solo-en-bucle-bootloop",
+  "pillar": "solucion-de-problemas-wifi-y-apps",
+  "path": "/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-se-reinicia-solo-en-bucle-bootloop/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "marco digital reinicia solo bucle bootloop",
+  "title": "Mi Marco Digital Se Reinicia Solo Cada 5 Minutos: Causas de Voltaje y Solución",
+  "seoTitle": "Mi Marco Digital Se Reinicia Solo Cada 5 Minutos: Causas de Voltaje y Solución | eligetumarco.com",
+  "metaDescription": "Soluciona reinicios constantes o bucle infinito (bootloop) en marcos Frameo y Dragon Touch descartando fallos del cargador 5V 2A y MicroSD.",
+  "excerpt": "Si el marco digital se apaga y vuelve al logotipo cada pocos minutos, antes de darlo por muerto revisa el adaptador de corriente y la tarjeta MicroSD.",
+  "quickAnswer": "El **80 % de los reinicios en bucle (bootloop)** en marcos **Frameo** y **Dragon Touch** se deben a un **adaptador de corriente debilitado** que cae de voltaje al encender el Wi‑Fi, o a una **MicroSD corrupta**. Prueba otro cargador certificado **5V 2A** y retira la tarjeta SD para probar.",
+  "readingMinutes": 5,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: Technician-style desk check testing a digital photo frame with a verified 5V 2A power adapter, warm natural daylight, authentic home details, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Comprobación técnica de un marco digital con un adaptador de corriente certificado 5V 2A"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Ves el logotipo de inicio, la pantalla ilumina con fuerza y, justo cuando está a punto de mostrar la primera foto de tus hijos, se apaga de golpe y vuelve a empezar. Ese bucle infinito (*bootloop*) asusta mucho, pero rara vez implica una placa base quemada. En marcos económicos el transformador de pared es el componente que más sufre con el tiempo, y una caída de amperaje reinicia el chip al instante. Tras descartar fallos de red en [qué hacer si el marco no conecta al Wi-Fi](/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/) y revisar la salud de la memoria en [cuántas fotos caben en 16 GB, 32 GB y 64 GB](/almacenamiento-nube-microsd-y-privacidad/cuantas-fotos-caben-en-16gb-32gb-y-64gb-en-un-marco-digital/), aplica estas pruebas."
+    },
+    {
+      "type": "h2",
+      "text": "Causas principales del reinicio cada pocos minutos"
+    },
+    {
+      "type": "table",
+      "caption": "Diagnóstico de reinicios automáticos según el momento del fallo",
+      "headers": [
+        "Cuándo ocurre el reinicio",
+        "Causa más probable",
+        "Prueba de descarte"
+      ],
+      "rows": [
+        [
+          "**Al arrancar el Wi‑Fi o subir el brillo**",
+          "Fuente de poder agotada (menos de **2A** reales)",
+          "Probar otro cargador **5V 2A** o cable USB-C bueno"
+        ],
+        [
+          "**Justo al leer la galería**",
+          "Archivo corrupto o **MicroSD defectuosa**",
+          "Retirar la MicroSD y encender sin ella"
+        ],
+        [
+          "**Tras una actualización interrumpida**",
+          "Partición de sistema dañada",
+          "Entrar a modo recuperación / Hard Reset"
+        ],
+        [
+          "**Tras varias horas encendido**",
+          "Sobrecalentamiento en espacio cerrado",
+          "Colocar en lugar ventilado y bajar brillo"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo diagnosticar el fallo eléctrico y de software"
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "Verifica siempre el voltaje antes de cambiar el cable",
+      "text": "Muchos marcos de 10.1\" usan **5V 2A**, pero algunos modelos grandes de 15.6\" utilizan **12V 1.5A o 2A**. Conectar un cargador de 12V en una entrada de 5V quemará el equipo de inmediato."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Retira la tarjeta MicroSD y memorias USB",
+          "text": "Apaga el marco, saca cualquier tarjeta SD o pendrive y vuelve a encenderlo; si arranca normal, la tarjeta estaba dañada."
+        },
+        {
+          "name": "Cambia el adaptador de corriente (mismo voltaje)",
+          "text": "Si usa USB-C, prueba un cargador de teléfono fiable de **5V 2A / 3A**. Si usa clavija redonda DC, verifica que sea exactamente **5V** (o **12V** según etiqueta) y al menos el mismo amperaje."
+        },
+        {
+          "name": "Enchufa directo a la pared",
+          "text": "Salta temporalmente regletas viejas o alargadores flojos para descartar falsos contactos."
+        },
+        {
+          "name": "Realiza un reinicio de fábrica si llega al menú",
+          "text": "Si logras que aguante encendido 2 minutos, haz copia en MicroSD y restaura ajustes de fábrica para limpiar caché dañada."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cuándo tramitar reemplazo en Amazon"
+    },
+    {
+      "type": "p",
+      "text": "Si el marco sigue reiniciándose en bucle incluso con un adaptador nuevo certificado, sin tarjeta MicroSD y tras probar otro enchufe de la casa, existe un fallo en la memoria flash eMMC o en el regulador interno de la placa. En ese caso, lo más práctico es aprovechar la garantía de 1 año o la devolución de Amazon."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Revisa el conector DC trasero**: si baila al tocarlo, la soldadura interna puede haberse aflojado por tirones del cable.",
+        "**Evita cables USB demasiado largos y finos**: los cables de 3 metros baratos pierden voltaje en el trayecto.",
+        "**Mantén las rejillas traseras libres**: no apoyes el marco contra cortinas o cojines que tapen la ventilación."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "¿Necesitas un reemplazo fiable o un cargador certificado para tu marco? Consulta al Asesor IA de eligetumarco.com o revisa los modelos recomendados en Amazon en esta página."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo usar un cargador de iPad o Samsung rápido en un marco USB-C?",
+      "a": "Sí, los cargadores USB-C certificados entregan 5V 2A/3A por defecto de forma segura si el marco no negocia carga rápida."
+    },
+    {
+      "q": "¿El bucle de reinicios borra mis fotos guardadas en la memoria interna?",
+      "a": "Por sí solo no las borra, pero los apagones bruscos repetidos pueden terminar corrompiendo la partición de datos si no se corrige el cargador."
+    },
+    {
+      "q": "¿Por qué se reinicia justo a la misma hora cada día?",
+      "a": "Revisa el menú de «Modo reposo» o «Reinicio programado»; algunos usuarios activan sin querer un temporizador de apagado diario."
+    }
+  ],
+  "related": [
+    "/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/",
+    "/almacenamiento-nube-microsd-y-privacidad/cuantas-fotos-caben-en-16gb-32gb-y-64gb-en-un-marco-digital/",
+    "/solucion-de-problemas-wifi-y-apps/como-actualizar-el-firmware-y-software-del-marco-por-wifi-paso-a-paso-en-menos-de-3-minutos/",
+    "/solucion-de-problemas-wifi-y-apps/como-ayudar-a-tus-abuelos-por-videollamada-a-reconectar-el-marco-en-casa-de-abuelos-mayores/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/que-hacer-si-el-marco-se-reinicia-solo-en-bucle-bootloop.webp"
+}

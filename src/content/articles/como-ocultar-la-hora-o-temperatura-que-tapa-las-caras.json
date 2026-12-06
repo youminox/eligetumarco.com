@@ -1,0 +1,134 @@
+{
+  "slug": "como-ocultar-la-hora-o-temperatura-que-tapa-las-caras",
+  "pillar": "solucion-de-problemas-wifi-y-apps",
+  "path": "/solucion-de-problemas-wifi-y-apps/como-ocultar-la-hora-o-temperatura-que-tapa-las-caras/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "ocultar hora temperatura tapa caras marco",
+  "title": "Cómo Quitar o Mover el Reloj y Clima si Tapan los Rostros en tu Marco Digital",
+  "seoTitle": "Cómo Quitar o Mover el Reloj y Clima si Tapan los Rostros en tu Marco Digital | eligetumarco.com",
+  "metaDescription": "Aprende a ocultar, mover o reducir el reloj y el widget del clima si tapan los rostros en tu marco digital Frameo o Dragon Touch fácilmente.",
+  "excerpt": "¿El reloj gigante o el pronóstico del tiempo tapan la cara de tus nietos en el marco digital? Te enseñamos cómo desactivarlos o moverlos de esquina.",
+  "quickAnswer": "En **Frameo** y **Dragon Touch**, puedes ocultar el reloj y el clima entrando en **Ajustes > Pantalla > Mostrar reloj / Mostrar tiempo** y desactivando los interruptores. También conviene revisar el **modo de encuadre** para que no recorte rostros hacia las esquinas.",
+  "readingMinutes": 5,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: Digital photo frame screen before and after hiding the corner weather widget over a portrait, warm natural daylight, authentic home details, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Pantalla de marco digital comparando vista con widget de clima sobre un retrato y vista limpia"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Los widgets de reloj y temperatura son muy útiles para que los abuelos consulten la hora de un vistazo, pero en retratos verticales o fotos grupales cerradas muchas veces caen justo encima de una sonrisa. Afortunadamente, no tienes que resignarte a ver los rostros tapados. Además de ajustar el formato de pantalla como explicamos en [proporción 4:3 vs 16:10 en marcos digitales](/guia-de-pantallas-resolucion-y-formatos/proporcion-4-3-vs-16-10-en-marcos-digitales-fotos-de-celular/) y descartar otros ajustes en [qué hacer si el marco no conecta al Wi-Fi](/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/), puedes personalizar las superposiciones en menos de un minuto."
+    },
+    {
+      "type": "h2",
+      "text": "Opciones de reloj y subtítulos según el sistema del marco"
+    },
+    {
+      "type": "table",
+      "caption": "Cómo controlar los elementos superpuestos en pantalla",
+      "headers": [
+        "Marca / Sistema",
+        "¿Se puede ocultar reloj y clima?",
+        "Dónde está el ajuste"
+      ],
+      "rows": [
+        [
+          "**Frameo**",
+          "**Sí (independientes)**",
+          "Ajustes > Pantalla > **Mostrar reloj / Mostrar tiempo**"
+        ],
+        [
+          "**Dragon Touch / Uhale**",
+          "**Sí**",
+          "Ajustes > Preferencias de pantalla > Reloj / Clima"
+        ],
+        [
+          "**Aura (Carver / Mason)**",
+          "Diseño limpio sin reloj fijo",
+          "Los subtítulos se muestran brevemente o se ocultan en app"
+        ],
+        [
+          "**Skylight Frame**",
+          "Opcional en ajustes",
+          "Menú táctil > Configuración > Mostrar fecha/hora"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo limpiar la pantalla y mejorar el encuadre de retratos"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Combina ocultar el reloj con «Ajustar al marco»",
+      "text": "Muchas veces el reloj tapa una frente porque el marco está haciendo **zoom automático (Rellenar marco)**. Si cambias a **Ajustar foto completa** o encuadras manualmente desde la app antes de enviar, las caras quedan centradas y limpias."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Abre Ajustes de Pantalla en el marco",
+          "text": "Toca el centro de la pantalla, pulsa el icono de engranaje y entra en el apartado **Pantalla** (Display)."
+        },
+        {
+          "name": "Desactiva Reloj y Clima si estorban",
+          "text": "Apaga **Mostrar reloj** y **Mostrar el tiempo** (o elige el tamaño de texto pequeño si el firmware lo permite)."
+        },
+        {
+          "name": "Revisa la posición de los subtítulos",
+          "text": "En Frameo puedes elegir si los pies de foto desaparecen tras unos segundos o permanecen ocultos."
+        },
+        {
+          "name": "Ajusta el recorte por foto desde tu celular",
+          "text": "Al enviar una foto en Frameo o Aura, usa el editor previo para deslizar el rostro hacia el centro antes de pulsar Enviar."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Qué hacer si tus padres sí quieren ver la hora"
+    },
+    {
+      "type": "p",
+      "text": "Si tus padres usan el marco como reloj de mesita de noche, en lugar de quitarlo por completo puedes activar el **modo de foto completa sin recorte** (que deja pequeñas bandas laterales oscuras donde descansa mejor el texto) o girar el marco a posición horizontal/vertical acorde a la mayoría de tus fotos."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Desactiva el clima si no conecta bien**: si el widget del tiempo marca siempre 0 °C o error, ocultarlo limpia la interfaz.",
+        "**En Aura la prioridad es la fotografía**: Aura prescinde de widgets invasivos para parecer un cuadro impreso.",
+        "**Usa textos breves**: subtítulos de una línea evitan que la barra inferior tape barbillas o cuellos."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "¿Prefieres un marco con estética de galería limpia sin widgets que tapen tus fotos? Consulta al Asesor IA de eligetumarco.com o compara Aura y Frameo en Amazon en esta página."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo mover el reloj de la esquina inferior izquierda a la superior?",
+      "a": "La mayoría de versiones de Frameo tienen una posición fija en la esquina inferior; solo permiten activarlo, desactivarlo o elegir formato 12h/24h."
+    },
+    {
+      "q": "¿Si oculto el clima se ahorra batería o datos?",
+      "a": "No tiene batería, pero sí evitas que el marco consulte servidores meteorológicos innecesarios si la conexión en casa de tus padres es lenta."
+    },
+    {
+      "q": "¿Por qué en algunas fotos el marco corta la cabeza de las personas?",
+      "a": "Eso se debe al modo «Rellenar pantalla» cuando envías una foto vertical a un marco horizontal; cambia a «Ajustar al marco» o usa el recorte inteligente."
+    }
+  ],
+  "related": [
+    "/guia-de-pantallas-resolucion-y-formatos/proporcion-4-3-vs-16-10-en-marcos-digitales-fotos-de-celular/",
+    "/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/",
+    "/solucion-de-problemas-wifi-y-apps/como-actualizar-el-firmware-y-software-del-marco-por-wifi-paso-a-paso-en-menos-de-3-minutos/",
+    "/solucion-de-problemas-wifi-y-apps/como-ayudar-a-tus-abuelos-por-videollamada-a-reconectar-el-marco-en-casa-de-abuelos-mayores/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/como-ocultar-la-hora-o-temperatura-que-tapa-las-caras.webp"
+}

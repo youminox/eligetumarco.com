@@ -1,0 +1,134 @@
+{
+  "slug": "solucion-si-los-subtitulos-de-las-fotos-salen-cortados",
+  "pillar": "solucion-de-problemas-wifi-y-apps",
+  "path": "/solucion-de-problemas-wifi-y-apps/solucion-si-los-subtitulos-de-las-fotos-salen-cortados/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "subtitulos fotos salen cortados marco",
+  "title": "Subtítulos Cortados en el Marco Digital: Límite de Caracteres y Tamaño de Texto",
+  "seoTitle": "Subtítulos Cortados en el Marco Digital: Límite de Caracteres y Tamaño de Texto | eligetumarco.com",
+  "metaDescription": "Evita que los subtítulos y dedicatorias en marcos Frameo o Aura salgan cortados con puntos suspensivos respetando el límite de caracteres.",
+  "excerpt": "Escribes una dedicatoria cariñosa para los abuelos, pero en el marco aparece cortada a la mitad. Conoce los límites reales de caracteres y cómo formatear textos.",
+  "quickAnswer": "En **Frameo** y **Aura**, los subtítulos largos se truncan con puntos suspensivos (`...`) para no tapar la foto. Limita tus mensajes a **70–90 caracteres** (unas dos líneas cortas), evita saltos de línea múltiples y comprueba si el marco está en modo vertical u horizontal.",
+  "readingMinutes": 5,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: Digital frame screen displaying a crisp, concise two-line Spanish family caption, warm natural daylight, authentic home details, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Pantalla de marco digital mostrando un subtítulo familiar breve y nítido en dos líneas"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Añadir un pequeño texto explicando dónde fue tomada la foto —«Lucas en su primer día de colegio, septiembre 2026»— multiplica el valor emocional del marco para los abuelos. Pero cuando escribes un párrafo entero, muchos marcos recortan la frase a la mitad o la superponen sobre las caras. Al coordinar cómo [varios familiares pueden enviar fotos al mismo marco](/enviar-fotos-desde-el-celular-y-familia/como-varios-familiares-pueden-enviar-fotos-al-mismo-marco-digital/) —y tras asegurarte de que no haya otros problemas en [qué hacer si el marco no conecta al Wi-Fi](/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/)—, seguir unas pautas simples de longitud garantiza que tus padres lean el mensaje completo."
+    },
+    {
+      "type": "h2",
+      "text": "Límites prácticos de caracteres en los principales marcos"
+    },
+    {
+      "type": "table",
+      "caption": "Comportamiento de los pies de foto en marcos digitales Wi‑Fi",
+      "headers": [
+        "Plataforma",
+        "Longitud cómoda visible",
+        "Qué pasa si te excedes"
+      ],
+      "rows": [
+        [
+          "**Frameo 10.1\" horizontal**",
+          "**80 – 100 caracteres**",
+          "Recorta con `...` o exige tocar para expandir"
+        ],
+        [
+          "**Frameo 10.1\" vertical**",
+          "**55 – 70 caracteres**",
+          "Se corta antes por menor ancho de pantalla"
+        ],
+        [
+          "**Aura (Carver / Mason)**",
+          "**90 – 120 caracteres**",
+          "Muestra barra inferior temporal o en botón"
+        ],
+        [
+          "**Skylight (Asunto del email)**",
+          "**60 – 80 caracteres**",
+          "El asunto del correo pasa a ser el subtítulo"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo escribir dedicatorias legibles para personas mayores"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Estructura ganadora: Quién + Dónde + Cuándo",
+      "text": "Una fórmula de menos de **80 caracteres** funciona siempre: *«Sofía y Mateo en la playa de Valencia · Agosto 2026»*. Es directa, cabe en dos líneas y se lee desde el sofá sin gafas de cerca."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Redacta directo al grano",
+          "text": "Evita saludos largos dentro del pie de foto; pon el nombre de los nietos, el lugar y la fecha en máximo **80 caracteres**."
+        },
+        {
+          "name": "No uses saltos de línea (Enter)",
+          "text": "Los saltos de línea empujan el texto hacia arriba tapando el centro de la imagen o provocan recortes prematuros en la segunda línea."
+        },
+        {
+          "name": "Modera los emojis",
+          "text": "Algunos marcos Android antiguos muestran cuadros vacíos (`□`) en lugar de emojis recientes; usa texto claro o emojis básicos como ❤️."
+        },
+        {
+          "name": "Activa subtítulos permanentes si les gusta leer",
+          "text": "En **Frameo > Ajustes > Pantalla**, revisa si «Mostrar subtítulos» está activado para que no desaparezcan antes de que terminen de leer."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "¿Y si necesitas enviar un mensaje largo de cumpleaños?"
+    },
+    {
+      "type": "p",
+      "text": "Si quieres mandar una carta larga por el Día de la Madre o un aniversario, es mucho mejor grabarte un **video de 15 segundos** felicitándolos o crear una imagen en Canva con tipografía grande y legible sobre fondo limpio, y enviarla como una fotografía más."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**En marcos de 15.6 pulgadas cabe más texto**: su mayor ancho permite líneas cómodas sin apretar la fuente.",
+        "**Skylight usa el Asunto del correo**: recuerda a tíos y primos escribir la dedicatoria en el *Asunto*, no en el cuerpo del email.",
+        "**Revisa el contraste**: los subtítulos blancos suelen llevar sombra negra para leerse sobre fotos claras."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "¿Buscas un marco grande de 15 pulgadas donde los subtítulos y fotos se lean con total claridad? Consulta al Asesor IA de eligetumarco.com o compara modelos en Amazon en esta página."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo editar un subtítulo después de haber enviado la foto en Frameo?",
+      "a": "No desde tu teléfono. Una vez enviada la foto a Frameo, solo puede ocultarse o borrarse desde el marco; en **Aura** sí puedes editar la descripción desde la app."
+    },
+    {
+      "q": "¿Por qué no aparecen los subtítulos en mi marco aunque los escribí al enviar?",
+      "a": "Comprueba en **Ajustes > Pantalla** del marco que la opción «Mostrar subtítulos» no esté desactivada."
+    },
+    {
+      "q": "¿Se puede aumentar el tamaño de la letra de los subtítulos?",
+      "a": "La mayoría de marcos mantienen un tamaño fijo proporcional a la resolución; para letras más grandes, conviene un marco de 15.6 pulgadas."
+    }
+  ],
+  "related": [
+    "/enviar-fotos-desde-el-celular-y-familia/como-varios-familiares-pueden-enviar-fotos-al-mismo-marco-digital/",
+    "/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/",
+    "/solucion-de-problemas-wifi-y-apps/como-actualizar-el-firmware-y-software-del-marco-por-wifi-paso-a-paso-en-menos-de-3-minutos/",
+    "/solucion-de-problemas-wifi-y-apps/como-ayudar-a-tus-abuelos-por-videollamada-a-reconectar-el-marco-en-casa-de-abuelos-mayores/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/solucion-si-los-subtitulos-de-las-fotos-salen-cortados.webp"
+}

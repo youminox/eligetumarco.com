@@ -1,0 +1,134 @@
+{
+  "slug": "por-que-el-marco-muestra-solo-las-ultimas-fotos-y-no-las-antiguas",
+  "pillar": "solucion-de-problemas-wifi-y-apps",
+  "path": "/solucion-de-problemas-wifi-y-apps/por-que-el-marco-muestra-solo-las-ultimas-fotos-y-no-las-antiguas/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "marco muestra solo ultimas fotos no antiguas",
+  "title": "Por Qué el Marco Digital Repite Siempre las Mismas 20 Fotos (y Cómo Mostrar Todas)",
+  "seoTitle": "Por Qué el Marco Digital Repite Siempre las Mismas 20 Fotos (y Cómo Mostrar Todas) | eligetumarco.com",
+  "metaDescription": "Descubre por qué tu marco digital repite siempre las últimas 20 fotos y cómo activar la reproducción aleatoria de todo el álbum familiar.",
+  "excerpt": "¿Tus padres sienten que el marco muestra siempre las mismas fotos recientes y esconde las del año pasado? Te explicamos qué ajuste cambiar en Frameo, Aura y Nixplay.",
+  "quickAnswer": "Si el marco repite siempre las últimas fotos, casi siempre tiene activado el orden **«Por fecha de recepción»**, un filtro de **«Solo recientes»** o una **lista de reproducción fija**. Cambia el orden de presentación a **Aleatorio (Shuffle)** y selecciona **Todas las fotos** en Ajustes.",
+  "readingMinutes": 5,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: Digital photo frame settings screen switching slideshow order from Recent to All Photos, warm natural daylight, authentic home details, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Ajustes de presentación en marco digital cambiando el orden de Recientes a Todas las fotos"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Has subido más de mil recuerdos al marco de tus padres, pero cada vez que vas a visitarlos notas que en la pantalla siempre giran las mismas veinte fotos de la última semana. Esto no significa que las antiguas se hayan borrado: es simplemente una configuración de orden o filtrado. Tanto si gestionas un álbum enorme —donde importa saber [cuántas fotos caben en 16 GB, 32 GB y 64 GB](/almacenamiento-nube-microsd-y-privacidad/cuantas-fotos-caben-en-16gb-32gb-y-64gb-en-un-marco-digital/)— como si acabas de revisar [qué hacer si el marco no conecta al Wi-Fi](/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/), aquí tienes cómo devolver la variedad a la pantalla."
+    },
+    {
+      "type": "h2",
+      "text": "Por qué cada marca prioriza las fotos nuevas por defecto"
+    },
+    {
+      "type": "table",
+      "caption": "Dónde cambiar el orden de reproducción en los marcos más comunes",
+      "headers": [
+        "Marca / App",
+        "Ajuste que causa repetición",
+        "Opción correcta para ver todo"
+      ],
+      "rows": [
+        [
+          "**Frameo**",
+          "Orden «Por fecha de recepción» + intervalo lento",
+          "**Ajustes > Presentación > Orden: Aleatorio**"
+        ],
+        [
+          "**Aura (Carver / Mason)**",
+          "Algoritmo prioriza subidas recientes",
+          "En app Aura: **Orden de fotos > Aleatorio**"
+        ],
+        [
+          "**Nixplay**",
+          "Lista de reproducción única activa",
+          "Vincular todas las listas de reproducción al marco"
+        ],
+        [
+          "**Dragon Touch / Skylight**",
+          "Carpeta filtrada o favoritas activas",
+          "Desactivar filtro «Solo favoritas»"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo configurar la rotación equilibrada paso a paso"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "El truco del intervalo de diapositivas",
+      "text": "Si el marco está configurado para cambiar de foto cada **5 o 10 minutos**, tus padres verán muy pocas imágenes al día y tendrán la sensación de repetición. Un intervalo de **30 segundos a 2 minutos** da mucho más dinamismo."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Abre los ajustes de Presentación",
+          "text": "En **Frameo**, toca la pantalla > Ajustes > **Presentación de diapositivas**. En **Aura**, entra a Ajustes del marco desde la app móvil."
+        },
+        {
+          "name": "Cambia el orden a Aleatorio (Shuffle)",
+          "text": "Cambia de «Más recientes primero» o «Por fecha» a **Aleatorio** para que mezcle fotos de hace dos años con las de hoy."
+        },
+        {
+          "name": "Verifica que no haya filtros activos",
+          "text": "Asegúrate de que no esté marcado «Mostrar solo favoritas», «Solo fotos de un remitente» o una carpeta específica de MicroSD."
+        },
+        {
+          "name": "Ajusta el tiempo por foto",
+          "text": "Elige entre **30 segundos y 1 minuto** por imagen para que en una tarde de café en el salón aparezcan cientos de recuerdos distintos."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Qué pasa cuando llegan fotos nuevas en modo Aleatorio"
+    },
+    {
+      "type": "p",
+      "text": "Una duda habitual es si activar el modo aleatorio hará que las fotos recién enviadas tarden semanas en aparecer. En la práctica, tanto **Frameo** como **Aura** muestran primero la foto recién llegada durante unos minutos a modo de novedad y luego la integran en el ciclo aleatorio general."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Revisa fotos ocultas**: si tus padres tocaron «Ocultar» por error, esas fotos antiguas no saldrán hasta reactivarlas.",
+        "**Cuidado con los álbumes de MicroSD**: algunos marcos reproducen solo la memoria interna o solo la MicroSD, no ambas mezcladas.",
+        "**Usa favoritos para momentos clave**: en celebraciones familiares puedes activar temporalmente un álbum especial y luego volver a «Todas»."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "¿Buscas un marco con gestión inteligente de álbumes desde el teléfono? Consulta al Asesor IA de eligetumarco.com o compara Aura y Frameo en Amazon en esta página."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿El modo aleatorio de Frameo repite fotos antes de mostrar todo el álbum?",
+      "a": "Los algoritmos recientes intentan recorrer todo el catálogo antes de repetir, aunque si reinicias el marco cada noche el contador aleatorio vuelve a empezar."
+    },
+    {
+      "q": "¿Por qué en Aura veo más fotos de mis hijos que las antiguas?",
+      "a": "Aura prioriza ligeramente las fotos nuevas durante los primeros días para que los abuelos no se pierdan las novedades, y luego las mezcla con el resto."
+    },
+    {
+      "q": "¿Puedo mezclar fotos de la memoria interna y de una MicroSD a la vez?",
+      "a": "Depende del firmware; muchos marcos permiten importar las fotos de la MicroSD hacia la memoria interna para que todas giren juntas."
+    }
+  ],
+  "related": [
+    "/almacenamiento-nube-microsd-y-privacidad/cuantas-fotos-caben-en-16gb-32gb-y-64gb-en-un-marco-digital/",
+    "/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/",
+    "/solucion-de-problemas-wifi-y-apps/como-actualizar-el-firmware-y-software-del-marco-por-wifi-paso-a-paso-en-menos-de-3-minutos/",
+    "/solucion-de-problemas-wifi-y-apps/como-ayudar-a-tus-abuelos-por-videollamada-a-reconectar-el-marco-en-casa-de-abuelos-mayores/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/por-que-el-marco-muestra-solo-las-ultimas-fotos-y-no-las-antiguas.webp"
+}

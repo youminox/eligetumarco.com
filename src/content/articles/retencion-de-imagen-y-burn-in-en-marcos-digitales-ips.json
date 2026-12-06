@@ -1,0 +1,130 @@
+{
+  "slug": "retencion-de-imagen-y-burn-in-en-marcos-digitales-ips",
+  "pillar": "solucion-de-problemas-wifi-y-apps",
+  "path": "/solucion-de-problemas-wifi-y-apps/retencion-de-imagen-y-burn-in-en-marcos-digitales-ips/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "retencion imagen burn in marcos digitales",
+  "title": "Retención de Imagen (Burn‑In) en Marcos Digitales: Cómo Evitar Manchas en Pantalla",
+  "seoTitle": "Retención de Imagen (Burn‑In) en Marcos Digitales: Cómo Evitar Manchas en Pantalla | eligetumarco.com",
+  "metaDescription": "Qué es la retención de imagen o burn-in en marcos digitales IPS, cómo diferenciarlo de un defecto grave y cómo evitar manchas permanentes en pantalla.",
+  "excerpt": "Aprende a evitar imágenes fantasma o burn-in en la pantalla IPS de tu marco digital ajustando los intervalos de cambio, el reloj y el modo sueño nocturno.",
+  "quickAnswer": "Los marcos digitales modernos usan pantallas **IPS LCD**, que rara vez sufren **burn‑in permanente** como los paneles OLED antiguos, pero sí pueden mostrar **retención temporal de imagen** (siluetas fantasma) si dejan **una sola foto fija o un reloj estático de alto contraste durante días**. Para evitarlo, usa intervalos de **1 a 10 minutos** entre fotos y activa el **apagado nocturno**.",
+  "readingMinutes": 5,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: Digital photo frame cycling smoothly through varied family slides to protect the IPS panel, warm natural daylight, authentic home details, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Marco digital ciclando suavemente entre distintas fotografías familiares para proteger su panel IPS"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Si alguna vez has visto una sombra tenue de una foto anterior o del reloj sobre la siguiente imagen de una pantalla, eso se conoce como retención de imagen. Aunque las pantallas IPS de los marcos digitales actuales son mucho más resistentes que los monitores antiguos, mantener una imagen fija sin descanso durante semanas puede dejar marcas temporales. Aquí te explicamos cómo prevenirlo cuidando la [proporción y pantalla](/guia-de-pantallas-resolucion-y-formatos/proporcion-4-3-vs-16-10-en-marcos-digitales-fotos-de-celular/) y la [configuración estable](/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/)."
+    },
+    {
+      "type": "h2",
+      "text": "Retención temporal (IPS) vs. quemado permanente (burn‑in)"
+    },
+    {
+      "type": "table",
+      "caption": "Cómo proteger el panel IPS de tu marco digital a largo plazo",
+      "headers": [
+        "Hábito de uso",
+        "Riesgo de retención",
+        "Ajuste recomendado"
+      ],
+      "rows": [
+        [
+          "Misma foto pausada días enteros",
+          "Medio‑Alto (marca temporal visible)",
+          "Rotar cada 1‑10 minutos (máx. 30 min)"
+        ],
+        [
+          "Reloj y clima blanco fijo 24/7",
+          "Medio en bordes del texto",
+          "Desactivar reloj fijo o usar modo sueño"
+        ],
+        [
+          "Bandas negras idénticas semanas",
+          "Ligero desgaste desigual del panel",
+          "Alternar horizontales y Smart Pairing"
+        ],
+        [
+          "Brillo al 100 % sin descanso nocturno",
+          "Acelera fatiga de retroiluminación",
+          "Brillo 60‑75 % + apagado 8 h de noche"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo quitar una retención de imagen leve si ya apareció"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "El descanso nocturno suele «limpiar» la retención leve",
+      "text": "A diferencia del quemado físico de un OLED, la retención de un panel IPS casi siempre desaparece dejando el marco apagado toda la noche o poniendo un pase rápido de fotos variadas y coloridas durante un par de horas."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Comprueba que no esté activada la pausa de foto",
+          "text": "A veces alguien toca sin querer el icono de «Pausar» en Frameo o fija una foto en Aura; vuelve al pase automático."
+        },
+        {
+          "name": "Configura un intervalo dinámico",
+          "text": "Entre 1 y 5 minutos es perfecto para disfrutar cada recuerdo sin congelar los píxeles demasiado tiempo."
+        },
+        {
+          "name": "Activa el apagado nocturno automático",
+          "text": "Darle 8 horas de oscuridad diaria al panel IPS mantiene la uniformidad de blancos y colores durante años."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Por qué los paneles IPS mate actuales duran tantos años"
+    },
+    {
+      "type": "p",
+      "text": "Los marcos actuales de buena gama utilizan paneles **IPS LCD** con retroiluminación LED uniforme pensados precisamente para mostrar presentaciones continuas. Si respetas la rotación periódica y el descanso nocturno, disfrutarás colores fieles durante años sin manchas ni sombras. Revisa los modelos con mejores paneles IPS 2K y Full HD en Amazon en esta página."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Evita poner un «cartel fijo» semanas:** si usas el marco en una recepción o tienda con un logo fijo, prográmalo para alternar al menos 3‑4 diapositivas.",
+        "**Ojo con el widget de reloj permanente:** en Frameo puedes mostrar la hora de forma discreta o apagarla por la noche para no marcar esa esquina.",
+        "**Variedad en la galería:** tener al menos 20‑30 fotos distintas en rotación protege la uniformidad de la pantalla."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Elige un marco digital con panel IPS mate duradero en las tarjetas de Amazon de esta página o pide recomendación a nuestro Asesor IA."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Los marcos digitales modernos usan pantallas OLED que se queman fácil?",
+      "a": "No, los marcos digitales familiares como Aura, Frameo y Skylight utilizan pantallas IPS LCD precisamente porque resisten mucho mejor horas continuas de uso sin quemado permanente."
+    },
+    {
+      "q": "¿Puedo dejar una foto favorita fija todo un día especial (como un cumpleaños)?",
+      "a": "Sí, dejar una foto fija un día puntual no daña la pantalla IPS; el problema aparece solo cuando se deja la misma imagen estática semanas enteras sin descanso."
+    },
+    {
+      "q": "¿Si veo una sombra de la foto anterior al cambiar de imagen, está roto el marco?",
+      "a": "Si desaparece tras apagar el marco unas horas o tras ciclar varias fotos, era solo retención temporal. Si la mancha oscura permanece incluso con el marco en pantalla blanca tras un día apagado, podría ser un fallo del panel."
+    }
+  ],
+  "related": [
+    "/guia-de-pantallas-resolucion-y-formatos/proporcion-4-3-vs-16-10-en-marcos-digitales-fotos-de-celular/",
+    "/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/",
+    "/solucion-de-problemas-wifi-y-apps/como-actualizar-el-firmware-y-software-del-marco-por-wifi-con-routers-fibra-optica-y-mesh/",
+    "/solucion-de-problemas-wifi-y-apps/como-actualizar-el-firmware-y-software-del-marco-por-wifi-desde-tu-celular-android-a-distancia/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/retencion-de-imagen-y-burn-in-en-marcos-digitales-ips.webp"
+}

@@ -1,0 +1,125 @@
+{
+  "slug": "cable-de-alimentacion-largo-repuesto-para-marcos-wifi",
+  "pillar": "resenas-marcos-digitales-wifi",
+  "path": "/resenas-marcos-digitales-wifi/cable-de-alimentacion-largo-repuesto-para-marcos-wifi/",
+  "isPillar": false,
+  "isTransactional": true,
+  "llmAuthored": true,
+  "primaryKeyword": "cable alimentacion largo repuesto marcos wifi",
+  "title": "Cables de Extensión y Cargadores de Repuesto (5V / 12V) para Marcos Digitales en Amazon",
+  "seoTitle": "Cables de Extensión y Cargadores de Repuesto (5V / 12V) para Marcos Digitales en Amazon | eligetumarco.com",
+  "metaDescription": "Cables de extensión y cargadores de repuesto (5V / 12V) para marcos digitales en Amazon: cómo elegir voltaje, polaridad y conector DC sin quemar el equipo.",
+  "excerpt": "Guía para comprar un cable largo de 3 metros o cargador de repuesto compatible (5V 2A, 12V o USB‑C) para tu marco digital Frameo, Aura o Skylight en Amazon.",
+  "quickAnswer": "Antes de comprar un cargador o alargador para un marco digital Wi‑Fi, verifica siempre la etiqueta trasera: la mayoría de marcos de **10.1\"** usan **5V 2A** (con clavija DC **3.5×1.35 mm** o **USB‑C**), mientras que los de **15.6\"** suelen pedir **12V 1.5A–2A** (clavija **5.5×2.1 mm**). Si solo necesitas alejar el marco del enchufe, es mucho más seguro comprar un **cable extensor DC pasivo de 3 metros** del diámetro exacto que arriesgarte con un transformador equivocado.",
+  "readingMinutes": 6,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: Long 10-foot white power extension cable neatly coiled next to a digital photo frame power adapter, warm natural daylight, authentic home details, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Cable de extensión blanco de 3 metros enrollado junto a un adaptador de corriente para marco digital Wi-Fi"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Un problema clásico al instalar el regalo en casa de los abuelos es descubrir que el cable de fábrica mide apenas **1,5 metros** y no llega desde el aparador o la pared hasta la toma de corriente, o que el cargador se extravió en una mudanza. Elegir el voltaje incorrecto puede dañar la placa del marco (provocando que ni siquiera encienda o falle la antena Wi‑Fi como vemos en la guía sobre [qué hacer si el marco no conecta al Wi‑Fi](/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/))."
+    },
+    {
+      "type": "h2",
+      "text": "Voltajes y conectores DC habituales según marca y tamaño"
+    },
+    {
+      "type": "table",
+      "caption": "Referencia rápida de alimentación eléctrica en marcos digitales populares",
+      "headers": [
+        "Tamaño / Marca habitual",
+        "Voltaje y amperaje típico",
+        "Conector más frecuente"
+      ],
+      "rows": [
+        [
+          "Marcos **10.1\" Frameo / Uhale / Kodak**",
+          "**5V 2A** (10W)",
+          "Clavija fina **3.5 × 1.35 mm** o **USB‑C**"
+        ],
+        [
+          "**Aura Carver / Mason** (9\"–10.1\")",
+          "**5V 2A–3A** o **12V** según generación",
+          "Clavija propietaria/DC de 5.5 mm o USB‑C"
+        ],
+        [
+          "[Marcos grandes de **15.6 pulgadas**](/marcos-por-tamano-y-pantalla/mejores-marcos-digitales-grandes-15-pulgadas-para-pared-y-abuelos/)",
+          "**12V 1.5A o 2A** (18–24W)",
+          "Clavija estándar **5.5 × 2.1 mm**"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo elegir un cable extensor o repuesto sin equivocarte en Amazon"
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "¡Nunca enchufes un cargador de 12V en un marco de 5V!",
+      "text": "Muchas clavijas redondas se parecen por fuera, pero meter **12V** en un marco diseñado para **5V** quema los reguladores internos al instante. Lee siempre la palabra **OUTPUT** en el adaptador original o en la pegatina trasera del marco antes de pedir un repuesto."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Revisa el voltaje (V) y polaridad",
+          "text": "Casi todos los marcos usan centro positivo (+ al centro). El amperaje (A) del repuesto puede ser igual o superior al original, nunca inferior."
+        },
+        {
+          "name": "Mide el diámetro del conector si es redondo",
+          "text": "Las dos medidas reinas en Amazon son **5.5×2.1 mm** (el más grueso) y **3.5×1.35 mm** (muy fino, común en Frameo 10.1\")."
+        },
+        {
+          "name": "Si ya tienes el cargador original, usa un cable extensor DC",
+          "text": "Un alargador macho-hembra de **3 metros (10 ft)** en color blanco mantiene tu transformador original certificado y oculta el recorrido tras el mueble."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Ventajas de los cables acodados (90°) y en color blanco"
+    },
+    {
+      "type": "p",
+      "text": "Si vas a colgar el marco en la pared con [canaletas ocultacables blancas](/resenas-marcos-digitales-wifi/canaletas-ocultacables-blancas-para-marcos-de-pared/), busca un extensor con **punta en ángulo de 90 grados**: evita que el cable choque contra el yeso y doble la clavija con el paso de los meses. En marcos modernos con puerto **USB‑C** (sin Power Delivery complejo), cualquier cable USB‑A a USB‑C largo de buena sección conectado a un cargador fiable de 5V 2.4A funciona perfecto."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Opción más segura**: alargador DC pasivo blanco de 3 metros manteniendo el adaptador de serie.",
+        "**Si perdiste el transformador**: busca kits multivoltaje con selector bloqueable o repuesto exacto de 5V 2A / 12V 2A con certificación UL/CE.",
+        "**Evita cables ultrafinos baratos de más de 5 metros**: sufren caída de tensión y hacen que el marco se reinicie al subir el brillo."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compara los cables extensores blancos de 3 metros y adaptadores 5V/12V certificados en las tarjetas de Amazon de esta página, o consulta al Asesor IA con el modelo de tu marco."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo usar el cargador rápido USB‑C de mi celular en un marco digital?",
+      "a": "Si el marco tiene puerto USB‑C estándar de 5V, un cargador de marca reconocida (Apple, Samsung, Anker) suele negociar 5V sin problema; sin embargo, algunos marcos económicos solo cargan con cables USB‑A a USB‑C."
+    },
+    {
+      "q": "¿Qué pasa si compro un cargador de 5V 3A cuando el marco pide 5V 2A?",
+      "a": "No pasa nada malo: el marco solo toma los 2 amperios que necesita. Lo peligroso es cambiar el voltaje (por ejemplo, pasar de 5V a 12V)."
+    },
+    {
+      "q": "¿Existen cables de repuesto oficiales para marcos Aura?",
+      "a": "Sí, Aura vende cables de repuesto trenzados en su web y en Amazon, y para los modelos con clavija 5.5×2.1 mm también hay extensores blancos compatibles."
+    }
+  ],
+  "related": [
+    "/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/",
+    "/marcos-por-tamano-y-pantalla/mejores-marcos-digitales-grandes-15-pulgadas-para-pared-y-abuelos/",
+    "/resenas-marcos-digitales-wifi/canaletas-ocultacables-blancas-para-marcos-de-pared/",
+    "/resenas-marcos-digitales-wifi/protector-de-sobretension-compacto-para-marcos-abuelos/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/cable-de-alimentacion-largo-repuesto-para-marcos-wifi.webp"
+}

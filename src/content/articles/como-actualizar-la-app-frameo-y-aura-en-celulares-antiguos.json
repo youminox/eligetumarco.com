@@ -1,0 +1,134 @@
+{
+  "slug": "como-actualizar-la-app-frameo-y-aura-en-celulares-antiguos",
+  "pillar": "solucion-de-problemas-wifi-y-apps",
+  "path": "/solucion-de-problemas-wifi-y-apps/como-actualizar-la-app-frameo-y-aura-en-celulares-antiguos/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "actualizar app frameo aura celulares antiguos",
+  "title": "Compatibilidad de las Apps Aura y Frameo en iPhones y Androids Antiguos",
+  "seoTitle": "Compatibilidad de las Apps Aura y Frameo en iPhones y Androids Antiguos | eligetumarco.com",
+  "metaDescription": "Comprueba los requisitos mínimos de iOS y Android para usar las apps Frameo y Aura en celulares antiguos de tíos y abuelos sin problemas.",
+  "excerpt": "¿Un tío o abuelo tiene un iPhone o Android de hace varios años y no puede bajar la app de Frameo o Aura? Revisa la compatibilidad y alternativas sin app.",
+  "quickAnswer": "Las apps actuales de **Frameo** y **Aura** requieren **Android 8.0 / 9.0** o **iOS 15 o superior** según la versión en tienda. Si un familiar tiene un celular demasiado antiguo que no actualiza la app, puede enviar fotos mediante **email (en Skylight/Nixplay)** o enviándotelas por WhatsApp para que tú las subas.",
+  "readingMinutes": 5,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: Older iPhone and budget Android phone running updated photo-sharing apps side by side, warm natural daylight, authentic home details, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "iPhone antiguo y teléfono Android económico ejecutando aplicaciones de marcos digitales"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Cuando invitas a toda la familia al marco, siempre hay un tío con un teléfono de hace siete años que dice «la tienda no me deja instalar la aplicación». Las actualizaciones de seguridad de Apple y Google obligan a que las apps de **Frameo** y **Aura** suban periódicamente su versión mínima de sistema operativo. Antes de dar por imposible su participación en [cómo varios familiares pueden enviar fotos al mismo marco](/enviar-fotos-desde-el-celular-y-familia/como-varios-familiares-pueden-enviar-fotos-al-mismo-marco-digital/) —o confundirlo con un fallo de red como en [qué hacer si el marco no conecta al Wi-Fi](/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/)—, revisa estas opciones prácticas."
+    },
+    {
+      "type": "h2",
+      "text": "Requisitos orientativos de iOS y Android en apps de marcos"
+    },
+    {
+      "type": "table",
+      "caption": "Compatibilidad y alternativas cuando el teléfono es muy antiguo",
+      "headers": [
+        "Plataforma",
+        "Versión mínima habitual",
+        "Alternativa si el móvil no llega"
+      ],
+      "rows": [
+        [
+          "**Frameo (iOS / Android)**",
+          "iOS 13–15+ / Android 7.0–8.0+",
+          "Enviar fotos por WhatsApp a un hijo administrador"
+        ],
+        [
+          "**Aura Frames (iOS / Android)**",
+          "iOS 15+ / Android 9.0+",
+          "Subir fotos desde el **navegador web** (app.auraframes.com)"
+        ],
+        [
+          "**Skylight / Pix‑Star**",
+          "No requiere app obligatoria",
+          "Enviar por **correo electrónico** desde cualquier móvil"
+        ],
+        [
+          "**Nixplay**",
+          "iOS 14+ / Android 8.0+",
+          "Subir desde la web o correo electrónico"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Trucos para que familiares con móviles antiguos sigan participando"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Aura permite subir fotos desde el navegador web",
+      "text": "Poca gente lo sabe, pero si un familiar ya fue invitado a un marco **Aura**, puede iniciar sesión en **app.auraframes.com** desde Chrome o Safari en un portátil o tablet antigua sin instalar la app móvil."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Comprueba la versión de sistema del teléfono",
+          "text": "En iPhone ve a Ajustes > General > Información. En Android ve a Ajustes > Acerca del teléfono > Versión de Android."
+        },
+        {
+          "name": "Libera espacio antes de actualizar la app",
+          "text": "Muchas veces la Play Store o App Store da error en móviles viejos simplemente porque tienen la memoria llena; borra caché o apps sin uso."
+        },
+        {
+          "name": "Usa la versión web si es Aura o Nixplay",
+          "text": "Si el móvil no admite la app, abre el navegador e inicia sesión en el portal web oficial para subir fotos en lote."
+        },
+        {
+          "name": "Crea un grupo puente de WhatsApp para Frameo",
+          "text": "Si un abuelo quiere mandar fotos y su móvil no soporta Frameo, pídele que las mande a un chat familiar y el administrador las reenvía al marco en 10 segundos."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cuidado con descargar APKs de sitios desconocidos"
+    },
+    {
+      "type": "p",
+      "text": "En Android antiguos es tentador buscar versiones viejas en formato APK fuera de Google Play. No lo recomendamos en teléfonos de familiares mayores porque pueden contener publicidad maliciosa y, además, las versiones muy antiguas de Frameo a veces dejan de conectar con el servidor tras cambios de certificado."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**En iPhone prueba «Descargar última versión compatible»**: si la app ya estuvo en su Apple ID, App Store ofrece la última versión que corría en ese iOS.",
+        "**Skylight es universal**: cualquier teléfono con correo electrónico puede enviar fotos sin instalar nada.",
+        "**Actualiza primero el sistema**: algunos teléfonos tienen una actualización pendiente de iOS/Android que desbloquea la tienda."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "¿Necesitas un marco que permita enviar fotos por web o email para familiares con móviles antiguos? Consulta al Asesor IA de eligetumarco.com o revisa Aura y Skylight en Amazon en esta página."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Si actualizo la app Frameo en mi celular se borran mis contactos o marcos?",
+      "a": "No. La actualización conserva los marcos vinculados y el nombre de usuario en tu teléfono."
+    },
+    {
+      "q": "¿Funciona la app de Aura en un iPad antiguo?",
+      "a": "Mientras el iPad tenga iOS/iPadOS compatible con la versión actual (generalmente iPadOS 15+) funciona; si es más antiguo, usa Safari en `app.auraframes.com`."
+    },
+    {
+      "q": "¿Qué pasa si el marco físico sí es antiguo pero mi celular es nuevo?",
+      "a": "El marco seguirá recibiendo fotos normalmente mientras mantenga su firmware conectado al Wi‑Fi; solo en equipos de hace más de 6-7 años podrían quedar obsoletos los servidores."
+    }
+  ],
+  "related": [
+    "/enviar-fotos-desde-el-celular-y-familia/como-varios-familiares-pueden-enviar-fotos-al-mismo-marco-digital/",
+    "/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/",
+    "/solucion-de-problemas-wifi-y-apps/como-actualizar-el-firmware-y-software-del-marco-por-wifi-paso-a-paso-en-menos-de-3-minutos/",
+    "/solucion-de-problemas-wifi-y-apps/como-ayudar-a-tus-abuelos-por-videollamada-a-reconectar-el-marco-en-casa-de-abuelos-mayores/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/como-actualizar-la-app-frameo-y-aura-en-celulares-antiguos.webp"
+}

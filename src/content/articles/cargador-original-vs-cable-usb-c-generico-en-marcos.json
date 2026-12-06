@@ -1,0 +1,134 @@
+{
+  "slug": "cargador-original-vs-cable-usb-c-generico-en-marcos",
+  "pillar": "comparativas-marcos-digitales",
+  "path": "/comparativas-marcos-digitales/cargador-original-vs-cable-usb-c-generico-en-marcos/",
+  "isPillar": false,
+  "isTransactional": true,
+  "llmAuthored": true,
+  "primaryKeyword": "cargador original vs cable usb c marcos",
+  "title": "Alimentación por USB‑C vs Conector DC Tradicional en Marcos Digitales: Ventajas",
+  "seoTitle": "Alimentación por USB‑C vs Conector DC Tradicional en Marcos Digitales: Ventajas | eligetumarco.com",
+  "metaDescription": "USB-C vs conector DC redondo en marcos digitales: ventajas, riesgos de usar un cargador de celular genérico y cómo evitar reinicios por falta de amperaje.",
+  "excerpt": "Comparativa entre marcos digitales con alimentación USB-C y conector DC tradicional: qué cargador usar sin dañar la placa y cómo evitar fallos de Wi-Fi.",
+  "quickAnswer": "Los marcos con **puerto USB-C** facilitan conseguir repuestos en cualquier país, pero exigen un adaptador de al menos **5V/2A (10W)**; un cargador viejo de 1A provoca reinicios y cortes de Wi-Fi. El **conector DC tradicional** asegura el voltaje exacto de fábrica, aunque requiere un repuesto específico si se extravía.",
+  "readingMinutes": 5,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: Close-up comparing a modern USB-C power port and a round DC barrel jack on digital frames, warm natural daylight, authentic home details, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Primer plano comparando un puerto de alimentación USB-C moderno y un conector redondo DC en marcos digitales"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Cuando un marco digital empieza a parpadear, se reinicia solo o pierde la conexión de red, muchas familias culpan al router antes de mirar el cable de corriente. Como detallamos en nuestra guía sobre [qué hacer si el marco de tus padres no conecta al Wi-Fi](/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/), una alimentación inestable es causa frecuente de fallos. Aquí analizamos las diferencias reales entre los marcos modernos con USB-C y los clásicos de clavija DC."
+    },
+    {
+      "type": "h2",
+      "text": "USB-C vs conector DC tradicional: seguridad y comodidad"
+    },
+    {
+      "type": "table",
+      "caption": "Comparativa de alimentación eléctrica en marcos digitales",
+      "headers": [
+        "Aspecto",
+        "Puerto USB-C en el marco",
+        "Conector DC redondo (barrel jack)"
+      ],
+      "rows": [
+        [
+          "Voltaje habitual",
+          "5V (2A o 3A recomendados)",
+          "5V, 9V o 12V según tamaño de pantalla"
+        ],
+        [
+          "Facilidad de repuesto",
+          "Muy alta (cualquier cable USB-C bueno)",
+          "Media (exige medir diámetro y voltaje)"
+        ],
+        [
+          "Riesgo de daño por error",
+          "Bajo si el cargador es certificado 5V",
+          "Alto si conectas un cargador de 12V a uno de 5V"
+        ],
+        [
+          "Firmeza en la mesita",
+          "Fácil de desconectar sin querer",
+          "Encaje firme, ideal para muebles estrechos"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Por qué un cargador de móvil barato provoca fallos en el marco"
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "Cuidado con los cargadores de 5V/1A antiguos",
+      "text": "Una pantalla IPS de 10.1 pulgadas con el Wi-Fi activo consume picos de entre 1.5A y 2A. Si enchufas el marco a un cubo viejo de 1A o a un puerto USB del televisor, el marco se apagará al recibir fotos o perderá señal Wi-Fi."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Lee la etiqueta del cargador original",
+          "text": "Anota el voltaje (V) y el amperaje (A) exactos antes de guardar la caja; por ejemplo, 5V 2A o 12V 1.5A."
+        },
+        {
+          "name": "Evita cables USB-C demasiado largos y finos",
+          "text": "Un cable de 3 metros de baja calidad pierde voltaje en el trayecto y hace que la pantalla parpadee."
+        },
+        {
+          "name": "Usa cargadores USB-C certificados si reemplazas",
+          "text": "Elige adaptadores de marcas reconocidas (Anker, Ugreen, Samsung) con salida mínima de 5V/2A o Power Delivery estándar."
+        },
+        {
+          "name": "Nunca fuerces un conector DC parecido",
+          "text": "Dos enchufes redondos pueden entrar en el mismo orificio teniendo 5V y 12V respectivamente, quemando la placa al instante."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Qué tipo de alimentación conviene si vas a enviar el marco lejos"
+    },
+    {
+      "type": "p",
+      "text": "Si vas a regalar un [marco digital Frameo de 10.1 pulgadas](/resenas-marcos-digitales-wifi/frameo-10-1-pulgadas-32gb-marco-digital-tactil-resena/) a padres en otro país o a una casa donde las mascotas o nietos pueden tropezar con los cables, un modelo con USB-C estándar de 5V ofrece tranquilidad a largo plazo porque cualquier tienda local vende un reemplazo seguro. En cambio, los marcos de 15 pulgadas o más casi siempre usan conector DC de 12V para alimentar el brillo extra del panel sin pérdidas."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Los marcos de 8\" y 10.1\" con USB-C son los más fáciles de mantener fuera de EE. UU.",
+        "Los modelos de 15\"+ requieren fuentes DC de 12V/2A que no pueden sustituirse por USB común.",
+        "Añadir un cable en ángulo de 90 grados ayuda a que el marco quede pegado a la pared."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compara los modelos con alimentación USB-C y cargadores certificados en las tarjetas de Amazon de esta página, o pregúntale a nuestro Asesor IA según el tamaño de marco que buscas."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo usar el cargador rápido de mi celular (45W o 65W) en un marco USB-C?",
+      "a": "Si el cargador cumple el estándar USB Power Delivery certificado, negociará automáticamente los 5V que pide el marco. Aun así, algunos marcos económicos sin chip PD solo cargan con cables USB-A a USB-C de 5V/2A."
+    },
+    {
+      "q": "¿Por qué mi marco USB-C no enciende con un cable USB-C a USB-C?",
+      "a": "Muchos marcos económicos omiten las resistencias de detección CC en el puerto USB-C, por lo que únicamente reciben energía usando un cable USB-A a USB-C tradicional."
+    },
+    {
+      "q": "¿Cuánto consume de electricidad un marco digital encendido todo el día?",
+      "a": "Un marco de 10 pulgadas consume entre 5W y 9W por hora, lo que equivale a menos de 1 o 2 dólares al mes en la factura eléctrica."
+    }
+  ],
+  "related": [
+    "/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/",
+    "/resenas-marcos-digitales-wifi/frameo-10-1-pulgadas-32gb-marco-digital-tactil-resena/",
+    "/comparativas-marcos-digitales/marco-digital-con-bateria-vs-marco-enchufado-a-corriente/",
+    "/comparativas-marcos-digitales/marco-de-8-pulgadas-vs-10-1-pulgadas-para-mesita-de-noche/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/cargador-original-vs-cable-usb-c-generico-en-marcos.webp"
+}

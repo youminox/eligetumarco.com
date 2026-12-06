@@ -1,0 +1,129 @@
+{
+  "slug": "como-usar-amazon-echo-show-modo-cuidador-para-padres",
+  "pillar": "marcos-para-cuidado-y-accesibilidad",
+  "path": "/marcos-para-cuidado-y-accesibilidad/como-usar-amazon-echo-show-modo-cuidador-para-padres/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "amazon echo show modo cuidador padres",
+  "title": "Guía del Modo Cuidador en Echo Show: Fotos Familiares y Videollamadas sin Contestar",
+  "seoTitle": "Guía del Modo Cuidador en Echo Show: Fotos Familiares y Videollamadas sin Contestar | eligetumarco.com",
+  "metaDescription": "Configura Amazon Echo Show 8 o 15 para padres mayores: álbum continuo de Amazon Photos, videollamadas Drop In respetuosas y limpieza de pantalla.",
+  "excerpt": "Aprende a preparar un Amazon Echo Show 8 o 15 como marco de fotos permanente con videollamadas manos libres para padres que viven solos.",
+  "quickAnswer": "El **Amazon Echo Show 8 o 15** funciona como marco digital y puente de cuidado si lo vinculas a tu **Amazon Photos**, desactivas tarjetas de noticias molestas y habilitas **Drop In solo para contactos familiares autorizados**, permitiendo hablar con tus padres aunque no puedan pulsar la pantalla.",
+  "readingMinutes": 7,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: Elderly mother waving happily during a hands-free Drop In video call on an Echo Show displaying family photos, warm natural daylight, authentic home details, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Madre mayor saludando contenta durante una videollamada manos libres Drop In en un Echo Show con fotos familiares"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Cuando un padre o abuelo vive solo y le cuesta manejar un teléfono móvil para contestar videollamadas, un marco digital convencional solo cubre la parte de las fotografías. En esos casos, un **Amazon Echo Show** bien configurado —sin noticias molestas y con conexión estable según nuestra guía de [solución de problemas Wi‑Fi](/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/)— amplía lo que ofrecen los [mejores marcos Wi‑Fi para padres y abuelos](/marcos-para-padres-y-abuelos/mejores-marcos-digitales-wifi-para-padres-y-abuelos-amazon/) sumando videollamadas manos libres."
+    },
+    {
+      "type": "h2",
+      "text": "Ventajas y límites del Echo Show frente a un marco digital tradicional"
+    },
+    {
+      "type": "table",
+      "caption": "Comparativa de uso diario entre Echo Show 8/15 y un marco digital puro",
+      "headers": [
+        "Función clave",
+        "Echo Show 8 / 15",
+        "Marco digital puro (Aura / Frameo)"
+      ],
+      "rows": [
+        [
+          "Álbum familiar continuo",
+          "Sí vía **Amazon Photos**",
+          "Sí vía app dedicada sin publicidad"
+        ],
+        [
+          "Videollamada sin pulsar botones (**Drop In**)",
+          "**Sí (manos libres total)**",
+          "No"
+        ],
+        [
+          "Limpieza de interfaz",
+          "Requiere desactivar noticias/sugerencias",
+          "**100 % limpio de fábrica**"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Paso a paso para configurar el modo cuidador respetuoso"
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "Avisa siempre con respeto y limita Drop In a 1 o 2 hijos",
+      "text": "La función Drop In abre la cámara con un aviso previo y pantalla difuminada unos segundos, pero por privacidad conviene restringirla únicamente al cuidador principal y ubicar el dispositivo en el salón, nunca en el dormitorio."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Crea un álbum dedicado en Amazon Photos",
+          "text": "Sube ahí solo las fotos elegidas para tus padres y selecciona ese álbum como fondo de pantalla en el Echo Show."
+        },
+        {
+          "name": "Limpia las tarjetas de Contenido de inicio",
+          "text": "En Ajustes > Contenido de inicio, desactiva noticias, tendencias y sugerencias para que no salgan titulares que confundan."
+        },
+        {
+          "name": "Activa Drop In solo para contactos autorizados",
+          "text": "Desde la app Alexa en tu móvil, concede permiso de Drop In exclusivamente a tu perfil familiar."
+        },
+        {
+          "name": "Asegura estabilidad del router Wi‑Fi",
+          "text": "Si notas cortes en videollamadas o carga de fotos, revisa [qué hacer si el marco no conecta bien al Wi‑Fi](/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/)."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Amazon Echo Show 8 vs Echo Show 15 para padres mayores"
+    },
+    {
+      "type": "p",
+      "text": "Al comparar dispositivos en nuestra guía de [mejores marcos digitales Wi‑Fi para padres y abuelos](/marcos-para-padres-y-abuelos/mejores-marcos-digitales-wifi-para-padres-y-abuelos-amazon/), el **Echo Show 8** es la opción más equilibrada para mesita o cocina: ocupa poco, tiene buen altavoz y cámara centrada con encuadre automático. El **Echo Show 15** está pensado para colgar en pared como centro familiar grande con widgets visibles a distancia. Complementa esta configuración con nuestras guías de [recordatorios de rutina](/marcos-para-cuidado-y-accesibilidad/como-combinar-marco-digital-con-recordatorios-de-rutina/) y [reloj de orientación temporal](/marcos-para-cuidado-y-accesibilidad/reloj-de-orientacion-temporal-en-marcos-para-mayores/)."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Amazon Echo Show 8**: ideal para hablar sin que tengan que descolgar si tienen movilidad reducida.",
+        "**Amazon Echo Show 15**: gran formato de pared para combinar fotos, calendario y videollamadas.",
+        "**Control remoto**: puedes añadir o quitar fotos del álbum de Amazon Photos desde tu propia casa."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Consulta el Amazon Echo Show 8 y Echo Show 15 en las tarjetas de Amazon de esta página, o pregunta al Asesor IA si prefieres marco puro o pantalla con Alexa."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Necesito cuenta Amazon Prime para usar Echo Show como marco de fotos?",
+      "a": "No es obligatorio Prime: Amazon ofrece 5 GB gratuitos en Amazon Photos para cualquier cuenta, suficientes para más de 1.500 fotos optimizadas; con Prime tienes almacenamiento ilimitado de fotos."
+    },
+    {
+      "q": "¿Puede mi padre contestar sin decir 'Alexa'?",
+      "a": "Con Drop In activado para ti, la llamada se conecta automáticamente tras unos segundos de tono de aviso, sin que tenga que tocar la pantalla ni decir ningún comando."
+    },
+    {
+      "q": "¿Puedo desactivar la cámara físicamente cuando no la usemos?",
+      "a": "Sí, tanto Echo Show 8 como Echo Show 15 incluyen una pestaña física deslizante en la parte superior para tapar la cámara cuando lo deseen."
+    }
+  ],
+  "related": [
+    "/marcos-para-padres-y-abuelos/mejores-marcos-digitales-wifi-para-padres-y-abuelos-amazon/",
+    "/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/",
+    "/marcos-para-cuidado-y-accesibilidad/como-combinar-marco-digital-con-recordatorios-de-rutina/",
+    "/marcos-para-cuidado-y-accesibilidad/reloj-de-orientacion-temporal-en-marcos-para-mayores/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/como-usar-amazon-echo-show-modo-cuidador-para-padres.webp"
+}

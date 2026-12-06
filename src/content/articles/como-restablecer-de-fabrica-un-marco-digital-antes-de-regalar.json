@@ -1,0 +1,135 @@
+{
+  "slug": "como-restablecer-de-fabrica-un-marco-digital-antes-de-regalar",
+  "pillar": "solucion-de-problemas-wifi-y-apps",
+  "path": "/solucion-de-problemas-wifi-y-apps/como-restablecer-de-fabrica-un-marco-digital-antes-de-regalar/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "restablecer fabrica marco digital antes regalar",
+  "title": "Cómo Restablecer de Fábrica un Marco Digital Wi‑Fi Antes de Venderlo o Regalarlo",
+  "seoTitle": "Cómo Restablecer de Fábrica un Marco Digital Wi‑Fi Antes de Venderlo o Regalarlo | eligetumarco.com",
+  "metaDescription": "Cómo hacer un restablecimiento de fábrica seguro en un marco digital Aura, Frameo o Skylight para borrar tus fotos y Wi-Fi antes de regalarlo o venderlo.",
+  "excerpt": "Pasos exactos para borrar todas tus fotos, cuentas y contraseñas de Wi-Fi de un marco digital antes de venderlo, devolverlo o regalárselo a otra persona.",
+  "quickAnswer": "Antes de vender, devolver o regalar un marco digital usado, realiza siempre un **restablecimiento de fábrica (Factory Reset)** desde el menú de ajustes del marco (en **Frameo** y **Skylight**) o **elimina el marco de tu cuenta en la app** (en **Aura**). Esto borra las credenciales de tu Wi‑Fi, las fotos locales y desvincula la propiedad para el siguiente usuario.",
+  "readingMinutes": 5,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: Finger selecting Factory Reset on a digital photo frame settings menu before repacking, warm natural daylight, authentic home details, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Dedo seleccionando Restablecer de fábrica en el menú de ajustes de un marco digital antes de guardarlo en su caja"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Si vas a renovar el marco de tus padres por uno más grande, vender uno que ya no usas o devolver una unidad a Amazon, dejar tus fotos familiares y la clave de tu Wi‑Fi dentro del dispositivo es un descuido evitable. Aquí tienes el procedimiento exacto por marca para dejarlo como recién salido de fábrica, junto con consejos de nuestra guía de [solución de problemas Wi‑Fi](/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/) y [capacidad de almacenamiento](/almacenamiento-nube-microsd-y-privacidad/cuantas-fotos-caben-en-16gb-32gb-y-64gb-en-un-marco-digital/)."
+    },
+    {
+      "type": "h2",
+      "text": "Dónde está el restablecimiento de fábrica en cada marca"
+    },
+    {
+      "type": "table",
+      "caption": "Cómo borrar datos personales y desvincular un marco digital por marca",
+      "headers": [
+        "Marca / Sistema",
+        "Ruta de restablecimiento",
+        "¿Borra fotos locales y Wi‑Fi?",
+        "Paso extra obligatorio"
+      ],
+      "rows": [
+        [
+          "Frameo",
+          "Ajustes > Copiar/Restablecer > Restablecer marco",
+          "Sí, borra todo el dispositivo",
+          "Retirar tarjeta MicroSD si pusiste una"
+        ],
+        [
+          "Aura Frames",
+          "App móvil > Ajustes del marco > Eliminar marco",
+          "Sí, limpia caché y Wi‑Fi al desvincular",
+          "Desvincular de tu cuenta antes de entregar"
+        ],
+        [
+          "Skylight",
+          "Ajustes > Información/Reset > Factory Reset",
+          "Sí, borra Wi‑Fi y caché local",
+          "Contactar soporte o liberar email si se transfiere"
+        ],
+        [
+          "Nixplay",
+          "Ajustes del marco > Reset + quitar de app/web",
+          "Sí",
+          "Eliminar dispositivo de tu cuenta Nixplay"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Lista de comprobación antes de embalar el marco"
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "Revisa la ranura MicroSD y el puerto USB",
+      "text": "Es muy frecuente restablecer un marco Frameo y olvidar una tarjeta MicroSD insertada en el lateral con copias de fotos familiares. Comprueba físicamente todas las ranuras antes de cerrar la caja."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Haz copia de seguridad si hay fotos únicas",
+          "text": "En Frameo, usa «Copiar a MicroSD» si el marco contiene fotos que ya no tienes en tu teléfono."
+        },
+        {
+          "name": "Ejecuta el Factory Reset o desvincula en la app",
+          "text": "No apagues ni desenchufes el marco mientras muestra la barra de borrado; espera a que vuelva a la pantalla de bienvenida inicial."
+        },
+        {
+          "name": "Comprueba la pantalla de inicio limpia",
+          "text": "Verifica que te pide elegir idioma y conectar al Wi‑Fi desde cero: eso confirma que ya no queda ningún dato tuyo."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Si vas a reutilizarlo dentro de la misma familia"
+    },
+    {
+      "type": "p",
+      "text": "Si simplemente vas a darle tu marco antiguo a un tío o abuelo, el restablecimiento completo es la forma más limpia de empezar de cero sin que herede tu red Wi‑Fi ni fotos antiguas que no correspondan. Y si estás buscando un modelo nuevo de reemplazo con mejor pantalla o mayor tamaño, revisa las tarjetas de Amazon en esta página."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Guarda el adaptador de corriente original:** los marcos digitales usan voltajes específicos (a menudo 5V o 12V); incluir su cable original evita problemas al nuevo dueño.",
+        "**Limpia la pantalla con paño de microfibra seco:** nunca uses alcohol o limpiacristales directo sobre paneles mate antirreflejos.",
+        "**Si lo devuelves a tienda:** elimina el marco de tu app Aura o Nixplay para que el siguiente comprador pueda emparejarlo."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "¿Vas a renovar tu marco antiguo por uno de última generación? Compara los modelos recomendados de Amazon en esta página o consulta al Asesor IA."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Si restablezco de fábrica un marco Aura, ¿se borran las fotos de la app de mi teléfono?",
+      "a": "Las fotos originales siguen en el carrete de tu celular, pero al eliminar el marco de tu cuenta de Aura se borra la galería compartida asociada a ese marco en la nube."
+    },
+    {
+      "q": "¿Cuánto tarda un restablecimiento de fábrica en Frameo?",
+      "a": "Normalmente entre 1 y 3 minutos, dependiendo de cuántas fotos tuviera almacenadas en sus 32 GB internos."
+    },
+    {
+      "q": "¿Puedo restablecer un marco si no tengo la contraseña del Wi‑Fi actual?",
+      "a": "Sí, el restablecimiento de fábrica en Frameo o Skylight se hace desde el menú local en pantalla y no requiere estar conectado a internet."
+    }
+  ],
+  "related": [
+    "/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/",
+    "/almacenamiento-nube-microsd-y-privacidad/cuantas-fotos-caben-en-16gb-32gb-y-64gb-en-un-marco-digital/",
+    "/solucion-de-problemas-wifi-y-apps/como-actualizar-el-firmware-y-software-del-marco-por-wifi-con-routers-fibra-optica-y-mesh/",
+    "/solucion-de-problemas-wifi-y-apps/como-actualizar-el-firmware-y-software-del-marco-por-wifi-desde-tu-celular-android-a-distancia/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/como-restablecer-de-fabrica-un-marco-digital-antes-de-regalar.webp"
+}

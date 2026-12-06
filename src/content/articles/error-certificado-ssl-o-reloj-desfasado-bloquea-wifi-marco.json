@@ -1,0 +1,134 @@
+{
+  "slug": "error-certificado-ssl-o-reloj-desfasado-bloquea-wifi-marco",
+  "pillar": "solucion-de-problemas-wifi-y-apps",
+  "path": "/solucion-de-problemas-wifi-y-apps/error-certificado-ssl-o-reloj-desfasado-bloquea-wifi-marco/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "error certificado ssl reloj desfasado marco",
+  "title": "Error de Certificado SSL o Fecha Incorrecta en Marcos Digitales: Solución Rápida",
+  "seoTitle": "Error de Certificado SSL o Fecha Incorrecta en Marcos Digitales: Solución Rápida | eligetumarco.com",
+  "metaDescription": "Corrige el error de certificado SSL o fecha desfasada (año 1970) que bloquea el Wi-Fi en marcos Frameo y Dragon Touch en pocos minutos.",
+  "excerpt": "Cuando el reloj interno de un marco digital se reinicia al año 1970, los certificados SSL caducan en apariencia y bloquean las fotos. Aprende a sincronizar la hora.",
+  "quickAnswer": "Si tu marco **Frameo** o **Dragon Touch** conecta al Wi‑Fi pero rechaza descargas por **error de certificado SSL**, casi siempre se debe a que el reloj interno volvió a **1970 o 2015**. Activa la **fecha y hora automáticas de red** o fíjala manualmente al día actual para restaurar la conexión segura.",
+  "readingMinutes": 5,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: Smartphone and digital frame settings screen adjusting automatic network date and time, warm natural daylight, authentic home details, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Pantalla de ajustes de fecha y hora en marco digital Frameo junto a un teléfono inteligente"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Pocas averías desconciertan tanto como ver que el marco de tus padres aparece conectado al router pero muestra avisos de **error de certificado SSL** o falla al validar la nube. Antes de pensar en devolverlo, revisa el reloj del sistema: muchos equipos sin batería CMOS pierden la hora tras un apagón, y como explicamos en la guía sobre [qué hacer si el marco digital no conecta al Wi-Fi](/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/), una fecha desfasada rompe el cifrado HTTPS. Si además estás preparando el regalo desde cero, conviene verificar este ajuste al [preconfigurar un marco digital Wi-Fi a distancia](/configuracion-facil-y-regalo-a-distancia/como-preconfigurar-un-marco-digital-wifi-para-regalar-a-distancia/)."
+    },
+    {
+      "type": "h2",
+      "text": "Por qué una fecha incorrecta bloquea los servidores de fotos"
+    },
+    {
+      "type": "table",
+      "caption": "Síntomas habituales de reloj desfasado frente a fallos reales de red",
+      "headers": [
+        "Síntoma en pantalla",
+        "Año o estado del reloj",
+        "Causa técnica"
+      ],
+      "rows": [
+        [
+          "**Error SSL / Certificado no válido**",
+          "Año **1970** o **2000**",
+          "El certificado HTTPS del servidor parece futuro o caducado"
+        ],
+        [
+          "**App dice Sin conexión pero hay Wi-Fi**",
+          "Desfase mayor a **24 horas**",
+          "Rechazo de tokens de sesión con marca temporal"
+        ],
+        [
+          "**Reloj atrasado 1 hora**",
+          "Zona horaria incorrecta",
+          "Horario de verano desactivado; no bloquea SSL pero confunde"
+        ],
+        [
+          "**Fallo intermitente tras corte de luz**",
+          "Pila interna descargada o nula",
+          "Sin servidor NTP accesible al arrancar"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo sincronizar fecha, hora y zona horaria paso a paso"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Truco si el marco no sincroniza automáticamente",
+      "text": "En modelos **Dragon Touch** y **Frameo** basados en Android, desactiva temporalmente «Fecha y hora automáticas», introduce el día y la hora exactos a mano, guarda y vuelve a activar la sincronización por red para forzar el intercambio SSL."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Abre Ajustes del marco",
+          "text": "Toca la pantalla, entra al icono de engranaje y busca el apartado **Fecha y hora** o **Sistema**."
+        },
+        {
+          "name": "Verifica el año y el mes",
+          "text": "Si ves 1970, 2015 o cualquier fecha errónea, desactiva la hora automática para corregir año, mes, día y hora actual."
+        },
+        {
+          "name": "Selecciona la zona horaria correcta",
+          "text": "Elige la ciudad o huso horario exacto de casa de tus padres (por ejemplo, Madrid GMT+1/+2 o Ciudad de México GMT-6)."
+        },
+        {
+          "name": "Reactiva la hora de red y reinicia",
+          "text": "Marca **Usar hora proporcionada por la red** y reinicia el marco; en 30 segundos debería descargar las fotos pendientes."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Qué hacer si el router bloquea la sincronización NTP"
+    },
+    {
+      "type": "p",
+      "text": "Si tras fijar la hora manualmente el marco vuelve a perderla en cada reinicio o el servidor horario (NTP puerto 123) no responde, puede haber un bloqueo en el router o un firmware antiguo. En ese caso, actualizar el sistema desde una red estable o revisar el adaptador eléctrico evita reinicios bruscos que resetean el reloj."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Comprueba el cargador original**: microcortes de voltaje reinician la placa y borran la hora en memoria volátil.",
+        "**Usa DNS públicos si falla el NTP**: cambiar a `1.1.1.1` o `8.8.8.8` en el router agiliza la resolución de servidores horarios.",
+        "**Modelos con mejor retención**: equipos como **Aura Carver** sincronizan hora en la nube al instante tras cada arranque."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "¿Tu marco sigue mostrando errores de certificado tras corregir el reloj? Consulta al Asesor IA de eligetumarco.com o explora alternativas con soporte estable en las tarjetas de Amazon de esta página."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué mi marco Frameo marca el año 1970 después de desenchufarlo?",
+      "a": "Porque la mayoría de marcos económicos no incluyen pila interna para el reloj; al quedarse sin corriente vuelven a la fecha base de Unix (1 de enero de 1970) hasta que conectan a internet."
+    },
+    {
+      "q": "¿Un error SSL significa que alguien está espiando mis fotos?",
+      "a": "No. En marcos digitales casi siempre es un falso positivo causado por el desfase del reloj local respecto a la fecha de validez del certificado del servidor."
+    },
+    {
+      "q": "¿Necesitan mis padres corregir la hora cada vez que se va la luz?",
+      "a": "Solo si el router tarda más en arrancar que el marco y este no reintenta el NTP; en ese caso basta con reiniciar el marco un minuto después de que vuelva el Wi‑Fi."
+    }
+  ],
+  "related": [
+    "/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/",
+    "/configuracion-facil-y-regalo-a-distancia/como-preconfigurar-un-marco-digital-wifi-para-regalar-a-distancia/",
+    "/solucion-de-problemas-wifi-y-apps/como-actualizar-el-firmware-y-software-del-marco-por-wifi-paso-a-paso-en-menos-de-3-minutos/",
+    "/solucion-de-problemas-wifi-y-apps/como-ayudar-a-tus-abuelos-por-videollamada-a-reconectar-el-marco-en-casa-de-abuelos-mayores/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/error-certificado-ssl-o-reloj-desfasado-bloquea-wifi-marco.webp"
+}

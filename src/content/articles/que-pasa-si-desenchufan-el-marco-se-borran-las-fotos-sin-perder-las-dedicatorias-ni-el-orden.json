@@ -4,141 +4,115 @@
   "path": "/almacenamiento-nube-microsd-y-privacidad/que-pasa-si-desenchufan-el-marco-se-borran-las-fotos-sin-perder-las-dedicatorias-ni-el-orden/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "que pasa si desenchufan el marco se borran las fotos sin perder las dedicatorias ni el orden",
   "title": "¿Se Borran las Fotos si Mis Abuelos Desenchufan el Marco Digital de la Corriente? Conservando las Dedicatorias, Fechas y Orden de Presentación",
-  "seoTitle": "¿Se Borran las Fotos si Mis Abuelos Desenchufan el Marco Digital de la Corriente? Conservando las Dedicatorias, Fechas y Orden de Presentación | EligeTuMarco.com",
-  "metaDescription": "Guía paso a paso sobre ¿Se Borran las Fotos si Mis Abuelos Desenchufan el Marco Digital de la Corriente? Conservando las Dedicatorias, Fechas y Orden de Presentación. Aprende guía técnica sobre ¿se borran las fotos si mis abuelos desenchufan el marco digital de la corriente? conservando las dedicatorias, fechas y orden de presentación para que tus padres y abuelos disfruten las fotos enviadas desde el celular.",
-  "excerpt": "Tutorial práctico sobre ¿Se Borran las Fotos si Mis Abuelos Desenchufan el Marco Digital de la Corriente? Conservando las Dedicatorias, Fechas y Orden de Presentación: guía técnica sobre ¿se borran las fotos si mis abuelos desenchufan el marco digital de la corriente? conservando las dedicatorias, fechas y orden de presentación.",
-  "quickAnswer": "Para aplicar correctamente ¿Se Borran las Fotos si Mis Abuelos Desenchufan el Marco Digital de la Corriente? Conservando las Dedicatorias, Fechas y Orden de Presentación, verifica primero si tu marco digital utiliza almacenamiento en la nube ilimitado gratis (como Aura Carver/Mason) o memoria interna de 32 GB con MicroSD (como Frameo). Con guía técnica sobre ¿se borran las fotos si mis abuelos desenchufan el marco digital de la corriente? conservando las dedicatorias, fechas y orden de presentación, lograrás que tus padres o abuelos reciban las fotos enviadas desde el celular de toda la familia sin tocar menús complicados.",
+  "seoTitle": "¿Se Borran las Fotos si Mis Abuelos Desenchufan el Marco Digital de la Corriente? Conservando las Dedicatorias, Fechas y Orden de Presentación | eligetumarco.com",
+  "metaDescription": "¿Se borran las dedicatorias y el orden si desenchufan el marco digital? Guía técnica sobre SQLite, metadatos EXIF y cómo proteger cada presentación.",
+  "excerpt": "Aprende qué ocurre con las dedicatorias, las fechas EXIF y el orden de presentación cuando desenchufan un marco digital y cómo evitar que el reloj interno altere la secuencia.",
+  "quickAnswer": "No se pierden: las dedicatorias se guardan en bases de datos locales persistentes (como SQLite en Frameo) o en la nube (Aura, Nixplay, Skylight), y los metadatos EXIF permanecen dentro de cada archivo. El único factor que puede alterar el orden tras semanas sin corriente es el reinicio del reloj interno hasta que el Wi‑Fi sincronice la hora.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial family technology photography, Overhead flat-lay composition showcasing a digital Wi-Fi photo frame, smartphone and natural textures (35mm lens): close-up of a microSD card and USB adapter beside a Wi-Fi digital photo frame on a wooden desk, on a rustic wooden coffee table with a woven coaster and warm bokeh lights, golden hour afternoon sunlight streaming into a cozy family home. Photorealistic textures, authentic materials, no text, no letters, no watermarks.",
+    "prompt": "Split comparison composition showing two complementary setups side by side: realistic scene illustrating '¿Se Borran las Fotos si Mis Abuelos Desenchufan el Marco Digital de la Corriente? Conservando las Dedicatorias, Fechas y Orden de Presentación' (que pasa si desenchufan el marco se borran las fotos sin perder las dedicatorias ni el orden) for eligetumarco.com, featuring equipment in terracotta copper accent with matte slate body, on a warm walnut table beside a sunlit window, sunlit contemporary room with gentle ambient bounce light. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "¿Se Borran las Fotos si Mis Abuelos Desenchufan el Marco Digital de la Corriente? Conservando las Dedicatorias, Fechas y Orden de Presentación"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Aprender **¿Se Borran las Fotos si Mis Abuelos Desenchufan el Marco Digital de la Corriente? Conservando las Dedicatorias, Fechas y Orden de Presentación** es fundamental cuando quieres que el marco digital con Wi‑Fi de tus padres o abuelos funcione siempre de forma impecable, incluso si vives a miles de kilómetros. En **EligeTuMarco.com** hemos preparado este tutorial paso a paso sobre **guía técnica sobre ¿se borran las fotos si mis abuelos desenchufan el marco digital de la corriente? conservando las dedicatorias, fechas y orden de presentación**, comparando cómo se aplica en los modelos más populares de **Amazon Estados Unidos** (Aura Carver, Aura Mason, Frameo 32 GB, Skylight Frame y Nixplay)."
+      "text": "Muchas veces el mayor miedo al desconectar el marco no es perder la fotografía en sí, sino que al encenderlo de nuevo desaparezcan los mensajes cariñosos escritos por los nietos, las fechas originales de cada cumpleaños o la secuencia exacta en que armaste la presentación para tus abuelos."
     },
     {
       "type": "h2",
-      "text": "Por qué es importante conocer ¿Se Borran las Fotos si Mis Abuelos Desenchufan el Marco Digital de la Corriente? Conservando las Dedicatorias, Fechas y Orden de Presentación"
+      "text": "Dónde se guardan las dedicatorias, los metadatos EXIF y el orden de reproducción"
     },
     {
       "type": "p",
-      "text": "El objetivo de un marco digital familiar es que tus padres o abuelos disfruten las fotos nuevas que envías desde tu celular sin preocuparse por ajustes técnicos. Cuando configuras correctamente **guía técnica sobre ¿se borran las fotos si mis abuelos desenchufan el marco digital de la corriente? conservando las dedicatorias, fechas y orden de presentación**, te aseguras de que la pantalla muestre las fotografías con la proporción adecuada (`4:3` o `16:10` con *Smart Pairing*), que el almacenamiento (nube ilimitada o `32 GB` internos con MicroSD) esté siempre disponible y que todos los familiares puedan participar."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Consejo práctico para hijos y nietos que configuran el marco",
-      "text": "Haz siempre una prueba desde tu propio celular iPhone o Android antes de dar por terminada la configuración: envía 2 fotos verticales y 1 horizontal con una breve dedicatoria para comprobar que se ven centradas y con el brillo ideal."
-    },
-    {
-      "type": "h2",
-      "text": "Tabla comparativa según marca y ecosistema de marco digital"
+      "text": "Cada ecosistema gestiona los textos y la secuencia de forma distinta. En los marcos con sistema **Frameo**, las dedicatorias no se incrustan dentro del píxel de la imagen, sino en una base de datos local **SQLite** junto con el orden de recepción y los ocultamientos manuales; si el equipo se desenchufa normalmente, esa base de datos permanece intacta en la memoria interna. En plataformas en la nube como **Nixplay** o **Aura**, tanto los títulos como las listas de reproducción residen en servidores remotos y se resincronizan apenas vuelve la conexión, algo similar a lo que explicamos en [qué pasa si se corta el internet en marcos Nixplay](/almacenamiento-nube-microsd-y-privacidad/que-pasa-con-las-fotos-si-se-corta-el-internet-o-wifi-en-marcos-nixplay-cloud/)."
     },
     {
       "type": "table",
-      "caption": "Referencia rápida aplicada a ¿Se Borran las Fotos si Mis Abuelos Desenchufan el Marco Digital de la Corriente? Conservando las Dedicatorias, Fechas y Orden de Presentación",
       "headers": [
-        "Ecosistema / Modelo",
-        "Tamaño y Pantalla",
-        "Almacenamiento",
-        "Cómo se aplica en la práctica"
+        "Elemento del álbum",
+        "Frameo (32 GB local)",
+        "Aura / Nixplay (Nube)",
+        "Skylight Frame (Híbrido)"
       ],
       "rows": [
         [
-          "**[Aura Carver 10.1\"](/resenas-marcos-digitales-wifi/aura-carver-10-pulgadas-marco-digital-wifi-resena/) / [Aura Mason 9\" 2K](/resenas-marcos-digitales-wifi/aura-mason-9-pulgadas-2k-marco-digital-formato-4-3-resena/)**",
-          "10.1\" Smart Pairing (16:10) o 9\" 2K (Formato 4:3)",
-          "Nube Ilimitada Gratis ($0/mes)",
-          "Se gestiona 100 % a distancia desde la App gratuita Aura en iOS/Android con código QR de regalo"
+          "Dedicatorias y pies de foto",
+          "Guardadas en base SQLite local",
+          "Almacenadas en perfil en la nube",
+          "Conservadas en nube y caché local"
         ],
         [
-          "**[Frameo 10.1\" y 15.6\" (32 GB)](/resenas-marcos-digitales-wifi/frameo-10-1-pulgadas-32gb-marco-digital-tactil-resena/)**",
-          "10.1\" HD o 15.6\" Full HD IPS Táctil",
-          "32 GB Internos (~80.000 fotos) + MicroSD ($0/mes)",
-          "Guarda las fotos físicamente en el marco, funciona con y sin Wi‑Fi y acepta copias en MicroSD"
+          "Fechas originales (EXIF)",
+          "Intactas en el archivo JPEG",
+          "Preservadas por cuenta familiar",
+          "Mantenidas tras reconexión"
         ],
         [
-          "**[Skylight Frame 10\" Touch](/resenas-marcos-digitales-wifi/skylight-frame-10-pulgadas-envio-por-email-resena/)**",
-          "10\" Color Touch IPS (1280×800)",
-          "8/16 GB Internos + Modo Offline",
-          "Permite enviar fotos directamente por correo electrónico (@ourskylight.com) sin instalar apps"
+          "Orden de presentación",
+          "Se mantiene según configuración",
+          "Se restaura por lista de álbumes",
+          "Continúa en el mismo orden local"
         ],
         [
-          "**[Aura Walden 15\"](/marcos-por-tamano-y-pantalla/mejores-marcos-digitales-grandes-15-pulgadas-para-pared-y-abuelos/)**",
-          "15\" Formato 4:3 Mate Antirreflejos",
-          "Nube Ilimitada Gratis ($0/mes)",
-          "Ideal para colgar en la pared de la sala o para abuelos con baja visión con sensor nocturno"
+          "Riesgo tras corte brusco",
+          "Posible desajuste de hora del reloj",
+          "Mínimo; resincroniza al conectar",
+          "Solo afecta envíos en tránsito"
         ]
+      ],
+      "caption": "Persistencia de dedicatorias, fechas y orden tras un corte de corriente eléctrica"
+    },
+    {
+      "type": "h2",
+      "text": "Causas reales que alteran el orden tras un apagón o desconexión"
+    },
+    {
+      "type": "ol",
+      "items": [
+        "**Reinicio del reloj interno (RTC)**: los marcos sin pila de reloj dedicada vuelven a una fecha de fábrica si pasan semanas sin corriente; si ordenas por fecha de recepción, las fotos nuevas pueden quedar mal ubicadas hasta que el **Wi‑Fi** actualice la hora.",
+        "**Cambio accidental del modo de ordenamiento**: al volver a encender, algunos usuarios pulsan por error el icono de reproducción aleatoria (**Shuffle**) en lugar de orden cronológico.",
+        "**Interrupción durante la escritura de la base de datos**: desenchufar el cable justo mientras el marco descarga un lote de veinte fotos puede dejar una entrada huérfana sin texto asociado."
       ]
     },
     {
       "type": "h2",
-      "text": "Tutorial paso a paso: ¿Se Borran las Fotos si Mis Abuelos Desenchufan el Marco Digital de la Corriente? Conservando las Dedicatorias, Fechas y Orden de Presentación"
+      "text": "Para evitar que un corte de luz desordene tus álbumes, revisa también cómo [conservar dedicatorias y orden cuando se apaga el router](/almacenamiento-nube-microsd-y-privacidad/que-pasa-con-las-fotos-si-se-corta-el-internet-o-wifi-sin-perder-las-dedicatorias-ni-el-orden/) y consulta nuestro [hub de almacenamiento, MicroSD y privacidad](/almacenamiento-nube-microsd-y-privacidad/)."
     },
     {
-      "type": "steps",
-      "items": [
-        {
-          "name": "Revisa el modelo y la versión de la aplicación móvil",
-          "text": "Abre la aplicación oficial en tu celular (Aura Frames, Frameo, Skylight o Nixplay) y verifica que el marco figure vinculado a la red Wi‑Fi de casa (preferiblemente banda de 2.4 GHz si el router está lejos)."
-        },
-        {
-          "name": "Aplica el ajuste recomendado para padres y abuelos",
-          "text": "Sigue el procedimiento de guía técnica sobre ¿se borran las fotos si mis abuelos desenchufan el marco digital de la corriente? conservando las dedicatorias, fechas y orden de presentación asegurándote de dejar activado el apagado automático nocturno (por sensor de luz o por horario de sueño) y el ajuste inteligente de encuadre."
-        },
-        {
-          "name": "Comparte el acceso con el resto de la familia",
-          "text": "Envía el código de invitación o la dirección de correo del marco a tus hermanos, hijos y sobrinos para que todos puedan mandar nuevas fotos desde su teléfono."
-        }
-      ]
-    },
-    {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar para no complicar a los abuelos"
-    },
-    {
-      "type": "ul",
-      "items": [
-        "**Dejar que tus padres o abuelos tengan que escribir contraseñas en pantalla:** siempre que sea posible, utiliza la **[preconfiguración de regalo a distancia](/configuracion-facil-y-regalo-a-distancia/como-preconfigurar-un-marco-digital-wifi-para-regalar-a-distancia/)** antes de entregarlo.",
-        "**Olvidar la proporción de las fotos verticales del celular:** si eliges un marco panorámico `16:10`, activa el emparejamiento de dos fotos verticales (*Smart Pairing*) o el relleno inteligente de rostros; o elige directamente un marco `4:3` como el **[Aura Mason 9\" 2K](/resenas-marcos-digitales-wifi/aura-mason-9-pulgadas-2k-marco-digital-formato-4-3-resena/)**.",
-        "**No prever qué pasa si se corta el internet:** si en casa de tus abuelos el Wi‑Fi falla con frecuencia, un marco con **[32 GB de memoria interna y ranura MicroSD](/marcos-por-app-y-almacenamiento/mejores-marcos-digitales-frameo-32gb-con-ranura-microsd-amazon/)** seguirá mostrando todas las fotos guardadas sin interrupción."
-      ]
+      "type": "callout",
+      "variant": "fabricante",
+      "text": "Si vas a desconectar el marco de tus abuelos para limpiarlo o trasladarlo, entra primero a la pantalla de **Ajustes > Energía > Apagar**. Ese apagado ordenado cierra la base de datos local de dedicatorias y protege el índice de reproducción antes de retirar el cable de corriente.",
+      "title": "Usa siempre el apagado por software antes de desenchufar"
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber qué marco digital con Wi‑Fi en Amazon EE. UU. resuelve mejor este punto para tu familia? Consulta ahora a nuestro Asesor de Marcos IA."
+      "text": "¿Buscas un marco que mantenga intactas las dedicatorias y el orden de tus álbumes incluso tras cortes eléctricos? Compara los modelos compatibles en las tarjetas de Amazon de esta página o pide orientación al Asesor IA."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo puedo resolver ¿Se Borran las Fotos si Mis Abuelos Desenchufan el Marco Digital de la Corriente? Conservando las Dedicatorias, Fechas y Orden de Presentación si vivo lejos de mis padres o abuelos?",
-      "a": "En modelos con gestión en la nube como Aura Carver o Aura Mason puedes configurar la mayoría de opciones desde tu propio celular. En modelos con sistema Frameo de 32 GB puedes preconfigurarlo antes de enviarlo o guiar a tus padres en 2 pasos muy simples en su pantalla táctil en español."
+      "q": "¿Se pierden las dedicatorias escritas desde la app si se va la luz?",
+      "a": "No en condiciones normales. En Frameo los textos se guardan en una base de datos interna persistente, mientras que en Aura, Skylight y Nixplay permanecen respaldados en la cuenta familiar de la nube. Solo una falla de escritura durante una descarga activa podría afectar la última foto recibida."
     },
     {
-      "q": "¿Qué marco digital es más fácil para que mis abuelos no tengan que tocar ningún botón?",
-      "a": "El Aura Carver 10.1\" (con Smart Pairing) y el Aura Mason 9\" 2K son los más automáticos: se preconfiguran escaneando el código QR de la caja, tienen nube ilimitada gratis ($0/mes) y su sensor de luz apaga la pantalla por completo cuando apagan la luz del cuarto."
+      "q": "¿Por qué algunas fotos aparecen desordenadas después de volver a enchufar el marco?",
+      "a": "El desorden suele ocurrir cuando el marco pasa mucho tiempo desenchufado y pierde la hora del sistema, o cuando el modo de reproducción cambia de cronológico a aleatorio. Basta con reconectarlo al Wi‑Fi unos minutos y revisar el ajuste de orden en pantalla."
     },
     {
-      "q": "¿Qué modelo conviene si quiero que las fotos queden guardadas en memoria interna o tarjeta MicroSD?",
-      "a": "El Frameo de 10.1\" o 15.6\" Full HD con 32 GB de memoria interna (~80.000 fotos) y ranura para tarjeta MicroSD es la mejor alternativa, ya que funciona a $0/mes y sigue mostrando las fotografías incluso si se desconecta el Wi‑Fi."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Digital Picture Frames Guide",
-      "url": "https://www.amazon.com/Best-Sellers-Electronics-Digital-Picture-Frames/zgbs/electronics/525460"
+      "q": "¿Desenchufar el marco borra la fecha original en que se tomó cada fotografía?",
+      "a": "No. Los datos EXIF como la fecha de captura y el modelo de cámara van incrustados dentro de la cabecera del propio archivo JPEG y no se modifican por desconectar el equipo de la corriente."
     }
   ],
   "related": [
-    "/almacenamiento-nube-microsd-y-privacidad/",
-    "/almacenamiento-nube-microsd-y-privacidad/como-formatear-una-microsd-o-usb-en-fat32-o-ntfs-en-marcos-frameo-de-32gb/",
-    "/almacenamiento-nube-microsd-y-privacidad/como-formatear-una-microsd-o-usb-en-fat32-o-ntfs-en-marcos-aura-con-nube-ilimitada/",
-    "/almacenamiento-nube-microsd-y-privacidad/como-formatear-una-microsd-o-usb-en-fat32-o-ntfs-en-skylight-frame-y-su-memoria-interna/"
+    "/almacenamiento-nube-microsd-y-privacidad/que-pasa-con-las-fotos-si-se-corta-el-internet-o-wifi-en-marcos-nixplay-cloud/",
+    "/almacenamiento-nube-microsd-y-privacidad/que-pasa-con-las-fotos-si-se-corta-el-internet-o-wifi-para-proteger-los-recuerdos-de-los-abuelos/",
+    "/almacenamiento-nube-microsd-y-privacidad/que-pasa-con-las-fotos-si-se-corta-el-internet-o-wifi-sin-perder-las-dedicatorias-ni-el-orden/",
+    "/almacenamiento-nube-microsd-y-privacidad/privacidad-y-cifrado-de-las-fotos-de-los-nietos-en-la-nube-en-skylight-frame-y-su-memoria-interna/"
   ],
-  "datePublished": "2026-11-23",
-  "dateModified": "2026-11-23",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/que-pasa-si-desenchufan-el-marco-se-borran-las-fotos-sin-perder-las-dedicatorias-ni-el-orden.webp"
 }

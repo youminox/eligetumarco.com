@@ -1,0 +1,134 @@
+{
+  "slug": "como-enviar-marco-digital-de-amazon-usa-a-argentina-y-chile",
+  "pillar": "envios-internacionales-y-viajes",
+  "path": "/envios-internacionales-y-viajes/como-enviar-marco-digital-de-amazon-usa-a-argentina-y-chile/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "enviar marco digital amazon usa a argentina chile",
+  "title": "Enviar un Marco Digital desde EE. UU. a Argentina y Chile: Voltaje 220V y Aduanas",
+  "seoTitle": "Enviar un Marco Digital desde EE. UU. a Argentina y Chile: Voltaje 220V y Aduanas | eligetumarco.com",
+  "metaDescription": "Enviar un marco digital de Amazon EE. UU. a Argentina y Chile: voltaje 220V, adaptadores Tipo I / Tipo L y reglas de aduana y courier.",
+  "excerpt": "Guía actualizada para enviar un marco digital desde Amazon Estados Unidos a padres en Argentina o Chile: trámites aduaneros, impuestos y adaptadores 220V.",
+  "quickAnswer": "Tanto **Argentina como Chile** usan corriente de **220V**; los marcos modernos de Amazon EE. UU. son multivoltaje (100–240V) y solo requieren adaptador físico (**Tipo I en Argentina** y **Tipo C/L en Chile**). En envíos, Chile permite importación directa ágil por AmazonGlobal, mientras que Argentina exige declarar el envío y respetar los topes de courier privado.",
+  "readingMinutes": 7,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: Digital photo frame power plug with Type I and Type L adapters on a wooden desk, warm natural daylight, authentic home details, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Enchufe de marco digital con adaptadores eléctricos Tipo I para Argentina y Tipo L para Chile sobre escritorio de madera"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Enviar tecnología a padres o abuelos en el Cono Sur requiere un poco más de planificación que en el norte de Latinoamérica, principalmente por las normativas aduaneras y los enchufes de 220V. Sin embargo, seguir siendo posible y muy gratificante si conoces las reglas exactas. Antes de despachar, conviene revisar también nuestra guía de [preconfiguración a distancia](/configuracion-facil-y-regalo-a-distancia/como-preconfigurar-un-marco-digital-wifi-para-regalar-a-distancia/) y solución de [problemas de conexión Wi-Fi](/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/)."
+    },
+    {
+      "type": "h2",
+      "text": "Comparativa de envío y electricidad: Chile vs Argentina"
+    },
+    {
+      "type": "table",
+      "caption": "Requisitos clave para enviar un marco digital a Chile y Argentina",
+      "headers": [
+        "Criterio",
+        "Chile",
+        "Argentina"
+      ],
+      "rows": [
+        [
+          "Voltaje y frecuencia",
+          "220V / 50 Hz (marco 100-240V ok)",
+          "220V / 50 Hz (marco 100-240V ok)"
+        ],
+        [
+          "Adaptador de enchufe",
+          "Tipo C (dos patas) o Tipo L",
+          "Tipo I (dos patas en V) obligatorio"
+        ],
+        [
+          "Envío directo AmazonGlobal",
+          "Muy fluido (impuestos prepagados)",
+          "Disponible vía courier con clave fiscal"
+        ],
+        [
+          "Límite sin impuestos / régimen",
+          "Paga IVA 19% + arancel sobre $41 USD",
+          "Régimen Pequeño Envío / Courier (hasta 5 envíos/año)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Precauciones aduaneras en Argentina y Chile"
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "Clave Fiscal en Argentina y RUT en Chile",
+      "text": "Para entregas por courier internacional en Chile te pedirán el RUT del destinatario. En Argentina, el destinatario debe contar con CUIT/CUIL y Clave Fiscal nivel 3 para recibir paquetes por régimen de Pequeño Envío sin que queden retenidos."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Verifica el voltaje del cargador",
+          "text": "Asegúrate de que el marco elegido indique 100–240V en su adaptador (Aura, Frameo y Skylight lo cumplen)."
+        },
+        {
+          "name": "Resuelve el adaptador de clavija antes",
+          "text": "En Argentina no uses adaptadores flojos; pide que compren un adaptador Tipo I certificado local o envíalo junto al marco."
+        },
+        {
+          "name": "Elige courier privado con impuestos incluidos",
+          "text": "En ambos países, AmazonGlobal (vía DHL/UPS) evita que tus padres mayores tengan que hacer filas o trámites presenciales en correo estatal."
+        },
+        {
+          "name": "Controla el cupo anual en Argentina",
+          "text": "Recuerda que el régimen de courier en Argentina tiene un límite de envíos anuales por persona y tope de peso/valor."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Consejo para padres mayores en el Cono Sur"
+    },
+    {
+      "type": "p",
+      "text": "Si tus padres en Buenos Aires, Córdoba, Santiago o Viña del Mar no se manejan bien con trámites digitales de aduana, la opción más cómoda cuando alguien viaja es llevar el marco en el equipaje de mano ya preconfigurado. Si lo envías por paquetería directa de Amazon, coloca tu propio correo electrónico en las notificaciones del courier o coordina con un hermano local que tenga el RUT o CUIT listo para responder al mensaje de DHL."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "En Chile, AmazonGlobal calcula el 19% de IVA y ~6% de arancel en el pago final.",
+        "En Argentina, el envío por courier privado llega a domicilio pero requiere CUIT/CUIL activo del receptor.",
+        "Evita marcos con batería interna si usas couriers privados con restricciones de litio."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Compara los marcos digitales multivoltaje elegibles para envío internacional en las tarjetas de Amazon de esta página, o consulta al Asesor IA."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Se quema un marco digital de Amazon EE. UU. si lo enchufo en Argentina o Chile?",
+      "a": "No se quema si es un modelo moderno con fuente 100–240V (como Aura, Frameo o Skylight). Solo necesitas el adaptador físico de clavija Tipo I (Argentina) o Tipo C/L (Chile)."
+    },
+    {
+      "q": "¿Mis padres en Chile tienen que ir a la aduana a buscar el marco?",
+      "a": "No si compras con AmazonGlobal o courier privado: el transportista realiza el desaduanamiento y entrega en casa tras validar el RUT."
+    },
+    {
+      "q": "¿Cuánto tarda un envío de Amazon EE. UU. a Santiago o Buenos Aires?",
+      "a": "Por AmazonGlobal expreso suele tardar entre 6 y 12 días hábiles, dependiendo de la rapidez en validar los datos fiscales del destinatario."
+    }
+  ],
+  "related": [
+    "/configuracion-facil-y-regalo-a-distancia/como-preconfigurar-un-marco-digital-wifi-para-regalar-a-distancia/",
+    "/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/",
+    "/envios-internacionales-y-viajes/que-adaptador-de-enchufe-necesitas-en-espana-y-latinoamerica/",
+    "/envios-internacionales-y-viajes/marcos-digitales-de-amazon-usa-son-110v-o-220v-multivoltaje/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/como-enviar-marco-digital-de-amazon-usa-a-argentina-y-chile.webp"
+}

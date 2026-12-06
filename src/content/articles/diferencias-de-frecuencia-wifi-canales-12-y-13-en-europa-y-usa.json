@@ -1,0 +1,129 @@
+{
+  "slug": "diferencias-de-frecuencia-wifi-canales-12-y-13-en-europa-y-usa",
+  "pillar": "envios-internacionales-y-viajes",
+  "path": "/envios-internacionales-y-viajes/diferencias-de-frecuencia-wifi-canales-12-y-13-en-europa-y-usa/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "frecuencia wifi canales 12 13 europa usa marcos",
+  "title": "Canales Wi‑Fi 12 y 13 en Europa y Latinoamérica: Por Qué el Marco de EE. UU. No Ve la Red",
+  "seoTitle": "Canales Wi‑Fi 12 y 13 en Europa y Latinoamérica: Por Qué el Marco de EE. UU. No Ve la Red | eligetumarco.com",
+  "metaDescription": "Canales Wi-Fi 12 y 13 en Europa y Latinoamérica: por qué un marco digital comprado en EE. UU. a veces no ve la red de tus padres y cómo solucionarlo.",
+  "excerpt": "Explicación técnica sencilla de por qué un marco Wi-Fi de Estados Unidos no detecta redes en Europa o Latam cuando el router usa canales 12 o 13.",
+  "quickAnswer": "En **Estados Unidos** el Wi-Fi de 2.4 GHz solo permite los **canales 1 al 11**, mientras que en **Europa y varios países de Latinoamérica** los routers automáticos suelen saltar a los **canales 12 o 13**. Si tu marco comprado en EE. UU. no ve la red de tus padres, basta con fijar el router en el **canal 1, 6 u 11**.",
+  "readingMinutes": 5,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: Home router settings concept next to a Wi-Fi digital photo frame connecting cleanly on channel 6, warm natural daylight, authentic home details, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Configuración de router doméstico junto a un marco digital Wi-Fi conectándose limpiamente en el canal 6"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Has seguido todos los pasos, el marco enciende perfecto y el Wi-Fi del móvil de tus padres tiene todas las rayitas de señal... pero el marco digital comprado en Estados Unidos ni siquiera muestra el nombre de la red en la lista. Antes de pensar que está dañado, revisa nuestra guía general de [qué hacer si el marco no conecta al Wi-Fi](/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/) y comprueba este detalle regulatorio poco conocido entre EE. UU. y Europa/Latam."
+    },
+    {
+      "type": "h2",
+      "text": "Por qué los canales 12 y 13 vuelven invisible el Wi-Fi para equipos de EE. UU."
+    },
+    {
+      "type": "table",
+      "caption": "Canales Wi-Fi 2.4 GHz permitidos por región",
+      "headers": [
+        "Región",
+        "Canales 2.4 GHz permitidos",
+        "Efecto en marco fabricado para EE. UU."
+      ],
+      "rows": [
+        [
+          "Estados Unidos (FCC)",
+          "Canales 1 al 11",
+          "Solo escanea del 1 al 11 por firmware"
+        ],
+        [
+          "Europa / España (ETSI)",
+          "Canales 1 al 13",
+          "Invisible si el router elige canal 12 o 13"
+        ],
+        [
+          "Latinoamérica (según país)",
+          "Generalmente 1 al 11 (algunos 13)",
+          "Si el router importado usa canal 12/13, no aparece"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo solucionarlo en 2 minutos sin cambiar el marco"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Fija el canal del router en 1, 6 u 11",
+      "text": "Entra al panel del router de tus padres (o pide soporte a su operadora como Movistar, Orange, Digi o Telefónica) y cambia la selección de canal Wi-Fi 2.4 GHz de 'Automático' a 'Canal 6' (o 1 u 11). En cuanto guardes, el marco verá la red al instante."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Haz la prueba rápida con tu celular",
+          "text": "Activa el hotspot del móvil en 2.4 GHz; si el marco ve tu teléfono pero no el router de casa, casi seguro es el canal 12/13 o banda de 5 GHz."
+        },
+        {
+          "name": "Ingresa a la configuración del router",
+          "text": "Escribe la puerta de enlace (normalmente 192.168.1.1 o 192.168.0.1) desde un navegador conectado a esa casa."
+        },
+        {
+          "name": "Cambia el canal de 2.4 GHz a 1, 6 u 11",
+          "text": "Estos tres canales no se solapan entre sí y son 100% universales tanto en EE. UU. como en Europa y América Latina."
+        },
+        {
+          "name": "Verifica que la banda 2.4 GHz esté activa",
+          "text": "Muchos marcos económicos no soportan 5 GHz, así que asegúrate de no tener solo el SSID de 5 GHz encendido."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo evitar este problema antes de regalar a distancia"
+    },
+    {
+      "type": "p",
+      "text": "Si vas a enviar un marco desde Estados Unidos a España y no quieres pedirles a tus padres mayores que entren a la configuración del router, tienes dos salidas muy cómodas: comprar el marco directamente en Amazon España (cuyo firmware regional ya soporta canales 1–13) o configurar el router de su casa cuando estés de visita siguiendo nuestra guía de [preconfiguración a distancia](/configuracion-facil-y-regalo-a-distancia/como-preconfigurar-un-marco-digital-wifi-para-regalar-a-distancia/)."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Los canales 1, 6 y 11 son compatibles en el 100% de los países del mundo.",
+        "El problema del canal 12/13 ocurre sobre todo en routers europeos configurados en modo 'Auto'.",
+        "No requiere cambiar la contraseña del Wi-Fi ni desconectar otros dispositivos del hogar."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Consulta los modelos con mejor chip Wi-Fi dual-band en las tarjetas de Amazon de esta página, o pide ayuda al Asesor IA."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Si cambio el router al canal 6 afectará a los celulares o televisores de la casa?",
+      "a": "No, todos los celulares, portátiles y televisores funcionan perfectamente en los canales 1, 6 y 11; de hecho suelen ser los más estables."
+    },
+    {
+      "q": "¿Un marco comprado en Amazon España tiene este problema?",
+      "a": "No, los equipos distribuidos oficialmente para Europa traen la tabla de canales ETSI (1 al 13) habilitada de fábrica."
+    },
+    {
+      "q": "¿Qué pasa si el router solo permite cambiar el canal desde la app de la operadora?",
+      "a": "Muchas operadoras actuales permiten cambiar el canal Wi-Fi en dos toques desde su app móvil o llamando por teléfono al soporte técnico."
+    }
+  ],
+  "related": [
+    "/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/",
+    "/configuracion-facil-y-regalo-a-distancia/como-preconfigurar-un-marco-digital-wifi-para-regalar-a-distancia/",
+    "/envios-internacionales-y-viajes/como-enviar-marco-digital-de-usa-a-espana-o-europa/",
+    "/envios-internacionales-y-viajes/marcos-digitales-de-amazon-usa-son-110v-o-220v-multivoltaje/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/diferencias-de-frecuencia-wifi-canales-12-y-13-en-europa-y-usa.webp"
+}

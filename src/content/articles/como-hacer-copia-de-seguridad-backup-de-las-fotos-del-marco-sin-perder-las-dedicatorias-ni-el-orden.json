@@ -4,141 +4,132 @@
   "path": "/almacenamiento-nube-microsd-y-privacidad/como-hacer-copia-de-seguridad-backup-de-las-fotos-del-marco-sin-perder-las-dedicatorias-ni-el-orden/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "como hacer copia de seguridad backup de las fotos del marco sin perder las dedicatorias ni el orden",
   "title": "Cómo Hacer una Copia de Seguridad (Backup) de Todas las Fotos Enviadas por la Familia Conservando las Dedicatorias, Fechas y Orden de Presentación",
-  "seoTitle": "Cómo Hacer una Copia de Seguridad (Backup) de Todas las Fotos Enviadas por la Familia Conservando las Dedicatorias, Fechas y Orden de Presentación | EligeTuMarco.com",
-  "metaDescription": "Guía paso a paso sobre Cómo Hacer una Copia de Seguridad (Backup) de Todas las Fotos Enviadas por la Familia Conservando las Dedicatorias, Fechas y Orden de Presentación. Aprende guía técnica sobre cómo hacer una copia de seguridad (backup) de todas las fotos enviadas por la familia conservando las dedicatorias, fechas y orden de presentación para que tus padres y abuelos disfruten las fotos enviadas desde el celular.",
-  "excerpt": "Tutorial práctico sobre Cómo Hacer una Copia de Seguridad (Backup) de Todas las Fotos Enviadas por la Familia Conservando las Dedicatorias, Fechas y Orden de Presentación: guía técnica sobre cómo hacer una copia de seguridad (backup) de todas las fotos enviadas por la familia conservando las dedicatorias, fechas y orden de presentación.",
-  "quickAnswer": "Para aplicar correctamente Cómo Hacer una Copia de Seguridad (Backup) de Todas las Fotos Enviadas por la Familia Conservando las Dedicatorias, Fechas y Orden de Presentación, verifica primero si tu marco digital utiliza almacenamiento en la nube ilimitado gratis (como Aura Carver/Mason) o memoria interna de 32 GB con MicroSD (como Frameo). Con guía técnica sobre cómo hacer una copia de seguridad (backup) de todas las fotos enviadas por la familia conservando las dedicatorias, fechas y orden de presentación, lograrás que tus padres o abuelos reciban las fotos enviadas desde el celular de toda la familia sin tocar menús complicados.",
-  "readingMinutes": 6,
+  "seoTitle": "Cómo Hacer una Copia de Seguridad (Backup) de Todas las Fotos Enviadas por la Familia Conservando las Dedicatorias, Fechas y Orden de Presentación | eligetumarco.com",
+  "metaDescription": "Cómo respaldar las fotos de un marco digital conservando dedicatorias, fechas EXIF originales y el orden exacto de presentación en Windows, Mac o MicroSD.",
+  "excerpt": "Evita que el respaldo de tu marco digital borre fechas reales, dedicatorias de los nietos y orden cronológico preservando metadatos EXIF y exportaciones nativas.",
+  "quickAnswer": "Para respaldar un marco digital sin perder dedicatorias ni orden, utiliza la herramienta nativa de copia de seguridad hacia MicroSD en Frameo o la migración de cuenta en Aura, evita pasar fotos por WhatsApp para no borrar metadatos EXIF y renombra tu copia en PC o Mac con prefijo AAAA-MM-DD.",
+  "readingMinutes": 7,
   "image": {
-    "prompt": "Realistic editorial family technology photography, Wide interior editorial view of a warm home corner with natural wood furniture and a glowing digital photo frame: close-up of a microSD card and USB adapter beside a Wi-Fi digital photo frame on a wooden desk, on a Scandinavian light oak sideboard with a ceramic cup and indoor plant, golden hour afternoon sunlight streaming into a cozy family home. Photorealistic textures, authentic materials, no text, no letters, no watermarks.",
+    "prompt": "Close-up ergonomic grip and control panel perspective in crisp daylight: realistic scene illustrating 'Cómo Hacer una Copia de Seguridad (Backup) de Todas las Fotos Enviadas por la Familia Conservando las Dedicatorias, Fechas y Orden de Presentación' (como hacer copia de seguridad backup de las fotos del marco sin perder las dedicatorias ni el orden) for eligetumarco.com, featuring equipment in graphite gray with subtle amber indicator details, on a solid oak workbench in a tidy modern home space, crisp neutral 5000K daylight with subtle rim highlights. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo Hacer una Copia de Seguridad (Backup) de Todas las Fotos Enviadas por la Familia Conservando las Dedicatorias, Fechas y Orden de Presentación"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Aprender **Cómo Hacer una Copia de Seguridad (Backup) de Todas las Fotos Enviadas por la Familia Conservando las Dedicatorias, Fechas y Orden de Presentación** es fundamental cuando quieres que el marco digital con Wi‑Fi de tus padres o abuelos funcione siempre de forma impecable, incluso si vives a miles de kilómetros. En **EligeTuMarco.com** hemos preparado este tutorial paso a paso sobre **guía técnica sobre cómo hacer una copia de seguridad (backup) de todas las fotos enviadas por la familia conservando las dedicatorias, fechas y orden de presentación**, comparando cómo se aplica en los modelos más populares de **Amazon Estados Unidos** (Aura Carver, Aura Mason, Frameo 32 GB, Skylight Frame y Nixplay)."
+      "text": "Muchas familias descubren tarde que, tras copiar las fotos de un marco digital a la computadora, todas aparecen con la fecha del día del respaldo y sin los mensajes cariñosos que nietos y tíos escribieron al enviarlas. Preservar el contexto emocional exige cuidar dos elementos técnicos: los metadatos **EXIF/IPTC** y la estructura de exportación propia de cada fabricante."
     },
     {
       "type": "h2",
-      "text": "Por qué es importante conocer Cómo Hacer una Copia de Seguridad (Backup) de Todas las Fotos Enviadas por la Familia Conservando las Dedicatorias, Fechas y Orden de Presentación"
+      "text": "Por qué se pierden las fechas reales y las dedicatorias al respaldar"
     },
     {
       "type": "p",
-      "text": "El objetivo de un marco digital familiar es que tus padres o abuelos disfruten las fotos nuevas que envías desde tu celular sin preocuparse por ajustes técnicos. Cuando configuras correctamente **guía técnica sobre cómo hacer una copia de seguridad (backup) de todas las fotos enviadas por la familia conservando las dedicatorias, fechas y orden de presentación**, te aseguras de que la pantalla muestre las fotografías con la proporción adecuada (`4:3` o `16:10` con *Smart Pairing*), que el almacenamiento (nube ilimitada o `32 GB` internos con MicroSD) esté siempre disponible y que todos los familiares puedan participar."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Consejo práctico para hijos y nietos que configuran el marco",
-      "text": "Haz siempre una prueba desde tu propio celular iPhone o Android antes de dar por terminada la configuración: envía 2 fotos verticales y 1 horizontal con una breve dedicatoria para comprobar que se ven centradas y con el brillo ideal."
-    },
-    {
-      "type": "h2",
-      "text": "Tabla comparativa según marca y ecosistema de marco digital"
+      "text": "Aplicaciones de mensajería como WhatsApp eliminan las etiquetas **EXIF** (`DateTimeOriginal`) y recomprimen las imágenes antes de llegar al teléfono desde el cual luego se suben al marco. A su vez, muchos marcos económicos guardan la dedicatoria del familiar en una base de datos interna (**SQLite** o archivo `.json` oculto) en lugar de incrustarla en el encabezado **IPTC** del archivo **JPEG**. Si solo copias las imágenes sueltas desde la carpeta de caché sin usar la función oficial de copia de seguridad, obtendrás fotos ordenadas alfabéticamente o por fecha de descarga."
     },
     {
       "type": "table",
-      "caption": "Referencia rápida aplicada a Cómo Hacer una Copia de Seguridad (Backup) de Todas las Fotos Enviadas por la Familia Conservando las Dedicatorias, Fechas y Orden de Presentación",
       "headers": [
-        "Ecosistema / Modelo",
-        "Tamaño y Pantalla",
-        "Almacenamiento",
-        "Cómo se aplica en la práctica"
+        "Método de respaldo",
+        "Conserva fecha EXIF original",
+        "Conserva dedicatoria / texto",
+        "Mantiene orden de presentación"
       ],
       "rows": [
         [
-          "**[Aura Carver 10.1\"](/resenas-marcos-digitales-wifi/aura-carver-10-pulgadas-marco-digital-wifi-resena/) / [Aura Mason 9\" 2K](/resenas-marcos-digitales-wifi/aura-mason-9-pulgadas-2k-marco-digital-formato-4-3-resena/)**",
-          "10.1\" Smart Pairing (16:10) o 9\" 2K (Formato 4:3)",
-          "Nube Ilimitada Gratis ($0/mes)",
-          "Se gestiona 100 % a distancia desde la App gratuita Aura en iOS/Android con código QR de regalo"
+          "Backup nativo Frameo a MicroSD",
+          "Sí (si el origen no fue WhatsApp)",
+          "Sí, en base de datos de respaldo",
+          "Sí, al restaurar en otro Frameo"
         ],
         [
-          "**[Frameo 10.1\" y 15.6\" (32 GB)](/resenas-marcos-digitales-wifi/frameo-10-1-pulgadas-32gb-marco-digital-tactil-resena/)**",
-          "10.1\" HD o 15.6\" Full HD IPS Táctil",
-          "32 GB Internos (~80.000 fotos) + MicroSD ($0/mes)",
-          "Guarda las fotos físicamente en el marco, funciona con y sin Wi‑Fi y acepta copias en MicroSD"
+          "Copia manual de carpeta DCIM / caché",
+          "Parcial (depende del archivo)",
+          "No, los textos quedan fuera",
+          "Solo orden alfabético o por descarga"
         ],
         [
-          "**[Skylight Frame 10\" Touch](/resenas-marcos-digitales-wifi/skylight-frame-10-pulgadas-envio-por-email-resena/)**",
-          "10\" Color Touch IPS (1280×800)",
-          "8/16 GB Internos + Modo Offline",
-          "Permite enviar fotos directamente por correo electrónico (@ourskylight.com) sin instalar apps"
+          "Exportación web de cuenta Aura / Skylight",
+          "Sí, mantiene fecha de captura",
+          "Según descarga de archivo adjunto",
+          "Por álbumes o fecha de subida"
         ],
         [
-          "**[Aura Walden 15\"](/marcos-por-tamano-y-pantalla/mejores-marcos-digitales-grandes-15-pulgadas-para-pared-y-abuelos/)**",
-          "15\" Formato 4:3 Mate Antirreflejos",
-          "Nube Ilimitada Gratis ($0/mes)",
-          "Ideal para colgar en la pared de la sala o para abuelos con baja visión con sensor nocturno"
+          "Renombrado por lote AAAA-MM-DD en PC/Mac",
+          "Sí, fija la fecha en el nombre",
+          "Opcional en archivo índice CSV/TXT",
+          "Sí, orden cronológico exacto universal"
         ]
-      ]
+      ],
+      "caption": "Conservación de metadatos, dedicatorias y orden cronológico según tipo de respaldo"
     },
     {
       "type": "h2",
-      "text": "Tutorial paso a paso: Cómo Hacer una Copia de Seguridad (Backup) de Todas las Fotos Enviadas por la Familia Conservando las Dedicatorias, Fechas y Orden de Presentación"
+      "text": "Procedimiento técnico para conservar orden y mensajes al exportar"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Revisa el modelo y la versión de la aplicación móvil",
-          "text": "Abre la aplicación oficial en tu celular (Aura Frames, Frameo, Skylight o Nixplay) y verifica que el marco figure vinculado a la red Wi‑Fi de casa (preferiblemente banda de 2.4 GHz si el router está lejos)."
+          "name": "Usa la función nativa de exportación del marco",
+          "text": "En sistemas Frameo de 32 GB, realiza el backup completo hacia una tarjeta MicroSD para que se copien tanto los archivos multimedia como los metadatos de usuario asociados."
         },
         {
-          "name": "Aplica el ajuste recomendado para padres y abuelos",
-          "text": "Sigue el procedimiento de guía técnica sobre cómo hacer una copia de seguridad (backup) de todas las fotos enviadas por la familia conservando las dedicatorias, fechas y orden de presentación asegurándote de dejar activado el apagado automático nocturno (por sensor de luz o por horario de sueño) y el ajuste inteligente de encuadre."
+          "name": "Evita reenviar fotos por WhatsApp antes de subirlas",
+          "text": "Envía siempre las imágenes desde la app nativa del marco o el carrete original del teléfono para conservar la resolución y la fecha EXIF de captura."
         },
         {
-          "name": "Comparte el acceso con el resto de la familia",
-          "text": "Envía el código de invitación o la dirección de correo del marco a tus hermanos, hijos y sobrinos para que todos puedan mandar nuevas fotos desde su teléfono."
+          "name": "Renombra los archivos por lote usando la fecha EXIF",
+          "text": "En Windows 11 o macOS, usa herramientas de renombrado masivo con prefijo AAAA-MM-DD_HHMMSS para fijar el orden cronológico independientemente de la fecha de modificación del archivo."
+        },
+        {
+          "name": "Guarda un registro de texto o captura de álbumes clave",
+          "text": "En marcos Dragon Touch, Arzopa y Kodak, exporta los archivos de configuración junto a las fotos o documenta las dedicatorias importantes en un archivo README dentro de la carpeta del año."
         }
       ]
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes que debes evitar para no complicar a los abuelos"
+      "text": "Convivencia de fotos y clips cortos sin romper la secuencia familiar"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Dejar que tus padres o abuelos tengan que escribir contraseñas en pantalla:** siempre que sea posible, utiliza la **[preconfiguración de regalo a distancia](/configuracion-facil-y-regalo-a-distancia/como-preconfigurar-un-marco-digital-wifi-para-regalar-a-distancia/)** antes de entregarlo.",
-        "**Olvidar la proporción de las fotos verticales del celular:** si eliges un marco panorámico `16:10`, activa el emparejamiento de dos fotos verticales (*Smart Pairing*) o el relleno inteligente de rostros; o elige directamente un marco `4:3` como el **[Aura Mason 9\" 2K](/resenas-marcos-digitales-wifi/aura-mason-9-pulgadas-2k-marco-digital-formato-4-3-resena/)**.",
-        "**No prever qué pasa si se corta el internet:** si en casa de tus abuelos el Wi‑Fi falla con frecuencia, un marco con **[32 GB de memoria interna y ranura MicroSD](/marcos-por-app-y-almacenamiento/mejores-marcos-digitales-frameo-32gb-con-ranura-microsd-amazon/)** seguirá mostrando todas las fotos guardadas sin interrupción."
-      ]
+      "type": "p",
+      "text": "Cuando la galería mezcla fotografías en **JPEG** con videos cortos en **MP4** enviados desde el celular, el marco suele ordenarlos por fecha de recepción o de captura según la configuración del pase de diapositivas. Para entender cómo gestionan estos clips los equipos más populares, revisa el análisis sobre [duración y peso de videos en marcos Frameo de 32 GB](/almacenamiento-nube-microsd-y-privacidad/cuanto-duran-los-videos-enviados-desde-el-celular-15s-30s-en-marcos-frameo-de-32gb/) y las opciones sin cuotas en [marcos Dragon Touch, Arzopa y Kodak](/almacenamiento-nube-microsd-y-privacidad/como-evitar-pagar-suscripciones-mensuales-en-marcos-digitales-en-marcos-dragon-touch-arzopa-y-kodak/). Toda la arquitectura de respaldo está reunida en nuestro [hub de almacenamiento, MicroSD y privacidad](/almacenamiento-nube-microsd-y-privacidad/)."
+    },
+    {
+      "type": "callout",
+      "variant": "fabricante",
+      "text": "En marcos Aura (Carver, Mason y Walden), las dedicatorias y comentarios familiares viven vinculados a la cuenta en la nube. Si necesitas cambiar de unidad, vincula el nuevo marco al mismo hogar en la app para heredar los álbumes y mensajes sin perder el historial.",
+      "title": "Migración entre marcos de la misma marca"
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber qué marco digital con Wi‑Fi en Amazon EE. UU. resuelve mejor este punto para tu familia? Consulta ahora a nuestro Asesor de Marcos IA."
+      "text": "¿Buscas un marco que respete el orden cronológico de tus álbumes y facilite el respaldo local? Consulta las opciones vigentes en las tarjetas de Amazon integradas o pregunta al Asesor IA del sitio."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo puedo resolver Cómo Hacer una Copia de Seguridad (Backup) de Todas las Fotos Enviadas por la Familia Conservando las Dedicatorias, Fechas y Orden de Presentación si vivo lejos de mis padres o abuelos?",
-      "a": "En modelos con gestión en la nube como Aura Carver o Aura Mason puedes configurar la mayoría de opciones desde tu propio celular. En modelos con sistema Frameo de 32 GB puedes preconfigurarlo antes de enviarlo o guiar a tus padres en 2 pasos muy simples en su pantalla táctil en español."
+      "q": "¿Por qué todas las fotos copiadas aparecen con la fecha de hoy en la computadora?",
+      "a": "Porque muchos sistemas copian la fecha en que el archivo fue creado en la tarjeta MicroSD o disco duro, ignorando la etiqueta EXIF original de la cámara. Renombrar los archivos con prefijo AAAA-MM-DD basado en EXIF soluciona el orden de forma permanente."
     },
     {
-      "q": "¿Qué marco digital es más fácil para que mis abuelos no tengan que tocar ningún botón?",
-      "a": "El Aura Carver 10.1\" (con Smart Pairing) y el Aura Mason 9\" 2K son los más automáticos: se preconfiguran escaneando el código QR de la caja, tienen nube ilimitada gratis ($0/mes) y su sensor de luz apaga la pantalla por completo cuando apagan la luz del cuarto."
+      "q": "¿Se pierden las dedicatorias escritas por los familiares al exportar a una MicroSD?",
+      "a": "En Frameo, la copia de seguridad oficial hacia MicroSD resguarda las fotos y su información asociada dentro de la estructura del sistema. En marcos basados en apps más básicas, conviene no borrar la app hasta confirmar si el texto se exportó junto al JPEG."
     },
     {
-      "q": "¿Qué modelo conviene si quiero que las fotos queden guardadas en memoria interna o tarjeta MicroSD?",
-      "a": "El Frameo de 10.1\" o 15.6\" Full HD con 32 GB de memoria interna (~80.000 fotos) y ranura para tarjeta MicroSD es la mejor alternativa, ya que funciona a $0/mes y sigue mostrando las fotografías incluso si se desconecta el Wi‑Fi."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Digital Picture Frames Guide",
-      "url": "https://www.amazon.com/Best-Sellers-Electronics-Digital-Picture-Frames/zgbs/electronics/525460"
+      "q": "¿Existe alguna forma rápida de mantener el orden exacto al pasar las fotos a otro marco?",
+      "a": "Sí. Puedes usar programas gratuitos como IrfanView en Windows o Automator/XnConvert en MacBook para leer la fecha EXIF original y anteponerla al nombre del archivo, asegurando el mismo orden en cualquier televisor o marco nuevo."
     }
   ],
   "related": [
-    "/almacenamiento-nube-microsd-y-privacidad/",
-    "/almacenamiento-nube-microsd-y-privacidad/como-liberar-espacio-o-optimizar-la-memoria-interna-en-marcos-frameo-de-32gb/",
-    "/almacenamiento-nube-microsd-y-privacidad/como-liberar-espacio-o-optimizar-la-memoria-interna-en-marcos-aura-con-nube-ilimitada/",
-    "/almacenamiento-nube-microsd-y-privacidad/como-liberar-espacio-o-optimizar-la-memoria-interna-en-skylight-frame-y-su-memoria-interna/"
+    "/almacenamiento-nube-microsd-y-privacidad/como-evitar-pagar-suscripciones-mensuales-en-marcos-digitales-en-marcos-dragon-touch-arzopa-y-kodak/",
+    "/almacenamiento-nube-microsd-y-privacidad/como-evitar-pagar-suscripciones-mensuales-en-marcos-digitales-desde-windows-11-y-macbook/",
+    "/almacenamiento-nube-microsd-y-privacidad/cuanto-duran-los-videos-enviados-desde-el-celular-15s-30s-en-marcos-frameo-de-32gb/",
+    "/almacenamiento-nube-microsd-y-privacidad/cuanto-duran-los-videos-enviados-desde-el-celular-15s-30s-en-marcos-nixplay-cloud/"
   ],
-  "datePublished": "2026-11-23",
-  "dateModified": "2026-11-23",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-hacer-copia-de-seguridad-backup-de-las-fotos-del-marco-sin-perder-las-dedicatorias-ni-el-orden.webp"
 }

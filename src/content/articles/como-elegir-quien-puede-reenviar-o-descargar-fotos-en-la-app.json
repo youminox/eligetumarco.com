@@ -1,0 +1,135 @@
+{
+  "slug": "como-elegir-quien-puede-reenviar-o-descargar-fotos-en-la-app",
+  "pillar": "enviar-fotos-desde-el-celular-y-familia",
+  "path": "/enviar-fotos-desde-el-celular-y-familia/como-elegir-quien-puede-reenviar-o-descargar-fotos-en-la-app/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "permisos descargar borrar fotos invitados app marco",
+  "title": "Roles de Administrador vs Invitado en Marcos Digitales: Evita Borrados Accidentales",
+  "seoTitle": "Roles de Administrador vs Invitado en Marcos Digitales: Evita Borrados Accidentales | eligetumarco.com",
+  "metaDescription": "Aprende a gestionar roles de administrador e invitado en marcos digitales Aura, Frameo y Nixplay para evitar borrados accidentales y descargas.",
+  "excerpt": "Diferencias entre administrador e invitado en las apps de marcos digitales: cómo evitar que otros familiares borren fotos por error o inviten a desconocidos.",
+  "quickAnswer": "Para evitar **borrados accidentales** o cambios de configuración en un marco compartido, mantén **1 o 2 administradores** (quienes compraron o mantienen el marco) y añade al resto de la familia como **invitados o amigos**. En **Frameo**, los amigos solo pueden enviar fotos y nunca ven ni borran las de los demás; en **Aura**, los miembros pueden subir y ocultar/borrar según los permisos de su galería compartida.",
+  "readingMinutes": 5,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: Close-up of smartphone app family permissions screen next to a digital photo frame, warm natural daylight, authentic home details, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Primer plano de la pantalla de permisos familiares en una app de smartphone junto a un marco digital"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Cuando diez personas entre hermanos, cuñados y primos tienen acceso al mismo marco digital, tarde o temprano surge la duda: ¿puede alguien borrar sin querer las fotos antiguas o cambiar los horarios del marco? Entender cómo funcionan los permisos en cada ecosistema te ahorra sustos, complementando nuestra guía de [gestión familiar compartida](/enviar-fotos-desde-el-celular-y-familia/como-varios-familiares-pueden-enviar-fotos-al-mismo-marco-digital/) y [preconfiguración a distancia](/configuracion-facil-y-regalo-a-distancia/como-preconfigurar-un-marco-digital-wifi-para-regalar-a-distancia/)."
+    },
+    {
+      "type": "h2",
+      "text": "Qué puede hacer cada rol según el sistema del marco"
+    },
+    {
+      "type": "table",
+      "caption": "Permisos reales de administrador frente a invitado por ecosistema",
+      "headers": [
+        "Ecosistema",
+        "Rol Administrador",
+        "Rol Invitado / Amigo",
+        "Riesgo de borrado ajeno"
+      ],
+      "rows": [
+        [
+          "Frameo",
+          "Acceso físico al marco (ajustes y borrado)",
+          "Solo envía fotos desde su app",
+          "Nulo entre invitados (solo ven sus envíos)"
+        ],
+        [
+          "Aura Frames",
+          "Gestiona marco, brillo, Wi‑Fi y miembros",
+          "Sube fotos y ve la galería del marco",
+          "Bajo, pero conviene recordar no borrar ajenas"
+        ],
+        [
+          "Skylight",
+          "Acceso a portal web/app y lista blanca",
+          "Solo envía correos a @ourskylight.com",
+          "Nulo por correo (solo en pantalla/app admin)"
+        ],
+        [
+          "Nixplay",
+          "Crea listas y controla dispositivos",
+          "Envía a listas compartidas asignadas",
+          "Controlado por listas"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo configurar los permisos paso a paso"
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "Diferencia entre «ocultar» y «eliminar»",
+      "text": "Si en algún momento una foto no debe verse temporalmente (por ejemplo, una decoración navideña en julio), usa la función «Ocultar» en lugar de «Eliminar» para no perder el recuerdo."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Designa un administrador técnico principal",
+          "text": "La persona que instala el marco o entiende mejor la app debe quedar como titular para gestionar el Wi‑Fi y las invitaciones."
+        },
+        {
+          "name": "En Frameo, comparte solo el código de amigo",
+          "text": "El código dura 12 horas y solo da permiso de envío; nadie puede entrar desde su celular a borrar las fotos que enviaron otros."
+        },
+        {
+          "name": "En Skylight, activa la aprobación de remitentes",
+          "text": "Revisa en tu cuenta quién puede enviar correos al marco para bloquear spam o remitentes no deseados."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Qué sistema da más control sin complicaciones"
+    },
+    {
+      "type": "p",
+      "text": "Si buscas que cada familiar pueda mandar fotos de forma independiente sin poder ver ni tocar lo que enviaron los demás ni cambiar ajustes del marco, **Frameo** y **Skylight (vía email)** ofrecen la separación más estricta por diseño. Si prefieres una galería colaborativa donde todos vean el álbum completo y comenten, **Aura** es la experiencia más fluida. Descubre los modelos en Amazon en esta página."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Revisa las descargas:** en Aura los miembros pueden guardar una copia de las fotos de la galería en su móvil; tenlo en cuenta si compartes material sensible.",
+        "**Copia de seguridad física:** en Frameo, haz una copia en MicroSD una vez al año por si alguien borra algo directamente en la pantalla táctil de casa.",
+        "**Guía rápida para tus padres:** explícales que no hace falta tocar botones para «guardar» las fotos; llegan solas."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Elige el marco con el nivel de control familiar que necesitas en nuestras tarjetas de Amazon, o consulta al Asesor IA."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puede un invitado en Frameo ver todas las fotos que ya tiene el marco de mis padres?",
+      "a": "No. En Frameo los amigos conectados solo pueden enviar fotos hacia el marco; no tienen acceso remoto a la galería completa almacenada en la casa de tus padres."
+    },
+    {
+      "q": "¿Qué pasa si elimino a un miembro en Aura?",
+      "a": "Esa persona deja de poder subir fotos nuevas o ver el marco desde su app. Al eliminarla, la app también te permite decidir qué hacer con las fotos que ya había aportado."
+    },
+    {
+      "q": "¿Pueden mis padres borrar una foto por accidente tocando la pantalla?",
+      "a": "En marcos sin pantalla táctil como Aura Carver es casi imposible borrar por error (se usa la barra superior solo para pasar foto). En pantallas táctiles como Frameo requiere pulsar la foto y confirmar en un menú."
+    }
+  ],
+  "related": [
+    "/enviar-fotos-desde-el-celular-y-familia/como-varios-familiares-pueden-enviar-fotos-al-mismo-marco-digital/",
+    "/configuracion-facil-y-regalo-a-distancia/como-preconfigurar-un-marco-digital-wifi-para-regalar-a-distancia/",
+    "/enviar-fotos-desde-el-celular-y-familia/administrar-multiples-marcos-padres-suegros-tios-desde-una-app/",
+    "/enviar-fotos-desde-el-celular-y-familia/automatizar-envio-de-fotos-con-atajos-de-siri-en-iphone/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/como-elegir-quien-puede-reenviar-o-descargar-fotos-en-la-app.webp"
+}

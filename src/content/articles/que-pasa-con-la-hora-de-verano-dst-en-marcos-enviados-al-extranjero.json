@@ -1,0 +1,135 @@
+{
+  "slug": "que-pasa-con-la-hora-de-verano-dst-en-marcos-enviados-al-extranjero",
+  "pillar": "envios-internacionales-y-viajes",
+  "path": "/envios-internacionales-y-viajes/que-pasa-con-la-hora-de-verano-dst-en-marcos-enviados-al-extranjero/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "hora de verano dst marcos extranjero",
+  "title": "Cambio de Horario y Zona Horaria en Marcos Digitales Enviados al Extranjero",
+  "seoTitle": "Cambio de Horario y Zona Horaria en Marcos Digitales Enviados al Extranjero | eligetumarco.com",
+  "metaDescription": "Cómo evitar que el marco digital enviado al extranjero se apague a destiempo por el cambio de hora (DST) o por conservar la zona horaria de EE. UU.",
+  "excerpt": "Evita que el marco de tus padres se apague en plena tarde: cómo ajustar la zona horaria y el horario de verano (DST) en marcos enviados al extranjero.",
+  "quickAnswer": "Si preconfiguras el marco en Estados Unidos y lo envías a otro país, el **modo nocturno** puede quedar desfasado hasta 6 o 7 horas. Activa la **detección automática de zona horaria por Wi-Fi** (o elige manualmente la ciudad destino) y revisa los cambios de horario de verano (DST), ya que países como México o Colombia no cambian la hora en las mismas fechas que EE. UU. o España.",
+  "readingMinutes": 5,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: Digital photo frame on a sideboard displaying accurate local time after crossing time zones, warm natural daylight, authentic home details, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Marco digital sobre un aparador mostrando la hora local correcta tras ajustarse a otro huso horario"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Un detalle que casi nadie revisa al regalar un marco preconfigurado a distancia es el reloj interno. Muchos hijos configuran el marco en Nueva York, Miami o Los Ángeles, programan que se apague a las 10:00 p. m. y lo envían a Madrid, Buenos Aires o Lima. El resultado: el marco se apaga a media tarde en casa de los padres o se enciende de madrugada iluminando toda la habitación. Si vas a preparar el regalo antes de enviarlo, sigue nuestra guía sobre [cómo preconfigurar un marco digital Wi-Fi para regalar a distancia](/configuracion-facil-y-regalo-a-distancia/como-preconfigurar-un-marco-digital-wifi-para-regalar-a-distancia/) y ten a mano soluciones si [el marco de tus padres no conecta al Wi-Fi](/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/) al llegar."
+    },
+    {
+      "type": "h2",
+      "text": "Cómo gestiona cada marca la zona horaria y el DST"
+    },
+    {
+      "type": "table",
+      "caption": "Ajuste de reloj y programación nocturna por ecosistema",
+      "headers": [
+        "Ecosistema",
+        "Ajuste automático por Wi-Fi",
+        "Cambio remoto desde tu app",
+        "Comportamiento ante DST"
+      ],
+      "rows": [
+        [
+          "Aura (Carver / Mason)",
+          "Sí, al conectar en destino",
+          "Sí, desde la app Aura",
+          "Se actualiza solo según la región configurada"
+        ],
+        [
+          "Frameo",
+          "Opcional en Ajustes > Fecha y hora",
+          "No (se cambia en la pantalla)",
+          "Conviene activar 'Zona horaria automática'"
+        ],
+        [
+          "Skylight",
+          "Sí, vía servidor",
+          "Sí, desde panel web o app",
+          "Sincroniza la zona horaria del código postal/ciudad"
+        ],
+        [
+          "Nixplay",
+          "Sí, tras enlazar red local",
+          "Sí, desde app Nixplay",
+          "Respeta el calendario DST del país elegido"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Por qué el horario de verano (DST) causa desfases de 1 hora"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Estados Unidos vs. Europa y Latinoamérica",
+      "text": "EE. UU. cambia la hora el segundo domingo de marzo y el primero de noviembre; España lo hace el último domingo de marzo y octubre; y la mayor parte de Latinoamérica ya no usa horario de verano. Durante esas semanas de transición, un marco con zona horaria manual puede adelantarse o atrasarse 1 hora."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Cambia la zona horaria antes de empacar el marco",
+          "text": "En Frameo o modelos con pantalla táctil, entra en Ajustes > Fecha y hora y selecciona la ciudad exacta donde vivirán tus padres (por ejemplo, Bogotá, Madrid o Lima)."
+        },
+        {
+          "name": "Activa la actualización automática por red",
+          "text": "Marca la casilla de 'Fecha y hora automáticas' para que, en cuanto el marco toque el Wi-Fi local de tus padres, corrija minutos y DST sin intervención."
+        },
+        {
+          "name": "Verifica el horario de reposo o sensor de luz",
+          "text": "Si el modelo incluye sensor de luz ambiental (como Aura), actívalo: apagará la pantalla cuando se apague la lámpara del salón, sin depender únicamente del reloj."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Qué hacer si tus padres notan que el marco se apaga temprano"
+    },
+    {
+      "type": "p",
+      "text": "Si el marco ya está en el extranjero y notas que entra en reposo a deshora, no hace falta que tus padres naveguen por menús complejos si usas ecosistemas con gestión en la nube como Aura o Skylight: puedes corregirlo desde tu teléfono en 15 segundos. Si usan Frameo, basta con una videollamada guiada de dos minutos o desactivar temporalmente el modo reposo programado. Encuentra más detalles de uso internacional en [Envíos Internacionales y Viajes](/envios-internacionales-y-viajes/)."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "Desactiva la visualización del reloj en pantalla si a tus padres les confunde ver una hora distinta durante viajes.",
+        "Comprueba en la app que el país de residencia del marco coincida con el de tus padres, no con el tuyo.",
+        "Prioriza marcos con sensor de oscuridad real para dormitorios: son inmunes a errores de cambio de hora."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Explora los marcos con ajuste remoto y sensor de luz ambiental en las tarjetas de Amazon de esta página o pregúntale al Asesor IA cuál conviene más para tu país."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿El desfase de horario impide que lleguen las fotos nuevas?",
+      "a": "No. Las fotos llegan igual por internet; el único efecto visible es que la hora mostrada en pantalla o el apagado nocturno programado ocurren a una hora distinta."
+    },
+    {
+      "q": "¿Puedo cambiar la zona horaria de un marco Frameo desde mi celular en otro país?",
+      "a": "No directamente. En Frameo los ajustes de fecha, hora y modo reposo se modifican tocando la pantalla del propio marco."
+    },
+    {
+      "q": "¿Qué es mejor para el extranjero: modo reposo por horario o sensor de luz?",
+      "a": "El sensor de luz ambiental es más cómodo porque apaga el marco cuando la habitación queda a oscuras, sin importar si hubo cambio de horario de verano."
+    }
+  ],
+  "related": [
+    "/configuracion-facil-y-regalo-a-distancia/como-preconfigurar-un-marco-digital-wifi-para-regalar-a-distancia/",
+    "/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/",
+    "/envios-internacionales-y-viajes/marcos-digitales-para-familias-emigrantes-en-estados-unidos/",
+    "/envios-internacionales-y-viajes/cuanto-tarda-en-llegar-una-foto-enviada-entre-continentes/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/que-pasa-con-la-hora-de-verano-dst-en-marcos-enviados-al-extranjero.webp"
+}

@@ -1,0 +1,134 @@
+{
+  "slug": "por-que-las-fotos-se-ven-demasiado-oscuras-o-quemadas-en-el-marco",
+  "pillar": "solucion-de-problemas-wifi-y-apps",
+  "path": "/solucion-de-problemas-wifi-y-apps/por-que-las-fotos-se-ven-demasiado-oscuras-o-quemadas-en-el-marco/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "fotos muy oscuras quemadas marco digital",
+  "title": "Fotos Muy Oscuras o Quemadas en el Marco Digital: Cómo Calibrar el Brillo Correcto",
+  "seoTitle": "Fotos Muy Oscuras o Quemadas en el Marco Digital: Cómo Calibrar el Brillo Correcto | eligetumarco.com",
+  "metaDescription": "Calibra el brillo y el perfil sRGB de tu marco digital Aura Carver, Pexar 11 o Frameo si las fotos se ven muy oscuras, lavadas o quemadas.",
+  "excerpt": "¿Tus retratos se ven geniales en el teléfono pero demasiado oscuros o con pieles quemadas en el marco digital? Aprende a calibrar el brillo y el color.",
+  "quickAnswer": "Si las fotos se ven **oscuras o quemadas**, desactiva el **ahorro de energía / brillo automático agresivo** en los ajustes del marco, fija el brillo manual entre **60 % y 75 %** según la luz de la habitación y evita enviar fotos editadas en **Display P3 / HDR** sin convertir a **sRGB**.",
+  "readingMinutes": 6,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: Brightness slider adjustment on a 10.1-inch IPS digital frame balancing skin highlights, warm natural daylight, authentic home details, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Ajuste del deslizador de brillo en marco digital IPS de 10.1 pulgadas equilibrando tonos de piel"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Las pantallas de los teléfonos modernos alcanzan brillos altísimos y usan perfiles HDR que engañan a la vista cuando editamos una foto. Al pasar esa misma imagen a un marco digital IPS de salón, los resultados pueden sorprender: sombras empastadas donde no se distinguen los ojos, o cielos blancos quemados. Más allá de cuidar la [proporción 4:3 vs 16:10 en marcos digitales](/guia-de-pantallas-resolucion-y-formatos/proporcion-4-3-vs-16-10-en-marcos-digitales-fotos-de-celular/) y asegurarte de que no haya fallos de actualización como en [qué hacer si el marco no conecta al Wi-Fi](/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/), calibrar el brillo respecto a la luz del salón lo cambia todo."
+    },
+    {
+      "type": "h2",
+      "text": "Por qué cambia tanto la imagen entre el móvil y el marco"
+    },
+    {
+      "type": "table",
+      "caption": "Causas de mala exposición en marcos digitales y cómo corregirlas",
+      "headers": [
+        "Problema visual",
+        "Causa técnica",
+        "Solución recomendada"
+      ],
+      "rows": [
+        [
+          "**Pantalla muy oscura de día**",
+          "Sensor de luz tapado o brillo al 30 %",
+          "Subir brillo manual a **70-80 %** y limpiar sensor"
+        ],
+        [
+          "**Blanco quemado y colores chillones**",
+          "Brillo al 100 % de noche o foto HDR",
+          "Bajar brillo a **50-65 %** y usar perfil **sRGB**"
+        ],
+        [
+          "**Imagen lavada desde los lados**",
+          "Panel TN antiguo en marcos muy baratos",
+          "Elegir panel **IPS** o **2K antirreflejo (Pexar / Aura)**"
+        ],
+        [
+          "**Reflejos de ventana tapan la foto**",
+          "Cristal brillante frente a ventana",
+          "Girar marco 30° o usar pantalla **mate**"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo calibrar el brillo para que parezca papel fotográfico"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "El secreto de la naturalidad: no lo pongas al 100 %",
+      "text": "Una foto impresa no brilla como una linterna. Si pones el marco al **100 % de brillo** en un salón normal, las caras parecerán artificiales; ajustarlo entre **55 % y 70 %** logra ese efecto cálido de fotografía enmarcada."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Limpia el sensor de luz ambiental",
+          "text": "En modelos como **Aura Carver** o **Pexar 11\" 2K**, el sensor suele ser un puntito en el bisel superior; asegúrate de que no esté tapado por polvo o una pegatina."
+        },
+        {
+          "name": "Ajusta el nivel de brillo en horas de máxima luz",
+          "text": "Coloca el marco en su mesa definitiva a mediodía y sube el brillo hasta que los tonos de piel se vean naturales sin competir con la ventana."
+        },
+        {
+          "name": "Configura el modo noche automático",
+          "text": "Activa el sensor nocturno (en Aura apaga la pantalla cuando se apaga la luz del cuarto) o programa horario de reposo en Frameo."
+        },
+        {
+          "name": "Evita filtros extremos antes de enviar",
+          "text": "Si editas en Lightroom o Snapseed, exporta en **sRGB** y reduce ligeramente el contraste si el panel del marco tiende a saturar."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Pantallas mate vs. cristal brillante en casas luminosas"
+    },
+    {
+      "type": "p",
+      "text": "Si el salón de tus padres tiene grandes ventanales, el problema muchas veces no es el brillo sino el reflejo especular del cristal. Marcos con acabado **antirreflejo mate** como el **Pexar 11\" 2K** o los **Aura** bien orientados ofrecen mucha mejor legibilidad sin tener que forzar la retroiluminación."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**No pongas el marco justo frente a una ventana**: colócalo perpendicular a la entrada de luz natural.",
+        "**Desactiva el modo «Ahorro de energía»**: en algunos marcos Android atenúa la pantalla por debajo del 40 %.",
+        "**Comprueba el ángulo vertical**: inclinar ligeramente la pata trasera evita reflejos de lámparas de techo."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "¿Buscas un marco con pantalla IPS 2K antirreflejo calibrada de fábrica? Consulta al Asesor IA de eligetumarco.com o compara Aura Carver y Pexar 11 en Amazon en esta página."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué mi marco Aura se apaga solo aunque sea de tarde?",
+      "a": "Si la habitación está muy oscura o tiene cortinas cerradas, el sensor de luz ambiental de Aura interpreta que es de noche y pone el marco en reposo; puedes ajustar su sensibilidad en la app."
+    },
+    {
+      "q": "¿Los marcos Frameo económicos tienen ajuste de temperatura de color?",
+      "a": "La mayoría solo incluye deslizador de brillo; el equilibrio de color viene fijado de fábrica según la calidad del panel IPS."
+    },
+    {
+      "q": "¿Daña la pantalla dejar el brillo al 80 % todo el día?",
+      "a": "No la daña a corto plazo, pero usar modo reposo nocturno de 8 horas alarga notablemente la vida útil de los LEDs de retroiluminación."
+    }
+  ],
+  "related": [
+    "/guia-de-pantallas-resolucion-y-formatos/proporcion-4-3-vs-16-10-en-marcos-digitales-fotos-de-celular/",
+    "/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/",
+    "/solucion-de-problemas-wifi-y-apps/como-actualizar-el-firmware-y-software-del-marco-por-wifi-paso-a-paso-en-menos-de-3-minutos/",
+    "/solucion-de-problemas-wifi-y-apps/como-ayudar-a-tus-abuelos-por-videollamada-a-reconectar-el-marco-en-casa-de-abuelos-mayores/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/por-que-las-fotos-se-ven-demasiado-oscuras-o-quemadas-en-el-marco.webp"
+}

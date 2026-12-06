@@ -1,0 +1,130 @@
+{
+  "slug": "que-hacer-cuando-un-familiar-envia-fotos-borrosas-o-capturas",
+  "pillar": "enviar-fotos-desde-el-celular-y-familia",
+  "path": "/enviar-fotos-desde-el-celular-y-familia/que-hacer-cuando-un-familiar-envia-fotos-borrosas-o-capturas/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "familiar envia fotos borrosas capturas marco",
+  "title": "Cómo Evitar que tus Familiares Envíen Capturas de Pantalla Borrosas al Marco Digital",
+  "seoTitle": "Cómo Evitar que tus Familiares Envíen Capturas de Pantalla Borrosas al Marco Digital | eligetumarco.com",
+  "metaDescription": "Cómo evitar que tus familiares envíen capturas de pantalla borrosas o recortes de WhatsApp al marco digital de tus padres y cómo corregirlo sin ofender.",
+  "excerpt": "Soluciones prácticas para cuando un tío o primo envía capturas de pantalla con barras negras o fotos pixeladas al marco digital de los abuelos.",
+  "quickAnswer": "Cuando un familiar envía **capturas de pantalla** (con barras negras, hora o iconos encima) o **fotos borrosas** al marco digital, el administrador puede **ocultarlas o retirarlas** discretamente desde la app (en Aura) o en la pantalla del marco (en Frameo) y compartir una regla simple en el chat familiar: **«Pulsar Guardar imagen, nunca hacer captura»**.",
+  "readingMinutes": 5,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: Comparison on a smartphone showing a crisp original photo versus a cropped screenshot, warm natural daylight, authentic home details, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Comparativa en pantalla de smartphone entre una foto original nítida y una captura de pantalla recortada"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Pasa en casi todas las familias: alguien quiere compartir una foto que vio en Instagram o en WhatsApp, hace una captura de pantalla rápida y la manda tal cual al marco de los abuelos. El resultado en una pantalla de 10 o 15 pulgadas es una imagen borrosa llena de botones, porcentajes de batería y franjas negras. Aprende a prevenirlo y solucionarlo apoyándote en nuestra [guía de proporciones de pantalla](/guia-de-pantallas-resolucion-y-formatos/proporcion-4-3-vs-16-10-en-marcos-digitales-fotos-de-celular/) y en los consejos de [gestión familiar compartida](/enviar-fotos-desde-el-celular-y-familia/como-varios-familiares-pueden-enviar-fotos-al-mismo-marco-digital/)."
+    },
+    {
+      "type": "h2",
+      "text": "Por qué las capturas se ven mal y cómo distinguirlas rápido"
+    },
+    {
+      "type": "table",
+      "caption": "Problemas habituales al recibir capturas o reenvíos y su solución",
+      "headers": [
+        "Problema detectado",
+        "Causa habitual",
+        "Cómo solucionarlo"
+      ],
+      "rows": [
+        [
+          "Barras negras e iconos del móvil",
+          "Captura de pantalla sin recortar",
+          "Pedir la foto original o recortar antes de subir"
+        ],
+        [
+          "Imagen muy pixelada o borrosa",
+          "Foto reenviada varias veces por WhatsApp",
+          "Enviar en HD o subir desde la galería original"
+        ],
+        [
+          "Foto movida o fuera de foco",
+          "Poca luz o dedo en movimiento",
+          "Ocultarla del marco para priorizar fotos nítidas"
+        ],
+        [
+          "Texto de Instagram encima",
+          "Captura de una Story",
+          "Guardar la foto limpia antes de añadir stickers"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo retirar la foto sin incomodar a tu familiar"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Oculta primero, educa en positivo en el grupo",
+      "text": "En lugar de señalar en el grupo quién mandó la captura, oculta la foto en silencio y envía un recordatorio general amable: «Tip para que las fotos de los abuelos se vean gigantes: descargad la imagen en lugar de hacer captura»."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Retira la captura desde tu app o en el marco",
+          "text": "En Aura puedes ocultar o eliminar la foto desde tu propio móvil al instante; en Frameo o Skylight puedes hacerlo en la pantalla táctil o portal de gestión."
+        },
+        {
+          "name": "Recorta si es la única copia existente",
+          "text": "Si se trata de una foto histórica irrecuperable, descárgala, recorta las barras negras y los iconos en tu celular y vuelve a subir la parte limpia."
+        },
+        {
+          "name": "Activa el aviso de baja resolución",
+          "text": "Algunas apps muestran una advertencia cuando una imagen es demasiado pequeña; indica a tus familiares que no la ignoren."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Marcos que disimulan mejor pequeños fallos de encuadre"
+    },
+    {
+      "type": "p",
+      "text": "Un marco con buena calibración y función inteligente de encuadre (como el **Smart Pairing** o el relleno suave de bordes en **Aura** y **Frameo**) evita que una foto vertical quede con franjas negras agresivas, pero ninguna pantalla puede inventar nitidez donde no la hay. Revisa las recomendaciones de Amazon en esta página para elegir un panel equilibrado."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Guía visual en 2 pasos:** manda al chat familiar una captura mostrando dónde pulsar «Guardar foto» en WhatsApp.",
+        "**Menos es más:** 3 fotos nítidas valen más que 15 capturas borrosas en la rotación diaria.",
+        "**Revisa de vez en cuando:** si administras el marco a distancia, echa un vistazo semanal a las últimas subidas."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Mantén impecable la galería de tus padres: compara los marcos fáciles de gestionar en Amazon o consulta a nuestro Asesor IA."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo borrar a distancia una captura que envió mi hermano a un marco Frameo?",
+      "a": "Desde la app móvil de Frameo solo puedes retirar fotos que tú mismo enviaste (en versiones recientes de Frameo+ o en el marco físico). Para borrar envíos de terceros en Frameo estándar hay que hacerlo directamente en la pantalla del marco."
+    },
+    {
+      "q": "¿Por qué en mi celular la captura se veía bien y en el marco se ve borrosa?",
+      "a": "La pantalla de un móvil es pequeña y muy densa; al ampliarla a un marco de 10 o 15 pulgadas, la baja resolución de una captura o foto muy comprimida queda expuesta."
+    },
+    {
+      "q": "¿Se puede mejorar una foto borrosa con IA antes de enviarla?",
+      "a": "Existen apps de mejora ligera si es una foto antigua valiosa, pero en fotos recientes siempre es mejor pedir el archivo original."
+    }
+  ],
+  "related": [
+    "/guia-de-pantallas-resolucion-y-formatos/proporcion-4-3-vs-16-10-en-marcos-digitales-fotos-de-celular/",
+    "/enviar-fotos-desde-el-celular-y-familia/como-varios-familiares-pueden-enviar-fotos-al-mismo-marco-digital/",
+    "/enviar-fotos-desde-el-celular-y-familia/administrar-multiples-marcos-padres-suegros-tios-desde-una-app/",
+    "/enviar-fotos-desde-el-celular-y-familia/automatizar-envio-de-fotos-con-atajos-de-siri-en-iphone/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/que-hacer-cuando-un-familiar-envia-fotos-borrosas-o-capturas.webp"
+}

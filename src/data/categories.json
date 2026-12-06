@@ -82,5 +82,19 @@
     "shortName": "Fotografía y Decoración",
     "icon": "camera",
     "description": "Dónde colocar el marco digital en casa de padres y abuelos sin reflejos de ventana, cómo digitalizar fotos antiguas en papel con el celular y crear álbumes sorpresa por cumpleaños o Navidad."
+  },
+  {
+    "slug": "marcos-para-cuidado-y-accesibilidad",
+    "name": "Marcos Digitales para Cuidado, Alzheimer y Accesibilidad",
+    "shortName": "Cuidado y Accesibilidad",
+    "icon": "heart",
+    "description": "Guías y recomendaciones de marcos digitales con Wi‑Fi adaptados a adultos mayores con Alzheimer, demencia, baja visión o movilidad reducida: relojes de orientación temporal, control remoto por voz y cero menús complejos."
+  },
+  {
+    "slug": "envios-internacionales-y-viajes",
+    "name": "Envíos Internacionales, Voltaje y Viajes",
+    "shortName": "Envíos y Voltaje",
+    "icon": "gift",
+    "description": "Todo lo necesario para comprar marcos digitales en Amazon Estados Unidos desde Latinoamérica o España: compatibilidad 110V–240V, adaptadores de enchufe, aduanas, casilleros y transporte seguro en equipaje de mano."
   }
 ]

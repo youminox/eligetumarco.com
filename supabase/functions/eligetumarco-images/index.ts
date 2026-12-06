@@ -51,7 +51,7 @@ Deno.serve(async (req: Request) => {
     let bytes: Uint8Array | null = null;
     let modelUsed = "";
     const errors: string[] = [];
-    for (const model of ["gpt-image-1", "gpt-image-1-mini"]) {
+    for (const model of ["gpt-image-2.5-flare"]) {
       const r = await fetch("https://api.openai.com/v1/images/generations", {
         method: "POST",
         headers: {
@@ -99,7 +99,7 @@ Deno.serve(async (req: Request) => {
       completion_tokens: 0,
       total_tokens: 0,
       images_generated: 1,
-      estimated_cost_usd: modelUsed === "gpt-image-1" ? 0.063 : 0.015,
+      estimated_cost_usd: 0.02,
       slug,
     });
 

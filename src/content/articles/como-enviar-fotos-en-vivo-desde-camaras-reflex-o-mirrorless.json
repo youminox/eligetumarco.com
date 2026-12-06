@@ -1,0 +1,135 @@
+{
+  "slug": "como-enviar-fotos-en-vivo-desde-camaras-reflex-o-mirrorless",
+  "pillar": "enviar-fotos-desde-el-celular-y-familia",
+  "path": "/enviar-fotos-desde-el-celular-y-familia/como-enviar-fotos-en-vivo-desde-camaras-reflex-o-mirrorless/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "enviar fotos camaras reflex mirrorless marco digital",
+  "title": "Cómo Pasar Fotos de tu Cámara Réflex o Mirrorless al Marco Digital de tus Padres",
+  "seoTitle": "Cómo Pasar Fotos de tu Cámara Réflex o Mirrorless al Marco Digital de tus Padres | eligetumarco.com",
+  "metaDescription": "Cómo pasar fotos de tu cámara Canon, Nikon, Sony o Fujifilm al marco digital de tus padres manteniendo la máxima nitidez y proporción exacta.",
+  "excerpt": "Flujo rápido para transferir fotos desde una cámara réflex o mirrorless al celular y enviarlas al marco digital de tus padres sin perder detalle.",
+  "quickAnswer": "Para enviar fotos de una **cámara réflex o mirrorless** (Canon, Sony, Nikon, Fujifilm) al marco digital de tus padres, transfiérelas por **Wi‑Fi / Bluetooth** al móvil con la app de tu cámara (o usa un **lector de tarjetas SD USB‑C/Lightning**) en formato **JPG**, y súbelas desde la app del marco. Recuerda que la mayoría de cámaras disparan en **3:2**, que encaja casi sin recorte en marcos **4:3** o **16:10**.",
+  "readingMinutes": 6,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: Mirrorless camera beside a laptop and a 2K digital photo frame displaying crisp studio portraits, warm natural daylight, authentic home details, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Cámara mirrorless junto a un portátil y un marco digital 2K mostrando retratos familiares nítidos"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Cuando haces fotos en un bautizo, graduación o viaje con tu cámara réflex o mirrorless, la nitidez y el desenfoque de fondo lucen espectaculares en un marco digital de alta resolución. El reto suele ser el paso intermedio: sacar la foto de la cámara sin comprimirla demasiado y evitar recortes por proporción. Aquí te mostramos cómo hacerlo ágilmente aplicando nuestra [guía de proporción 4:3 vs 16:10](/guia-de-pantallas-resolucion-y-formatos/proporcion-4-3-vs-16-10-en-marcos-digitales-fotos-de-celular/) y cuidando el espacio según [cuántas fotos caben en 16 GB, 32 GB y 64 GB](/almacenamiento-nube-microsd-y-privacidad/cuantas-fotos-caben-en-16gb-32gb-y-64gb-en-un-marco-digital/)."
+    },
+    {
+      "type": "h2",
+      "text": "Comparativa de métodos para pasar fotos de la cámara al marco"
+    },
+    {
+      "type": "table",
+      "caption": "Formas de mover fotos desde tu cámara al marco Wi-Fi de tus padres",
+      "headers": [
+        "Método",
+        "Velocidad",
+        "Calidad que conserva",
+        "Ideal para"
+      ],
+      "rows": [
+        [
+          "App Wi‑Fi de la cámara (Canon, Sony, Fuji)",
+          "Media (2‑5 seg/foto)",
+          "2 MP por defecto o Original si ajustas",
+          "Enviar 3‑5 fotos en vivo durante el evento"
+        ],
+        [
+          "Lector SD a USB‑C / Lightning en móvil",
+          "Muy alta",
+          "100 % resolución JPG original",
+          "Pasar 30 fotos tras volver a casa"
+        ],
+        [
+          "PC/Mac + Portal web (Aura/Skylight)",
+          "Muy alta",
+          "100 % tras exportar de Lightroom",
+          "Álbumes editados con calma"
+        ],
+        [
+          "Tarjeta SD directo al marco (Frameo)",
+          "Instantánea",
+          "Máxima en local (requiere acceso físico)",
+          "Cargar recuerdos cuando visitas a tus padres"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Paso a paso para no enviar miniaturas comprimidas"
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "Ojo con el ajuste «Redimensionar a 2M» en la app de tu cámara",
+      "text": "Apps como Sony Imaging Edge o Canon Camera Connect suelen reducir las fotos a 2 megapíxeles por defecto para transferir más rápido. En pantallas grandes de 10\" a 15\" (o 2K) se nota la falta de detalle; cambia el ajuste a «Original»."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Dispara en RAW + JPG (o JPG Fino)",
+          "text": "Si disparas solo en RAW, el móvil o el marco no podrán leer el archivo directamente; activar RAW + JPG te da archivos listos al instante."
+        },
+        {
+          "name": "Transfiere las elegidas al celular o PC",
+          "text": "Usa el lector de tarjetas USB‑C o la app Wi‑Fi de la cámara en modo «Tamaño original» para guardar tus 5 o 10 mejores tomas."
+        },
+        {
+          "name": "Envía y revisa el recorte 3:2",
+          "text": "Las cámaras usan proporción 3:2, un punto intermedio muy agradecido que apenas pierde bordes tanto en marcos 4:3 como en pantallas 16:10."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Qué resolución de marco saca partido a tus fotos de cámara"
+    },
+    {
+      "type": "p",
+      "text": "Un sensor réflex o mirrorless merece una pantalla con buena densidad de píxeles y fidelidad de color, como los modelos **IPS 2K** o pantallas **Full HD de 10.1 a 15 pulgadas** con acabado mate antirreflejos. Explora las opciones mejor valoradas en Amazon en esta página o consulta más trucos en [enviar fotos desde el celular y familia](/enviar-fotos-desde-el-celular-y-familia/)."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Espacio de color sRGB:** si editas en Lightroom o Photoshop, exporta siempre en perfil **sRGB** (no AdobeRGB) para que los colores de piel no salgan apagados en el marco.",
+        "**Peso ideal por foto:** exportar JPG a 2500‑3000 px en el lado largo pesa unos 2‑3 MB y se ve nítido incluso en marcos de 15 pulgadas.",
+        "**No envíes ráfagas idénticas:** elige la toma donde todos tienen los ojos abiertos antes de subirla."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "¿Quieres que tus fotos de cámara réflex luzcan como impresiones de galería en casa de tus padres? Compara los marcos 2K y Full HD de Amazon en esta página o pregunta al Asesor IA."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo meter directamente la tarjeta SD de mi cámara en un marco Frameo?",
+      "a": "Técnicamente puedes leer JPG desde la ranura MicroSD (con adaptador si es micro) o USB, pero no es recomendable si la tarjeta tiene miles de archivos RAW o carpetas de sistema de cámara. Mejor copia solo los JPG seleccionados a una MicroSD limpia."
+    },
+    {
+      "q": "¿Por qué mis fotos editadas se ven más oscuras en el marco que en mi monitor?",
+      "a": "Muchos monitores están calibrados con brillo alto o en espacio AdobeRGB. Exporta en sRGB y sube un punto el brillo del marco en un entorno iluminado."
+    },
+    {
+      "q": "¿Se pierden detalles de cámara al usar Aura o Frameo?",
+      "a": "No si transfieres el JPG original; ambos sistemas conservan resolución suficiente para llenar pantallas HD, Full HD y 2K con total nitidez."
+    }
+  ],
+  "related": [
+    "/guia-de-pantallas-resolucion-y-formatos/proporcion-4-3-vs-16-10-en-marcos-digitales-fotos-de-celular/",
+    "/almacenamiento-nube-microsd-y-privacidad/cuantas-fotos-caben-en-16gb-32gb-y-64gb-en-un-marco-digital/",
+    "/enviar-fotos-desde-el-celular-y-familia/administrar-multiples-marcos-padres-suegros-tios-desde-una-app/",
+    "/enviar-fotos-desde-el-celular-y-familia/automatizar-envio-de-fotos-con-atajos-de-siri-en-iphone/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/como-enviar-fotos-en-vivo-desde-camaras-reflex-o-mirrorless.webp"
+}

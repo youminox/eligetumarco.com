@@ -3,142 +3,127 @@
   "pillar": "enviar-fotos-desde-el-celular-y-familia",
   "path": "/enviar-fotos-desde-el-celular-y-familia/como-gestionar-permisos-de-invitados-y-familiares-en-la-app-en-amazon-photos-para-echo-show/",
   "isPillar": false,
-  "isTransactional": false,
+  "isTransactional": true,
+  "llmAuthored": true,
   "primaryKeyword": "gestionar permisos de invitados y familiares en la app en amazon photos para echo show",
   "title": "Cómo Administrar la Lista de Familiares Conectados al Marco Digital en Amazon Photos para Pantallas Echo Show",
-  "seoTitle": "Cómo Administrar la Lista de Familiares Conectados al Marco Digital en Amazon Photos para Pantallas Echo Show | EligeTuMarco.com",
-  "metaDescription": "Guía paso a paso sobre Cómo Administrar la Lista de Familiares Conectados al Marco Digital en Amazon Photos para Pantallas Echo Show. Aprende guía práctica sobre cómo administrar la lista de familiares conectados al marco digital en amazon photos para pantallas echo show para compartir recuerdos familiares al instante para que tus padres y abuelos disfruten las fotos enviadas desde el celular.",
-  "excerpt": "Tutorial práctico sobre Cómo Administrar la Lista de Familiares Conectados al Marco Digital en Amazon Photos para Pantallas Echo Show: guía práctica sobre cómo administrar la lista de familiares conectados al marco digital en amazon photos para pantallas echo show para compartir recuerdos familiares al instante.",
-  "quickAnswer": "Para aplicar correctamente Cómo Administrar la Lista de Familiares Conectados al Marco Digital en Amazon Photos para Pantallas Echo Show, verifica primero si tu marco digital utiliza almacenamiento en la nube ilimitado gratis (como Aura Carver/Mason) o memoria interna de 32 GB con MicroSD (como Frameo). Con guía práctica sobre cómo administrar la lista de familiares conectados al marco digital en amazon photos para pantallas echo show para compartir recuerdos familiares al instante, lograrás que tus padres o abuelos reciban las fotos enviadas desde el celular de toda la familia sin tocar menús complicados.",
+  "seoTitle": "Cómo Administrar la Lista de Familiares Conectados al Marco Digital en Amazon Photos para Pantallas Echo Show | eligetumarco.com",
+  "metaDescription": "Gestiona permisos de invitados y familiares en Amazon Photos para Echo Show con Family Vault: comparte álbumes sin exponer tu cuenta principal.",
+  "excerpt": "Aprende a gestionar permisos familiares en Amazon Photos para Echo Show usando el Archivo Familiar (Family Vault) sin compartir tu contraseña principal de Amazon.",
+  "quickAnswer": "Para administrar familiares en **Amazon Photos** para **Echo Show** sin compartir tu contraseña, usa el **Archivo Familiar (Family Vault)** e invita hasta **5 personas**. Luego, en la configuración de pantalla del Echo Show, selecciona únicamente ese álbum compartido para que tus padres vean las fotos de todos mientras tu cuenta principal permanece privada.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial family technology photography, Wide interior editorial view of a warm home corner with natural wood furniture and a glowing digital photo frame: close-up of a smartphone screen sharing family photos wirelessly to a digital photo frame in a bright home, on a Scandinavian light oak sideboard with a ceramic cup and indoor plant, golden hour afternoon sunlight streaming into a cozy family home. Photorealistic textures, authentic materials, no text, no letters, no watermarks.",
+    "prompt": "Macro texture and build-quality detail shot with shallow depth of field: realistic scene illustrating 'Cómo Administrar la Lista de Familiares Conectados al Marco Digital en Amazon Photos para Pantallas Echo Show' (gestionar permisos de invitados y familiares en la app en amazon photos para echo show) for eligetumarco.com, featuring equipment in sleek titanium silver with carbon-gray texture, beside a neat storage shelf in a sunlit modern room, warm golden-hour morning sunlight streaming through a window. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Cómo Administrar la Lista de Familiares Conectados al Marco Digital en Amazon Photos para Pantallas Echo Show"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Aprender **Cómo Administrar la Lista de Familiares Conectados al Marco Digital en Amazon Photos para Pantallas Echo Show** es fundamental cuando quieres que el marco digital con Wi‑Fi de tus padres o abuelos funcione siempre de forma impecable, incluso si vives a miles de kilómetros. En **EligeTuMarco.com** hemos preparado este tutorial paso a paso sobre **guía práctica sobre cómo administrar la lista de familiares conectados al marco digital en amazon photos para pantallas echo show para compartir recuerdos familiares al instante**, comparando cómo se aplica en los modelos más populares de **Amazon Estados Unidos** (Aura Carver, Aura Mason, Frameo 32 GB, Skylight Frame y Nixplay)."
+      "text": "Convertir un **Amazon Echo Show** en el marco digital de tus padres tiene una ventaja única: además de mostrar sus fotos favoritas en la sala, permite realizar videollamadas con **Drop In de Alexa** sin que ellos tengan que tocar ningún botón. Sin embargo, al estar ligado a una cuenta personal de Amazon, abrir el acceso a otros familiares requiere usar correctamente el **Family Vault** (Archivo Familiar) y los álbumes compartidos de **Amazon Photos**."
     },
     {
       "type": "h2",
-      "text": "Por qué es importante conocer Cómo Administrar la Lista de Familiares Conectados al Marco Digital en Amazon Photos para Pantallas Echo Show"
+      "text": "Cómo funciona el Family Vault de Amazon Photos en pantallas Echo Show"
     },
     {
       "type": "p",
-      "text": "El objetivo de un marco digital familiar es que tus padres o abuelos disfruten las fotos nuevas que envías desde tu celular sin preocuparse por ajustes técnicos. Cuando configuras correctamente **guía práctica sobre cómo administrar la lista de familiares conectados al marco digital en amazon photos para pantallas echo show para compartir recuerdos familiares al instante**, te aseguras de que la pantalla muestre las fotografías con la proporción adecuada (`4:3` o `16:10` con *Smart Pairing*), que el almacenamiento (nube ilimitada o `32 GB` internos con MicroSD) esté siempre disponible y que todos los familiares puedan participar."
+      "text": "A diferencia de los marcos dedicados con código temporal, un **Echo Show** muestra únicamente los álbumes vinculados a la cuenta de Amazon configurada en la pantalla. Para que hermanos o tíos puedan aportar fotografías sin entregarles tu contraseña principal de Amazon, debes utilizar la función **Archivo Familiar (Family Vault)** dentro de la app Amazon Photos, que permite invitar hasta **5 familiares adicionales** (seis personas en total) a un espacio compartido. Si quieres explorar cómo conviven estas pantallas con otros marcos, revisa el [hub de enviar fotos desde el celular y familia](/enviar-fotos-desde-el-celular-y-familia/)."
     },
     {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Consejo práctico para hijos y nietos que configuran el marco",
-      "text": "Haz siempre una prueba desde tu propio celular iPhone o Android antes de dar por terminada la configuración: envía 2 fotos verticales y 1 horizontal con una breve dedicatoria para comprobar que se ven centradas y con el brillo ideal."
-    },
-    {
-      "type": "h2",
-      "text": "Tabla comparativa según marca y ecosistema de marco digital"
+      "type": "p",
+      "text": "Una vez que los miembros aceptan la invitación en su propia app Amazon Photos, todas las fotos que añadan al Archivo Familiar pueden seleccionarse como fondo del Echo Show, manteniendo tus compras, historial de pedidos y dispositivos Alexa completamente aislados de sus celulares."
     },
     {
       "type": "table",
-      "caption": "Referencia rápida aplicada a Cómo Administrar la Lista de Familiares Conectados al Marco Digital en Amazon Photos para Pantallas Echo Show",
       "headers": [
-        "Ecosistema / Modelo",
-        "Tamaño y Pantalla",
-        "Almacenamiento",
-        "Cómo se aplica en la práctica"
+        "Método en Amazon Photos",
+        "Capacidad de invitados",
+        "Ideal para"
       ],
       "rows": [
         [
-          "**[Aura Carver 10.1\"](/resenas-marcos-digitales-wifi/aura-carver-10-pulgadas-marco-digital-wifi-resena/) / [Aura Mason 9\" 2K](/resenas-marcos-digitales-wifi/aura-mason-9-pulgadas-2k-marco-digital-formato-4-3-resena/)**",
-          "10.1\" Smart Pairing (16:10) o 9\" 2K (Formato 4:3)",
-          "Nube Ilimitada Gratis ($0/mes)",
-          "Se gestiona 100 % a distancia desde la App gratuita Aura en iOS/Android con código QR de regalo"
+          "Archivo Familiar (Family Vault)",
+          "Hasta 5 invitados adicionales (6 en total)",
+          "Hijos y nietos que suben fotos de forma continua al Echo Show"
         ],
         [
-          "**[Frameo 10.1\" y 15.6\" (32 GB)](/resenas-marcos-digitales-wifi/frameo-10-1-pulgadas-32gb-marco-digital-tactil-resena/)**",
-          "10.1\" HD o 15.6\" Full HD IPS Táctil",
-          "32 GB Internos (~80.000 fotos) + MicroSD ($0/mes)",
-          "Guarda las fotos físicamente en el marco, funciona con y sin Wi‑Fi y acepta copias en MicroSD"
+          "Álbum compartido por enlace",
+          "Múltiples destinatarios con cuenta Amazon",
+          "Eventos puntuales con permiso de solo ver o añadir fotos"
         ],
         [
-          "**[Skylight Frame 10\" Touch](/resenas-marcos-digitales-wifi/skylight-frame-10-pulgadas-envio-por-email-resena/)**",
-          "10\" Color Touch IPS (1280×800)",
-          "8/16 GB Internos + Modo Offline",
-          "Permite enviar fotos directamente por correo electrónico (@ourskylight.com) sin instalar apps"
-        ],
-        [
-          "**[Aura Walden 15\"](/marcos-por-tamano-y-pantalla/mejores-marcos-digitales-grandes-15-pulgadas-para-pared-y-abuelos/)**",
-          "15\" Formato 4:3 Mate Antirreflejos",
-          "Nube Ilimitada Gratis ($0/mes)",
-          "Ideal para colgar en la pared de la sala o para abuelos con baja visión con sensor nocturno"
+          "Cuenta única de Amazon en el Echo Show",
+          "Solo el titular de la sesión iniciada",
+          "Cuando un único hijo centraliza y sube todas las fotos"
         ]
-      ]
+      ],
+      "caption": "Opciones para compartir permisos de fotos en Amazon Photos y Echo Show"
     },
     {
       "type": "h2",
-      "text": "Tutorial paso a paso: Cómo Administrar la Lista de Familiares Conectados al Marco Digital en Amazon Photos para Pantallas Echo Show"
+      "text": "Pasos para configurar permisos y fijar el álbum familiar en el Echo Show"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Revisa el modelo y la versión de la aplicación móvil",
-          "text": "Abre la aplicación oficial en tu celular (Aura Frames, Frameo, Skylight o Nixplay) y verifica que el marco figure vinculado a la red Wi‑Fi de casa (preferiblemente banda de 2.4 GHz si el router está lejos)."
+          "name": "Activa el Archivo Familiar en Amazon Photos",
+          "text": "Abre la app Amazon Photos en tu celular, entra en el menú de configuración o pestaña \"Compartir\" y selecciona \"Archivo Familiar\" para enviar invitaciones por correo o SMS."
         },
         {
-          "name": "Aplica el ajuste recomendado para padres y abuelos",
-          "text": "Sigue el procedimiento de guía práctica sobre cómo administrar la lista de familiares conectados al marco digital en amazon photos para pantallas echo show para compartir recuerdos familiares al instante asegurándote de dejar activado el apagado automático nocturno (por sensor de luz o por horario de sueño) y el ajuste inteligente de encuadre."
+          "name": "Define qué álbum ve la pantalla Echo Show",
+          "text": "En el Echo Show, desliza desde arriba hacia abajo, entra en \"Configuración > Reloj y foto > Amazon Photos\" y selecciona exclusivamente el álbum compartido de la familia."
         },
         {
-          "name": "Comparte el acceso con el resto de la familia",
-          "text": "Envía el código de invitación o la dirección de correo del marco a tus hermanos, hijos y sobrinos para que todos puedan mandar nuevas fotos desde su teléfono."
+          "name": "Controla quién puede añadir imágenes",
+          "text": "Si usas un álbum compartido por enlace para tíos o primos, verifica que esté activa la opción \"Permitir que otros añadan fotos\" solo mientras necesites su colaboración."
+        },
+        {
+          "name": "Revoca accesos desde tu panel de Amazon Photos",
+          "text": "Si un familiar deja de participar, elimínalo de la lista de miembros del Archivo Familiar desde tu app sin necesidad de reiniciar el Echo Show."
         }
       ]
     },
     {
-      "type": "h2",
-      "text": "Errores frecuentes que debes evitar para no complicar a los abuelos"
+      "type": "callout",
+      "variant": "aviso",
+      "text": "Nunca entregues la contraseña de tu cuenta principal de Amazon a varios parientes para que suban fotos al Echo Show. Quien tenga esa clave podría acceder a métodos de pago, historial de compras o desactivar las rutinas de Alexa de tus padres. Usa siempre el Archivo Familiar o álbumes compartidos.",
+      "title": "Protege tu cuenta principal de Amazon"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Dejar que tus padres o abuelos tengan que escribir contraseñas en pantalla:** siempre que sea posible, utiliza la **[preconfiguración de regalo a distancia](/configuracion-facil-y-regalo-a-distancia/como-preconfigurar-un-marco-digital-wifi-para-regalar-a-distancia/)** antes de entregarlo.",
-        "**Olvidar la proporción de las fotos verticales del celular:** si eliges un marco panorámico `16:10`, activa el emparejamiento de dos fotos verticales (*Smart Pairing*) o el relleno inteligente de rostros; o elige directamente un marco `4:3` como el **[Aura Mason 9\" 2K](/resenas-marcos-digitales-wifi/aura-mason-9-pulgadas-2k-marco-digital-formato-4-3-resena/)**.",
-        "**No prever qué pasa si se corta el internet:** si en casa de tus abuelos el Wi‑Fi falla con frecuencia, un marco con **[32 GB de memoria interna y ranura MicroSD](/marcos-por-app-y-almacenamiento/mejores-marcos-digitales-frameo-32gb-con-ranura-microsd-amazon/)** seguirá mostrando todas las fotos guardadas sin interrupción."
-      ]
+      "type": "h2",
+      "text": "Limitaciones regionales y alternativas si tus padres viven en otro país"
+    },
+    {
+      "type": "p",
+      "text": "Antes de elegir un Echo Show como marco principal, ten en cuenta que **Amazon Photos** y el Archivo Familiar pueden presentar restricciones según el país de registro de las cuentas de los invitados. Si tu familia está repartida internacionalmente, revisa nuestra guía sobre [enviar fotos desde Estados Unidos hacia otro país](/enviar-fotos-desde-el-celular-y-familia/como-enviar-fotos-a-dos-marcos-digitales-al-mismo-tiempo-desde-estados-unidos-hacia-otro-pais/) o evalúa si prefieres un marco dedicado con reacciones táctiles como explicamos al ver [cómo funcionan las reacciones y corazones en la app Frameo](/enviar-fotos-desde-el-celular-y-familia/como-recibir-reacciones-y-corazones-cuando-los-abuelos-ven-la-foto-en-la-app-frameo-en-espanol/)."
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber qué marco digital con Wi‑Fi en Amazon EE. UU. resuelve mejor este punto para tu familia? Consulta ahora a nuestro Asesor de Marcos IA."
+      "text": "¿Quieres comparar el Echo Show frente a marcos dedicados como Aura o Frameo? Consulta al Asesor IA del sitio y revisa los modelos y disponibilidad actual en las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo puedo resolver Cómo Administrar la Lista de Familiares Conectados al Marco Digital en Amazon Photos para Pantallas Echo Show si vivo lejos de mis padres o abuelos?",
-      "a": "En modelos con gestión en la nube como Aura Carver o Aura Mason puedes configurar la mayoría de opciones desde tu propio celular. En modelos con sistema Frameo de 32 GB puedes preconfigurarlo antes de enviarlo o guiar a tus padres en 2 pasos muy simples en su pantalla táctil en español."
+      "q": "¿Cuántos familiares pueden añadir fotos al Archivo Familiar de Amazon Photos?",
+      "a": "El Archivo Familiar (Family Vault) de Amazon Photos te permite invitar hasta a 5 personas adicionales, formando un grupo de 6 miembros en total que pueden aportar fotos y videos al espacio compartido."
     },
     {
-      "q": "¿Qué marco digital es más fácil para que mis abuelos no tengan que tocar ningún botón?",
-      "a": "El Aura Carver 10.1\" (con Smart Pairing) y el Aura Mason 9\" 2K son los más automáticos: se preconfiguran escaneando el código QR de la caja, tienen nube ilimitada gratis ($0/mes) y su sensor de luz apaga la pantalla por completo cuando apagan la luz del cuarto."
+      "q": "¿Los familiares invitados ven mis compras o historial de Amazon si uso Echo Show?",
+      "a": "No. Cada familiar invitado al Archivo Familiar inicia sesión con su propia cuenta gratuita de Amazon en la app Amazon Photos y no tiene acceso a tus pedidos, tarjetas ni configuración de Alexa."
     },
     {
-      "q": "¿Qué modelo conviene si quiero que las fotos queden guardadas en memoria interna o tarjeta MicroSD?",
-      "a": "El Frameo de 10.1\" o 15.6\" Full HD con 32 GB de memoria interna (~80.000 fotos) y ranura para tarjeta MicroSD es la mejor alternativa, ya que funciona a $0/mes y sigue mostrando las fotografías incluso si se desconecta el Wi‑Fi."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Digital Picture Frames Guide",
-      "url": "https://www.amazon.com/Best-Sellers-Electronics-Digital-Picture-Frames/zgbs/electronics/525460"
+      "q": "¿Puedo evitar que mis fotos personales privadas salgan en el Echo Show de mis padres?",
+      "a": "Sí. En los ajustes de pantalla del Echo Show (\"Reloj y foto\") puedes marcar únicamente el álbum familiar compartido para que tus fotos personales privadas nunca aparezcan en la sala de tus padres."
     }
   ],
   "related": [
-    "/enviar-fotos-desde-el-celular-y-familia/",
-    "/enviar-fotos-desde-el-celular-y-familia/como-gestionar-permisos-de-invitados-y-familiares-en-la-app-desde-estados-unidos-hacia-otro-pais/",
-    "/enviar-fotos-desde-el-celular-y-familia/como-gestionar-permisos-de-invitados-y-familiares-en-la-app-entre-hermanos-que-viven-en-distintas-ciudades/",
-    "/enviar-fotos-desde-el-celular-y-familia/como-gestionar-permisos-de-invitados-y-familiares-en-la-app-para-tios-y-parientes-que-no-dominan-apps/"
+    "/enviar-fotos-desde-el-celular-y-familia/como-enviar-fotos-a-dos-marcos-digitales-al-mismo-tiempo-en-la-app-nixplay-listas-compartidas/",
+    "/enviar-fotos-desde-el-celular-y-familia/como-enviar-fotos-a-dos-marcos-digitales-al-mismo-tiempo-desde-estados-unidos-hacia-otro-pais/",
+    "/enviar-fotos-desde-el-celular-y-familia/como-enviar-fotos-a-dos-marcos-digitales-al-mismo-tiempo-sin-consumir-datos-moviles-ni-perder-calidad/",
+    "/enviar-fotos-desde-el-celular-y-familia/como-recibir-reacciones-y-corazones-cuando-los-abuelos-ven-la-foto-en-la-app-frameo-en-espanol/"
   ],
-  "datePublished": "2026-11-23",
-  "dateModified": "2026-11-23",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/como-gestionar-permisos-de-invitados-y-familiares-en-la-app-en-amazon-photos-para-echo-show.webp"
 }

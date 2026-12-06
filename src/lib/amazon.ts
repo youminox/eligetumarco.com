@@ -475,10 +475,12 @@ export function getContextualAmazonProducts(
     };
   }
 
-  // 6. Configuración de Regalo a Distancia, Padres y Abuelos Mayores, Preconfiguración sin Abrir la Caja
+  // 6. Configuración de Regalo a Distancia, Padres y Abuelos Mayores, Cuidado, Accesibilidad y Envíos Internacionales
   if (
     category === "marcos-para-padres-y-abuelos" ||
     category === "configuracion-facil-y-regalo-a-distancia" ||
+    category === "marcos-para-cuidado-y-accesibilidad" ||
+    category === "envios-internacionales-y-viajes" ||
     text.includes("abuelo") ||
     text.includes("padre") ||
     text.includes("madre") ||
@@ -489,7 +491,11 @@ export function getContextualAmazonProducts(
     text.includes("distancia") ||
     text.includes("lejos") ||
     text.includes("80-anos") ||
-    text.includes("adultos-mayores")
+    text.includes("adultos-mayores") ||
+    text.includes("alzheimer") ||
+    text.includes("demencia") ||
+    text.includes("baja-vision") ||
+    text.includes("multivoltaje")
   ) {
     return {
       sectionTitle:

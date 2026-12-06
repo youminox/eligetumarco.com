@@ -1,0 +1,131 @@
+{
+  "slug": "envios-internacionales-y-viajes",
+  "pillar": "envios-internacionales-y-viajes",
+  "path": "/envios-internacionales-y-viajes/",
+  "isPillar": true,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "comprar marco digital amazon usa envio internacional voltaje y viajes",
+  "title": "Envíos Internacionales, Voltaje 110V–240V y Viajes: Comprar Marcos Digitales en Amazon EE. UU.",
+  "seoTitle": "Envíos Internacionales, Voltaje y Viajes para Marcos Digitales | eligetumarco.com",
+  "metaDescription": "Todo sobre comprar un marco digital en Amazon EE. UU. para Latinoamérica o España: compatibilidad 100-240V, adaptadores de enchufe, casilleros, aduanas y equipaje de mano.",
+  "excerpt": "Guía práctica para familias que viven en distintos países: verifica el voltaje multivoltaje 100–240V, qué adaptador de clavija necesitas, cómo enviar sin pagar de más en aduana y cómo llevar el marco en avión.",
+  "quickAnswer": "Más del **95 %** de los marcos digitales Wi‑Fi vendidos en Amazon Estados Unidos (Aura, Frameo, Skylight, Pix‑Star) incluyen fuente de poder **multivoltaje 100–240V (50/60 Hz)**, por lo que funcionan sin transformador en Latinoamérica y España usando solo un **adaptador físico de clavija** (US tipo A a EU/UK/local).",
+  "readingMinutes": 7,
+  "image": {
+    "prompt": "Clean editorial 35mm documentary photograph of a travel packing flatlay on a light oak table: a sleek 10.1-inch Wi-Fi digital photo frame safely nestled in protective felt sleeve beside a compact universal travel plug adapter (100-240V), a passport cover without readable text, and a carry-on suitcase open in soft natural daylight, zero text, zero logos, zero watermarks.",
+    "alt": "Marco digital Wi-Fi con adaptador de enchufe universal preparado para viaje internacional en equipaje de mano"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Muchas familias hispanohablantes compran el marco digital en **Amazon Estados Unidos** porque ofrece mayor variedad de modelos, mejores precios y promociones estacionales, pero dudan si funcionará en **Perú, México, Colombia, Argentina, Chile o España**. En este centro temático reunimos respuestas verificadas sobre [voltaje 110V vs 220V en marcos de Amazon EE. UU.](/envios-internacionales-y-viajes/marcos-digitales-de-amazon-usa-son-110v-o-220v-multivoltaje/), adaptadores de corriente, envíos por courier y transporte en avión."
+    },
+    {
+      "type": "h2",
+      "text": "Compatibilidad eléctrica 110V–240V y adaptadores por región"
+    },
+    {
+      "type": "table",
+      "caption": "Compatibilidad eléctrica habitual de marcos digitales comprados en Amazon EE. UU.",
+      "headers": [
+        "Región de destino",
+        "Red eléctrica local",
+        "¿Requiere transformador de voltaje?",
+        "Accesorio necesario"
+      ],
+      "rows": [
+        [
+          "México, Colombia, Perú, Ecuador",
+          "110V–220V (según país)",
+          "No (con fuente 100–240V)",
+          "Ninguno o adaptador plano/redondo según toma"
+        ],
+        [
+          "Argentina, Chile, Uruguay",
+          "220V / 50 Hz",
+          "No (con fuente 100–240V)",
+          "Adaptador físico tipo I o tipo C/L"
+        ],
+        [
+          "España y resto de Europa",
+          "230V / 50 Hz",
+          "No (con fuente 100–240V)",
+          "Adaptador US Tipo A a Schuko Tipo F/C"
+        ],
+        [
+          "Modelos alimentados por USB‑C",
+          "5V / 9V DC",
+          "No",
+          "Cualquier cargador USB‑C local certificado"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Reglas prácticas antes de enviar o viajar con el marco"
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "Revisa siempre la etiqueta del cargador antes de enchufar",
+      "text": "Aunque casi todos los adaptadores modernos indican **INPUT: 100–240V ~ 50/60Hz**, comprueba esa línea impresa en el bloque de corriente antes de enviarlo a tus abuelos en un país de 220V."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Comprueba si Amazon Global envía directo a la casa de tus padres",
+          "text": "En muchos países el envío directo con impuestos prepagados evita trámites aduaneros presenciales para adultos mayores."
+        },
+        {
+          "name": "Preconfigura el regalo sin abrir la caja (si aplica)",
+          "text": "Modelos como Aura permiten cargar Wi‑Fi y fotos desde el QR de regalo sin abrir el precinto antes del envío."
+        },
+        {
+          "name": "Lleva el marco en equipaje de mano si viajas en avión",
+          "text": "Protege el panel IPS con funda acolchada en tu mochila de cabina para evitar golpes en bodega."
+        },
+        {
+          "name": "Incluye adaptador fijo y etiqueta simple en español",
+          "text": "Coloca el adaptador de clavija firmemente unido al cargador para que tus padres solo tengan que enchufarlo."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo preparar el envío sin contratiempos"
+    },
+    {
+      "type": "p",
+      "text": "Además del voltaje, conviene revisar el peso volumétrico del paquete (un marco de **10.1\"** pesa alrededor de **1 a 1.3 kg** con caja, mientras uno de **15.6\"** supera los **2.5 kg**) y revisar nuestras guías de [configuración fácil y regalo a distancia](/configuracion-facil-y-regalo-a-distancia/) y [solución de problemas de Wi‑Fi](/solucion-de-problemas-wifi-y-apps/) para dejar todo listo desde el primer día."
+    },
+    {
+      "type": "cta",
+      "text": "Consulta qué adaptador o modelo te conviene más según tu país en nuestro Asesor IA o revisa disponibilidad en Amazon EE. UU. desde las tarjetas recomendadas."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo usar un marco digital comprado en Amazon EE. UU. en España o Argentina a 220V/230V?",
+      "a": "Sí, siempre que su adaptador indique entrada 100–240V (estándar en Aura, Frameo, Skylight y Pix-Star); solo necesitarás un adaptador físico de clavija."
+    },
+    {
+      "q": "¿Es mejor llevar el marco digital en la maleta facturada o en el equipaje de mano?",
+      "a": "Siempre en equipaje de mano, protegido en una funda acolchada entre ropa suave, para evitar impactos sobre la pantalla IPS y posibles revisiones en bodega."
+    },
+    {
+      "q": "¿Qué pasa con la garantía si compro en Amazon Estados Unidos y lo llevo a otro país?",
+      "a": "La garantía estándar de fabricante suele gestionarse en EE. UU., por lo que conviene probar el encendido y la conexión Wi‑Fi antes de viajar o usar el periodo de devolución de Amazon."
+    }
+  ],
+  "related": [
+    "/configuracion-facil-y-regalo-a-distancia/",
+    "/solucion-de-problemas-wifi-y-apps/",
+    "/envios-internacionales-y-viajes/marcos-digitales-de-amazon-usa-son-110v-o-220v-multivoltaje/",
+    "/envios-internacionales-y-viajes/que-adaptador-de-enchufe-necesitas-en-espana-y-latinoamerica/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/envios-internacionales-y-viajes.webp"
+}

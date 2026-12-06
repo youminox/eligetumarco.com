@@ -1,0 +1,129 @@
+{
+  "slug": "paleta-de-colores-y-contraste-para-daltonismo-en-marcos",
+  "pillar": "marcos-para-cuidado-y-accesibilidad",
+  "path": "/marcos-para-cuidado-y-accesibilidad/paleta-de-colores-y-contraste-para-daltonismo-en-marcos/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "contraste daltonismo marcos digitales",
+  "title": "Daltonismo y Marcos Digitales: Cómo Elegir Fotos y Textos con Alto Contraste",
+  "seoTitle": "Daltonismo y Marcos Digitales: Cómo Elegir Fotos y Textos con Alto Contraste | eligetumarco.com",
+  "metaDescription": "Cómo evitar combinaciones de texto y fondo ilegibles al enviar fotos y dedicatorias a personas con daltonismo en marcos digitales Wi‑Fi.",
+  "excerpt": "Guía visual sobre contraste cromático, combinaciones de texto seguras y calibración IPS para que familiares con daltonismo disfruten cada foto y leyenda.",
+  "quickAnswer": "Para personas con daltonismo (sobre todo rojo-verde), nunca envíes dedicatorias con **texto rojo sobre fondo verde o azul oscuro sobre negro**. Utiliza **texto blanco con contorno o banda negra**, fotos con buen contraste de luminosidad y pantallas IPS precisas como **Aura Mason 9\" 2K**.",
+  "readingMinutes": 5,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: Macro close-up of a vibrant 2K IPS digital photo frame displaying crisp high-contrast family outdoor photography, warm natural daylight, authentic home details, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Primer plano de un marco digital IPS 2K mostrando una fotografía familiar al aire libre con alto contraste"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Aunque el daltonismo es muy frecuente —afectando a cerca de uno de cada doce hombres—, rara vez se tiene en cuenta al enviar felicitaciones, tarjetas digitales o fotos editadas desde el celular. Un detalle tan simple como elegir bien el contraste de luminancia, respetar la [proporción 4:3 frente a 16:10](/guia-de-pantallas-resolucion-y-formatos/proporcion-4-3-vs-16-10-en-marcos-digitales-fotos-de-celular/) y unificar criterios cuando [varios familiares envían fotos al mismo marco](/enviar-fotos-desde-el-celular-y-familia/como-varios-familiares-pueden-enviar-fotos-al-mismo-marco-digital/) asegura que nadie se quede sin leer una dedicatoria."
+    },
+    {
+      "type": "h2",
+      "text": "Combinaciones de color y texto que debes evitar si hay daltonismo"
+    },
+    {
+      "type": "table",
+      "caption": "Legibilidad de dedicatorias y tarjetas digitales según el contraste cromático",
+      "headers": [
+        "Combinación de colores",
+        "Resultado en daltonismo rojo-verde",
+        "Alternativa segura"
+      ],
+      "rows": [
+        [
+          "Texto rojo sobre fondo verde o marrón",
+          "Ilegible; ambos tonos se funden",
+          "**Texto blanco sobre banda negra sólida**"
+        ],
+        [
+          "Texto amarillo claro sobre fondo blanco",
+          "Bajo contraste de luminosidad",
+          "**Azul marino o negro sobre fondo crema**"
+        ],
+        [
+          "Filtros vintage muy saturados",
+          "Empastan los rasgos faciales",
+          "**Fotografía natural con luz equilibrada**"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Buenas prácticas al enviar fotos y collages desde el móvil"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "El contraste de luminosidad importa más que el color",
+      "text": "Incluso cuando dos colores parecen muy distintos para ti, pueden tener la misma claridad en escala de grises. Si conviertes mentalmente la foto a blanco y negro y el texto desaparece, cámbialo."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Usa los subtítulos nativos del marco en lugar de textos decorativos",
+          "text": "Tanto Aura como Frameo imprimen sus leyendas en blanco nítido sobre un sombreado oscuro uniforme."
+        },
+        {
+          "name": "Pide a los familiares evitar filtros agresivos",
+          "text": "Comparte esta pauta en el grupo siguiendo la guía sobre [cómo varios familiares envían fotos al mismo marco](/enviar-fotos-desde-el-celular-y-familia/como-varios-familiares-pueden-enviar-fotos-al-mismo-marco-digital/)."
+        },
+        {
+          "name": "Prioriza el formato 4:3 para mantener la composición original",
+          "text": "Consulta [proporción 4:3 vs 16:10](/guia-de-pantallas-resolucion-y-formatos/proporcion-4-3-vs-16-10-en-marcos-digitales-fotos-de-celular/) para evitar recortes automáticos que dejen el texto sobre zonas claras."
+        },
+        {
+          "name": "Elige pantallas IPS reales",
+          "text": "Los paneles TN baratos pierden contraste en cuanto te mueves unos grados hacia un lado."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Por qué Aura Mason 9\" 2K ofrece mejor separación tonal"
+    },
+    {
+      "type": "p",
+      "text": "Un panel IPS de alta densidad como el del **Aura Mason 9\" 2K** mantiene la fidelidad de luminancia desde ángulos laterales amplios (**178 grados**), evitando que las sombras se vuelvan grises lavados cuando tu familiar mira el marco desde el sillón. Si además quieres afinar la legibilidad para toda la familia, revisa nuestras guías sobre [subtítulos para deterioro cognitivo](/marcos-para-cuidado-y-accesibilidad/fotos-y-subtitulos-para-deterioro-cognitivo-leve/) y [accesibilidad en español con letras grandes](/marcos-para-cuidado-y-accesibilidad/accesibilidad-en-espanol-tamanos-de-fuente-y-menus/)."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Aura Mason 9\" 2K**: panel IPS 2K calibrado de fábrica con excelente contraste de luminancia.",
+        "**Subtítulos estándar**: blanco sobre franja oscura, legibles en cualquier tipo de daltonismo.",
+        "**Cero filtros**: las fotos naturales del celular siempre se distinguen mejor que los montajes recargados."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Descubre el Aura Mason 9\" 2K y otros modelos IPS calibrados en las tarjetas de Amazon de esta página, o consulta al Asesor IA."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Los marcos digitales tienen modo de corrección para daltonismo?",
+      "a": "La mayoría de marcos Frameo y Aura no incluyen filtros de daltonismo en el sistema operativo, por lo que la clave está en enviar fotos con buen contraste de luz y usar subtítulos blanco sobre negro."
+    },
+    {
+      "q": "¿Afecta el daltonismo a disfrutar de las fotos familiares?",
+      "a": "No impide disfrutar las fotos en absoluto; simplemente requiere evitar tarjetas con texto de colores mezclados y pantallas TN de bajo contraste."
+    },
+    {
+      "q": "¿Es mejor un marco 2K que uno HD básico para el contraste?",
+      "a": "Sí, los paneles 2K como el de Aura Mason suelen montar mejor óptica IPS y mayor rango dinámico entre luces y sombras."
+    }
+  ],
+  "related": [
+    "/guia-de-pantallas-resolucion-y-formatos/proporcion-4-3-vs-16-10-en-marcos-digitales-fotos-de-celular/",
+    "/enviar-fotos-desde-el-celular-y-familia/como-varios-familiares-pueden-enviar-fotos-al-mismo-marco-digital/",
+    "/marcos-para-cuidado-y-accesibilidad/fotos-y-subtitulos-para-deterioro-cognitivo-leve/",
+    "/marcos-para-cuidado-y-accesibilidad/accesibilidad-en-espanol-tamanos-de-fuente-y-menus/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/paleta-de-colores-y-contraste-para-daltonismo-en-marcos.webp"
+}

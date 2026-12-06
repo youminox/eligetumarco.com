@@ -1,0 +1,129 @@
+{
+  "slug": "ajustar-pantalla-ips-para-glaucoma-y-sensibilidad-luz",
+  "pillar": "marcos-para-cuidado-y-accesibilidad",
+  "path": "/marcos-para-cuidado-y-accesibilidad/ajustar-pantalla-ips-para-glaucoma-y-sensibilidad-luz/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "ajustar pantalla ips glaucoma sensibilidad luz",
+  "title": "Cómo Ajustar el Brillo de un Marco Digital para Personas con Glaucoma o Fotofobia",
+  "seoTitle": "Cómo Ajustar el Brillo de un Marco Digital para Personas con Glaucoma o Fotofobia | eligetumarco.com",
+  "metaDescription": "Cómo calibrar el brillo, el modo nocturno y la ubicación de un marco digital IPS para personas con glaucoma o fotofobia sin provocar deslumbramiento.",
+  "excerpt": "Guía de calibración visual para reducir la fatiga ocular y los halos de luz en marcos IPS cuando hay glaucoma o sensibilidad extrema a la claridad.",
+  "quickAnswer": "Para glaucoma o fotofobia debes evitar picos de luminancia: fija el brillo diurno entre **40 % y 60 %**, activa el **sensor de luz ambiental o atenuación nocturna**, evita fondos blancos puros y elige paneles IPS bien calibrados como **Aura Mason 9\" 2K**.",
+  "readingMinutes": 5,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: Softly lit bedroom nightstand with a warm-calibrated 9-inch 2K digital frame displaying gentle evening tones, warm natural daylight, authentic home details, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Mesita de noche con luz suave y un marco digital 2K de 9 pulgadas calibrado en tonos cálidos"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Las personas con glaucoma o fotofobia suelen sufrir molestias intensas cuando una pantalla viene calibrada de fábrica al máximo brillo para lucir en tienda. Ajustar la luminancia, elegir la [proporción 4:3 frente a 16:10](/guia-de-pantallas-resolucion-y-formatos/proporcion-4-3-vs-16-10-en-marcos-digitales-fotos-de-celular/) y dejar todo regulado siguiendo nuestra guía para [preconfigurar un marco digital para regalar](/configuracion-facil-y-regalo-a-distancia/como-preconfigurar-un-marco-digital-wifi-para-regalar-a-distancia/) convierte el marco en un objeto sereno y descansado para la vista."
+    },
+    {
+      "type": "h2",
+      "text": "Por qué el brillo de fábrica molesta en ojos con glaucoma o fotofobia"
+    },
+    {
+      "type": "table",
+      "caption": "Ajustes recomendados para reducir deslumbramiento en pantallas IPS",
+      "headers": [
+        "Parámetro",
+        "Problema si está mal ajustado",
+        "Configuración recomendada"
+      ],
+      "rows": [
+        [
+          "Brillo diurno",
+          "Al 100 % genera halos y lagrimeo en ojos sensibles",
+          "**40 % – 60 %** acorde a la luz de la sala"
+        ],
+        [
+          "Sensor de luz ambiental",
+          "Desactivado mantiene la pantalla brillante al anochecer",
+          "**Activado** para atenuación automática continua"
+        ],
+        [
+          "Fondo de fotos verticales",
+          "Barras blancas o difuminado muy claro deslumbran",
+          "**Fondo neutro oscuro o encuadre completo 4:3**"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Calibración rápida antes de entregar el marco"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Elige fotos con tonos naturales y evita nieves o cielos quemados",
+      "text": "En personas con fotofobia, una foto sobreexpuesta en la playa o con camisa blanca bajo sol fuerte actúa como un foco. Selecciona retratos en sombra abierta o interiores cálidos."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Preconfigura el brillo antes de regalarlo",
+          "text": "Aprovecha los pasos de [preconfiguración para regalo a distancia](/configuracion-facil-y-regalo-a-distancia/como-preconfigurar-un-marco-digital-wifi-para-regalar-a-distancia/) para bajar el brillo base desde el primer encendido."
+        },
+        {
+          "name": "Aprovecha la proporción 4:3 para evitar franjas laterales",
+          "text": "Como explicamos en [proporción 4:3 vs 16:10](/guia-de-pantallas-resolucion-y-formatos/proporcion-4-3-vs-16-10-en-marcos-digitales-fotos-de-celular/), el formato **4:3** encaja fotos de móvil sin rellenos claros molestos."
+        },
+        {
+          "name": "Programa el apagado total al caer la noche",
+          "text": "Deja el marco apagado automáticamente desde las **20:30 o 21:00** si está en el dormitorio."
+        },
+        {
+          "name": "Coloca una lámpara cálida detrás o al lado del marco",
+          "text": "Evita mirar una pantalla encendida en una habitación completamente a oscuras; una luz ambiental suave reduce el contraste agresivo."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Por qué Aura Mason 9\" 2K destaca en confort visual nocturno y diurno"
+    },
+    {
+      "type": "p",
+      "text": "El **Aura Mason 9\" 2K** combina resolución muy fina (**1600 × 1200** en formato **4:3**) con un **sensor de luz ambiental** preciso que atenúa la pantalla progresivamente cuando baja la luz de la habitación y la apaga por completo al dormir. Esta transición gradual evita los cambios bruscos que disparan molestias en personas con glaucoma o fotofobia. Si el marco va a estar en el dormitorio, revisa también nuestra guía sobre [luz azul e insomnio](/marcos-para-cuidado-y-accesibilidad/luz-azul-e-insomnio-en-marcos-digitales-de-dormitorio/) y cómo [evitar reflejos en ojos sensibles](/marcos-para-cuidado-y-accesibilidad/evitar-reflejos-y-deslumbramiento-para-ojos-sensibles/)."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Aura Mason 9\" 2K**: sensor de luz automático muy sensible y formato **4:3** ideal para retratos verticales u horizontales.",
+        "**Calibración suave**: sin picos estridentes de saturación ni contrastes artificiales.",
+        "**Control desde el móvil**: puedes ajustar opciones sin que el usuario tenga que mirar menús brillantes."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Consulta el Aura Mason 9\" 2K y modelos con sensor de luz en las tarjetas de Amazon de esta página, o pregunta al Asesor IA para comparar pantallas."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿El glaucoma impide usar un marco digital Wi‑Fi?",
+      "a": "No, siempre que el brillo esté moderado (40–60 %), no haya reflejos directos sobre el cristal y la iluminación de la sala acompañe sin dejar la habitación totalmente a oscuras frente a la pantalla."
+    },
+    {
+      "q": "¿Es mejor un marco con sensor de luz o con horario fijo?",
+      "a": "Lo ideal es combinar ambos: el sensor adapta el brillo en días nublados o al atardecer y el horario nocturno garantiza el apagado total a la hora de dormir."
+    },
+    {
+      "q": "¿Por qué conviene el formato 4:3 en fotos de celular?",
+      "a": "Porque coincide con la proporción nativa de las cámaras de iPhone y Android, evitando grandes franjas o bordes difuminados que aumentan la superficie brillante sin aportar información."
+    }
+  ],
+  "related": [
+    "/guia-de-pantallas-resolucion-y-formatos/proporcion-4-3-vs-16-10-en-marcos-digitales-fotos-de-celular/",
+    "/configuracion-facil-y-regalo-a-distancia/como-preconfigurar-un-marco-digital-wifi-para-regalar-a-distancia/",
+    "/marcos-para-cuidado-y-accesibilidad/luz-azul-e-insomnio-en-marcos-digitales-de-dormitorio/",
+    "/marcos-para-cuidado-y-accesibilidad/evitar-reflejos-y-deslumbramiento-para-ojos-sensibles/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/ajustar-pantalla-ips-para-glaucoma-y-sensibilidad-luz.webp"
+}

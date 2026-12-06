@@ -1,0 +1,129 @@
+{
+  "slug": "automatizar-envio-de-fotos-con-atajos-de-siri-en-iphone",
+  "pillar": "enviar-fotos-desde-el-celular-y-familia",
+  "path": "/enviar-fotos-desde-el-celular-y-familia/automatizar-envio-de-fotos-con-atajos-de-siri-en-iphone/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "automatizar envio fotos atajos siri iphone marco",
+  "title": "Cómo Automatizar el Envío de Fotos Favoritas desde iPhone (Atajos y Email)",
+  "seoTitle": "Cómo Automatizar el Envío de Fotos Favoritas desde iPhone (Atajos y Email) | eligetumarco.com",
+  "metaDescription": "Cómo crear un Atajo de Siri en iPhone para enviar tus fotos marcadas con corazón automáticamente por correo al marco Skylight o preparar envíos rápidos en iOS.",
+  "excerpt": "Crea un Atajo de iPhone para enviar tus fotos favoritas de forma automática a marcos con correo como Skylight o acelerar tus envíos semanales.",
+  "quickAnswer": "Si usas **iPhone** y un marco que recibe fotos por correo electrónico (como **Skylight** o **Nixplay**), puedes crear una automatización en la app **Atajos (Shortcuts)** que busque tus fotos marcadas como **Favoritas** en los últimos 7 días y las envíe por email con un toque o cada domingo. En **Aura**, la sincronización automática de un álbum concreto viene integrada de fábrica sin necesidad de atajos.",
+  "readingMinutes": 6,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: iPhone displaying an automated shortcut icon sending favorite-marked photos to grandparents, warm natural daylight, authentic home details, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "iPhone ejecutando un atajo automatizado para enviar fotos favoritas al marco digital de los abuelos"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "La mejor intención al regalar un marco digital suele chocar con el ritmo de la semana: tomas decenas de fotos preciosas de tus hijos, pero pasa un mes y te das cuenta de que no enviaste ninguna al marco de tus padres. Automatizar ese hábito desde tu iPhone elimina la pereza por completo. Según el modelo que tengan tus padres, puedes lograrlo de forma nativa o con la app Atajos de Apple. Revisa nuestra reseña del [Skylight Frame con envío por email](/resenas-marcos-digitales-wifi/skylight-frame-10-pulgadas-envio-por-email-resena/) y organiza al resto de la familia con [cómo varios familiares pueden enviar fotos al mismo marco](/enviar-fotos-desde-el-celular-y-familia/como-varios-familiares-pueden-enviar-fotos-al-mismo-marco-digital/)."
+    },
+    {
+      "type": "h2",
+      "text": "Opciones de automatización en iPhone según la marca del marco"
+    },
+    {
+      "type": "table",
+      "caption": "Nivel de envío automático disponible en iOS",
+      "headers": [
+        "Ecosistema",
+        "Envío automático nativo",
+        "Compatible con Atajos de Siri (Email)",
+        "Esfuerzo semanal"
+      ],
+      "rows": [
+        [
+          "Aura",
+          "Sí (Auto-Add de álbum en iPhone)",
+          "No necesario",
+          "Cero: solo añades al álbum 'Abuelos'"
+        ],
+        [
+          "Skylight",
+          "Vía regla de correo o Atajo iOS",
+          "Sí (acción 'Enviar correo' con adjuntos)",
+          "1 toque o resumen dominical"
+        ],
+        [
+          "Frameo",
+          "No (requiere confirmar en app)",
+          "Atajo abre la app o comparte lote",
+          "2 minutos al mes seleccionando lote"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo armar el Atajo 'Enviar Favoritas a Abuelos' en iOS"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Usa un álbum dedicado en lugar de todas las favoritas",
+      "text": "Si marcas con corazón recibos o memes en tu iPhone, no automatices todo el álbum Favoritas. Crea un álbum llamado 'Para Abuelos' y configura tu atajo o la función Auto-Add de Aura para leer únicamente ese álbum."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Crea el álbum 'Para Abuelos' en Fotos de iPhone",
+          "text": "Cada vez que hagas una foto bonita, pulsa 'Añadir al álbum' y elige esa carpeta limpia."
+        },
+        {
+          "name": "Configura el flujo en Atajos (para Skylight / email)",
+          "text": "Abre Atajos > '+' > 'Buscar fotos' (filtra por Álbum 'Para Abuelos' y Fecha en los últimos 7 días) > 'Enviar correo electrónico' a tu dirección @ourskylight.com."
+        },
+        {
+          "name": "Programa un recordatorio o automatización semanal",
+          "text": "En la pestaña Automatización de Atajos, elige 'Hora del día' (por ejemplo, domingos a las 7:00 p. m.) para que te avise o ejecute el envío semanal."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Por qué Aura hace esto todavía más fácil en iPhone"
+    },
+    {
+      "type": "p",
+      "text": "Si tus padres tienen un **Aura Carver o Aura Mason**, no necesitas programar ningún atajo ni configurar servidores de correo: dentro de la propia app Aura puedes activar la sincronización automática de un álbum de Apple Photos (o Google Fotos) y elegir qué personas aparecen en él mediante reconocimiento facial. Cada vez que guardes una foto en ese álbum, aparece sola en la sala de tus padres. Descubre más flujos inteligentes en [Enviar Fotos desde el Celular y Familia](/enviar-fotos-desde-el-celular-y-familia/)."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "En Atajos de correo, desactiva 'Mostrar hoja de redacción' solo después de probar que no envía fotos repetidas cada semana.",
+        "Limita el filtro del atajo a un máximo de 10 fotos por envío para que el correo no supere el límite de megas.",
+        "Si usas Frameo, un atajo simple de 'Recordatorio semanal + Abrir app Frameo' ya multiplica tu constancia."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Elige entre marcos con Auto-Add nativo o envío por email en las tarjetas de Amazon de esta página o pregúntale al Asesor IA."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo hacer que Frameo suba fotos automáticamente sin abrir la app?",
+      "a": "No. Frameo requiere que selecciones y confirmes manualmente las fotos dentro de su aplicación por diseño de privacidad y ahorro de almacenamiento local."
+    },
+    {
+      "q": "¿El envío automático por correo en Atajos de iPhone funciona en segundo plano?",
+      "a": "Apple permite ejecutar acciones de correo en segundo plano si desactivas la confirmación previa en el atajo, aunque conviene revisar la primera ejecución para evitar adjuntar fotos duplicadas."
+    },
+    {
+      "q": "¿La sincronización automática de álbum en Aura tiene algún costo extra?",
+      "a": "No, es una función gratuita incluida dentro de la app oficial de Aura para iOS y Android."
+    }
+  ],
+  "related": [
+    "/resenas-marcos-digitales-wifi/skylight-frame-10-pulgadas-envio-por-email-resena/",
+    "/enviar-fotos-desde-el-celular-y-familia/como-varios-familiares-pueden-enviar-fotos-al-mismo-marco-digital/",
+    "/enviar-fotos-desde-el-celular-y-familia/como-enviar-live-photos-de-iphone-a-un-marco-digital/",
+    "/enviar-fotos-desde-el-celular-y-familia/como-enviar-fotos-de-telegram-al-marco-digital-de-abuelos/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/automatizar-envio-de-fotos-con-atajos-de-siri-en-iphone.webp"
+}

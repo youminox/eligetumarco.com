@@ -1,0 +1,129 @@
+{
+  "slug": "como-usar-un-mouse-inalambrico-en-marcos-con-puerto-usb",
+  "pillar": "solucion-de-problemas-wifi-y-apps",
+  "path": "/solucion-de-problemas-wifi-y-apps/como-usar-un-mouse-inalambrico-en-marcos-con-puerto-usb/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "usar mouse inalambrico marco puerto usb",
+  "title": "Truco Avanzado: Cómo Controlar un Marco Frameo con Ratón USB si Se Daña el Táctil",
+  "seoTitle": "Truco Avanzado: Cómo Controlar un Marco Frameo con Ratón USB si Se Daña el Táctil | eligetumarco.com",
+  "metaDescription": "Truco avanzado: conecta un ratón USB o inalámbrico a tu marco digital Frameo si la pantalla táctil dejó de responder o está colgado en alto.",
+  "excerpt": "Si el táctil de un marco Frameo se dañó o está colgado muy alto en la pared, conectar un ratón USB te devuelve el control completo de los menús en segundos.",
+  "quickAnswer": "La mayoría de marcos **Frameo** y **Dragon Touch** con sistema Android incluyen soporte nativo para **ratón USB o receptor inalámbrico de 2.4 GHz**. Solo conecta el receptor al puerto **USB-A** trasero (o mediante adaptador **OTG** en USB-C) y aparecerá un cursor en pantalla.",
+  "readingMinutes": 5,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: Compact wireless mouse receiver plugged into the back USB port of a 15.6-inch digital frame, warm natural daylight, authentic home details, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Receptor de ratón inalámbrico conectado al puerto USB trasero de un marco digital de 15.6 pulgadas"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Cuando la pantalla táctil de un marco sufre un golpe o deja de detectar los dedos, muchos usuarios piensan que el aparato quedó inservible para siempre. Sin embargo, si ya probaste nuestras recomendaciones en [qué hacer si el marco no conecta al Wi-Fi](/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/) o leíste la [reseña del marco táctil Frameo 10.1 pulgadas 32 GB](/resenas-marcos-digitales-wifi/frameo-10-1-pulgadas-32gb-marco-digital-tactil-resena/), hay un truco técnico poco conocido: casi todos estos marcos corren sobre Android y aceptan periféricos estándar."
+    },
+    {
+      "type": "h2",
+      "text": "Qué puertos y ratones funcionan en marcos digitales"
+    },
+    {
+      "type": "table",
+      "caption": "Compatibilidad de ratones con marcos digitales según su conector",
+      "headers": [
+        "Puerto del marco",
+        "Accesorio necesario",
+        "Compatibilidad"
+      ],
+      "rows": [
+        [
+          "**USB-A tamaño completo**",
+          "Ratón USB con cable o dongle 2.4 GHz",
+          "**Directa (Plug & Play)**"
+        ],
+        [
+          "**Micro-USB / USB-C de datos**",
+          "Adaptador **USB OTG** económico",
+          "**Alta** en modelos Android / Frameo"
+        ],
+        [
+          "**Solo puerto de carga DC**",
+          "Sin puerto USB de datos",
+          "**No compatible** (ej. Aura Carver)"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo controlar el marco paso a paso con un ratón"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Ideal también para marcos grandes colgados en pared",
+      "text": "En marcos de **15.6 pulgadas** colgados a cierta altura, manejar los ajustes con un **ratón inalámbrico** desde la mesa evita tener que descolgar el marco o estirar el brazo."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Localiza el puerto USB trasero o lateral",
+          "text": "Busca la ranura USB-A (rectangular grande) junto a la entrada de la tarjeta MicroSD en la parte trasera del marco."
+        },
+        {
+          "name": "Conecta el ratón o su receptor USB",
+          "text": "Inserta el cable del ratón o el pequeño receptor inalámbrico (como los de **Logitech**); no necesitas instalar drivers."
+        },
+        {
+          "name": "Mueve el ratón para ver el cursor",
+          "text": "En 2 o 3 segundos aparecerá una flecha negra en pantalla. Haz clic izquierdo para abrir menús y mantén pulsado para deslizar."
+        },
+        {
+          "name": "Respalda o configura la red Wi‑Fi",
+          "text": "Usa el teclado en pantalla haciendo clic letra por letra para introducir la clave Wi‑Fi o exportar tus fotos a una MicroSD."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Qué pasa con el botón derecho y los gestos"
+    },
+    {
+      "type": "p",
+      "text": "En la interfaz Android de Frameo, el **clic izquierdo** equivale a tocar la pantalla, arrastrar con el clic izquierdo mantenido equivale a deslizar entre fotos y el **clic derecho** suele actuar como botón «Atrás» para salir de los menús de ajustes. Incluso puedes conectar un teclado USB si necesitas escribir contraseñas largas."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Usa un hub USB si necesitas ratón y pendrive**: permite controlar el marco mientras copias fotos.",
+        "**Retira el receptor cuando termines**: si el marco vuelve a funcionar bien, guarda el ratón para futuras emergencias.",
+        "**No funciona en Aura**: los marcos Aura no tienen sistema táctil ni puerto USB de datos porque se controlan desde la app."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "¿Buscas un marco fácil de controlar sin depender de pantallas táctiles? Consulta al Asesor IA de eligetumarco.com o compara modelos en Amazon en esta página."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Funciona un ratón Bluetooth sin receptor USB?",
+      "a": "Solo si puedes entrar antes al menú de Bluetooth para emparejarlo; si el táctil no funciona, necesitas un ratón con cable o inalámbrico con receptor USB de 2.4 GHz."
+    },
+    {
+      "q": "¿Puedo dañar el marco por conectar un ratón de ordenador?",
+      "a": "No. Un ratón consume una corriente mínima (menos de 100 mA) completamente segura para el puerto USB del marco."
+    },
+    {
+      "q": "¿Sirve este truco para recuperar fotos antes de tirar un marco con táctil roto?",
+      "a": "Sí, es la mejor forma de navegar hasta «Copia de seguridad» y volcar todas las fotos internas a una MicroSD."
+    }
+  ],
+  "related": [
+    "/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/",
+    "/resenas-marcos-digitales-wifi/frameo-10-1-pulgadas-32gb-marco-digital-tactil-resena/",
+    "/solucion-de-problemas-wifi-y-apps/como-actualizar-el-firmware-y-software-del-marco-por-wifi-paso-a-paso-en-menos-de-3-minutos/",
+    "/solucion-de-problemas-wifi-y-apps/como-ayudar-a-tus-abuelos-por-videollamada-a-reconectar-el-marco-en-casa-de-abuelos-mayores/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/como-usar-un-mouse-inalambrico-en-marcos-con-puerto-usb.webp"
+}

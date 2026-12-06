@@ -1,0 +1,139 @@
+{
+  "slug": "usar-ifttt-para-enviar-fotos-automaticamente-a-marcos-por-email",
+  "pillar": "enviar-fotos-desde-el-celular-y-familia",
+  "path": "/enviar-fotos-desde-el-celular-y-familia/usar-ifttt-para-enviar-fotos-automaticamente-a-marcos-por-email/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "ifttt enviar fotos automaticamente marcos email",
+  "title": "Cómo Automatizar con IFTTT el Envío de Fotos por Correo a Skylight o Pix‑Star",
+  "seoTitle": "Cómo Automatizar con IFTTT el Envío de Fotos por Correo a Skylight o Pix‑Star | eligetumarco.com",
+  "metaDescription": "Aprende a conectar IFTTT con Skylight, Pix-Star o Nixplay para enviar fotos de álbumes compartidos directo al marco digital de tus padres sin hacerlo a mano.",
+  "excerpt": "Guía práctica para automatizar el envío de fotos por correo electrónico mediante IFTTT hacia marcos digitales Skylight y Pix-Star cada vez que subes un recuerdo.",
+  "quickAnswer": "Para automatizar envíos con **IFTTT** hacia un marco por email como **Skylight Frame** o **Pix‑Star**, conecta un disparador (Google Photos, iOS Photos o correo etiquetado) con la acción **Gmail / Email** apuntando a la dirección privada `@ourskylight.com` o `@mypixstar.com`. Ten en cuenta que en IFTTT la integración directa de Google Photos es limitada hoy, por lo que el puente más estable es usar un álbum sincronizado en **Dropbox**, **OneDrive** o **iOS Photos** como disparador.",
+  "readingMinutes": 7,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: Laptop showing a clean automation workflow connecting photo albums to a digital frame email, warm natural daylight, authentic home details, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Portátil mostrando un flujo de automatización en IFTTT que envía fotos familiares al correo de un marco digital Skylight"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Cuando toda la familia sube fotos a un álbum en la nube pero nadie se acuerda de reenviarlas al marco de los abuelos, la pantalla termina mostrando las mismas imágenes de hace meses. Si tu familia usa un marco compatible con correo electrónico —como el [Skylight Frame de 10 pulgadas](/resenas-marcos-digitales-wifi/skylight-frame-10-pulgadas-envio-por-email-resena/) o modelos de Pix‑Star—, puedes crear un puente automático para que cada foto nueva llegue sola, tal como explicamos en nuestra guía sobre [cómo varios familiares pueden enviar fotos al mismo marco digital](/enviar-fotos-desde-el-celular-y-familia/como-varios-familiares-pueden-enviar-fotos-al-mismo-marco-digital/)."
+    },
+    {
+      "type": "h2",
+      "text": "Qué disparadores de IFTTT funcionan mejor con marcos por correo"
+    },
+    {
+      "type": "table",
+      "caption": "Combinaciones de disparadores IFTTT y marcos compatibles por email",
+      "headers": [
+        "Origen de la foto (Trigger)",
+        "Acción en IFTTT",
+        "Marco compatible",
+        "Fiabilidad actual"
+      ],
+      "rows": [
+        [
+          "Nueva foto en carpeta de Dropbox",
+          "Send an email (Gmail)",
+          "Skylight / Pix‑Star / Nixplay",
+          "Muy alta (sin recortes)"
+        ],
+        [
+          "Nueva foto añadida a iOS Photos (álbum)",
+          "Send an email con adjunto",
+          "Skylight / Pix‑Star",
+          "Alta (requiere app IFTTT en iPhone)"
+        ],
+        [
+          "Nuevo archivo en OneDrive familiar",
+          "Send an email (Gmail)",
+          "Skylight / Pix‑Star",
+          "Muy alta en PC y Android"
+        ],
+        [
+          "Correo entrante con etiqueta #marco",
+          "Forward email a dirección del marco",
+          "Cualquier marco con email",
+          "Excelente para grupos de WhatsApp reenviados"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Paso a paso: crear el applet de envío automático sin saturar el marco"
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "Evita mandar capturas y fotos repetidas en automático",
+      "text": "Nunca conectes todo tu carrete del celular directamente a IFTTT: enviarías capturas de pantalla, recibos y fotos borrosas al salón de tus padres. Usa siempre un álbum o carpeta específica llamada «Para el marco»."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Prepara la dirección de correo del marco",
+          "text": "Verifica el email único del marco (por ejemplo `familia@ourskylight.com`) y comprueba que tu dirección de Gmail remitente esté en la lista blanca o aprobada en el portal del marco."
+        },
+        {
+          "name": "Crea la carpeta puente en Dropbox o iOS",
+          "text": "Crea una carpeta llamada «Abuelos-Marco» y compártela con tus hermanos si quieres que todos alimenten el mismo flujo."
+        },
+        {
+          "name": "Configura el Applet en IFTTT",
+          "text": "Elige «New photo in folder» como Trigger y «Gmail: Send an email» como Action. Coloca la dirección del marco en «To», deja el asunto limpio (el asunto suele mostrarse como pie de foto en Skylight) y adjunta la URL o archivo de imagen."
+        },
+        {
+          "name": "Limita el peso y haz una prueba real",
+          "text": "Sube una foto vertical y otra horizontal a la carpeta puente y confirma en 2 minutos que aparecen en el marco sin recortes raros."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Alternativas si prefieres cero mantenimiento técnico"
+    },
+    {
+      "type": "p",
+      "text": "IFTTT es ideal si ya disfrutas automatizando flujos, pero su plan gratuito limita la cantidad de applets activos y exige revisar permisos de Gmail cada cierto tiempo. Si buscas algo aún más directo para que tus padres reciban fotos sin depender de reglas externas, revisa nuestras recomendaciones de marcos con app nativa y correo integrado en las tarjetas de Amazon de esta página, o consulta [qué hacer si el marco no conecta bien al Wi‑Fi](/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/)."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Asunto del correo = dedicatoria:** en Skylight, el texto del asunto aparece como leyenda opcional en pantalla; deja un texto cálido o en blanco para evitar códigos automáticos.",
+        "**Tamaño máximo por correo:** la mayoría de receptores de email para marcos aceptan hasta 15‑20 MB por envío; evita adjuntar videos pesados vía IFTTT.",
+        "**Frecuencia de revisión:** IFTTT suele ejecutar comprobaciones cada 15 minutos en el plan gratuito, así que ten paciencia tras subir la foto."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "¿Quieres comparar Skylight y Pix-Star con marcos de app directa como Aura o Frameo? Revisa las tarjetas de Amazon disponibles en esta página o pregúntale a nuestro Asesor IA."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Funciona IFTTT con marcos Aura o Frameo?",
+      "a": "No directamente, porque Aura y Frameo no asignan una dirección de correo electrónico para recibir adjuntos; ambos funcionan mediante su propia app móvil con invitación familiar."
+    },
+    {
+      "q": "¿El plan gratuito de IFTTT sirve para enviar fotos al marco?",
+      "a": "Sí, permite tener applets básicos activos sin coste mensual, aunque si quieres conectar múltiples cuentas familiares o filtros avanzados conviene usar una sola carpeta compartida como disparador."
+    },
+    {
+      "q": "¿Qué pasa si subo un video a la carpeta conectada a IFTTT?",
+      "a": "El correo fallará o ignorará el adjunto si supera el límite de Gmail/Skylight. Para automatizar recuerdos con IFTTT, guarda únicamente archivos JPG o PNG en esa carpeta."
+    }
+  ],
+  "related": [
+    "/resenas-marcos-digitales-wifi/skylight-frame-10-pulgadas-envio-por-email-resena/",
+    "/enviar-fotos-desde-el-celular-y-familia/como-varios-familiares-pueden-enviar-fotos-al-mismo-marco-digital/",
+    "/enviar-fotos-desde-el-celular-y-familia/administrar-multiples-marcos-padres-suegros-tios-desde-una-app/",
+    "/enviar-fotos-desde-el-celular-y-familia/automatizar-envio-de-fotos-con-atajos-de-siri-en-iphone/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/usar-ifttt-para-enviar-fotos-automaticamente-a-marcos-por-email.webp"
+}

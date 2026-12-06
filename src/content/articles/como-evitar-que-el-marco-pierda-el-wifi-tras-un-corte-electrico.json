@@ -1,0 +1,129 @@
+{
+  "slug": "como-evitar-que-el-marco-pierda-el-wifi-tras-un-corte-electrico",
+  "pillar": "solucion-de-problemas-wifi-y-apps",
+  "path": "/solucion-de-problemas-wifi-y-apps/como-evitar-que-el-marco-pierda-el-wifi-tras-un-corte-electrico/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "marco pierde wifi tras corte electrico",
+  "title": "El Marco No Reconecta Solo al Wi‑Fi Tras un Apagón: Cómo Fijar la Reconexión",
+  "seoTitle": "El Marco No Reconecta Solo al Wi‑Fi Tras un Apagón: Cómo Fijar la Reconexión | eligetumarco.com",
+  "metaDescription": "Evita que el marco digital de tus padres pierda el Wi-Fi tras un apagón configurando reserva DHCP (IP estática) y arranque escalonado fácil.",
+  "excerpt": "Si cada vez que se va la luz en casa de tus padres el marco queda desconectado hasta que alguien lo reinicia, fija su IP en el router para reconexión automática.",
+  "quickAnswer": "Tras un corte de luz, el marco suele encenderse en **15 segundos** mientras el router tarda **3 minutos** en arrancar, agotando los reintentos Wi‑Fi del marco. Reserva una **IP estática (DHCP Binding)** para el marco en el router o usa un **enchufe inteligente / mini UPS** para escalonar el arranque.",
+  "readingMinutes": 6,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: Home router and digital frame reconnecting automatically after power restoration, warm natural daylight, authentic home details, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Router doméstico y marco digital reconectándose automáticamente tras volver la electricidad"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Es un clásico de la distancia: hubo un apagón breve en el barrio de tus padres, la luz volvió al minuto, pero tres días después notas que tus fotos nuevas siguen pendientes de entrega. Cuando el marco y el router arrancan a la vez, el marco busca la red cuando el router todavía está iniciando su módem y abandona los reintentos, o recibe un conflicto de IP. Junto con los consejos básicos de [qué hacer si el marco no conecta al Wi-Fi](/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/) y elegir equipos estables de nuestra guía de [mejores marcos digitales Wi-Fi para padres y abuelos](/marcos-para-padres-y-abuelos/mejores-marcos-digitales-wifi-para-padres-y-abuelos-amazon/), esta configuración de red resuelve el problema de raíz."
+    },
+    {
+      "type": "h2",
+      "text": "Por qué falla la reconexión automática después de un apagón"
+    },
+    {
+      "type": "table",
+      "caption": "Problemas típicos post-apagón y su solución definitiva",
+      "headers": [
+        "Qué ocurre al volver la luz",
+        "Causa técnica",
+        "Solución recomendada"
+      ],
+      "rows": [
+        [
+          "**Marco arranca antes que el router**",
+          "El marco deja de buscar SSID tras 60 s",
+          "Enchufe con retardo o **Mini UPS** en el router"
+        ],
+        [
+          "**Conecta pero sin acceso a internet**",
+          "Conflicto de IP dinámica (DHCP)",
+          "**Reserva de IP por MAC** en el router"
+        ],
+        [
+          "**Pide reingresar contraseña Wi‑Fi**",
+          "Memoria volátil corrupta por corte seco",
+          "Regleta supresora o actualización de firmware"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo fijar la IP del marco (Reserva DHCP) en el router"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "El truco del Mini UPS solo para el router",
+      "text": "Si pones un **Mini UPS** únicamente en el router de tus padres, cuando haya un corte breve el Wi‑Fi nunca caerá; así, cuando vuelva la luz y encienda el marco, la red ya estará lista esperando."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Obtén la dirección MAC del marco",
+          "text": "En los ajustes Wi‑Fi del marco (o en la lista de dispositivos conectados de la app del router), anota su dirección MAC (ej. `A4:C1:38:...`)."
+        },
+        {
+          "name": "Entra a la configuración DHCP del router",
+          "text": "Accede a `192.168.1.1` o a la app de tu router (TP-Link, Asus, operadora) y busca **Reserva de direcciones / DHCP Binding**."
+        },
+        {
+          "name": "Asigna una IP fija al marco",
+          "text": "Vincula la MAC del marco a una IP libre dentro de tu rango (por ejemplo `192.168.1.150`) y guarda los cambios."
+        },
+        {
+          "name": "Activa el reinicio programado semanal (opcional)",
+          "text": "En modelos Frameo que permiten programar apagado nocturno, el encendido matutino diario fuerza una nueva conexión limpia si hubo cortes de madrugada."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Qué hacer a distancia si ya se quedó colgado sin Wi‑Fi"
+    },
+    {
+      "type": "p",
+      "text": "Si vives en otra ciudad y tus padres no quieren tocar cables tras un apagón, puedes conectar el marco a un **enchufe inteligente Wi‑Fi** (tipo Tapo o Kasa): cuando el marco aparezca desconectado en tu app, apagas y enciendes el enchufe desde tu móvil para darle un reinicio limpio a distancia."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Revisa que la fecha no haya vuelto a 1970**: si tras un corte sigue sin internet, comprueba el reloj del marco.",
+        "**Usa nombres de red fijos**: evita cambiar el SSID del router sin avisar a tus padres.",
+        "**Aura reconecta mejor**: los marcos Aura reintentan la conexión en bucle indefinidamente tras cortes eléctricos."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "¿Quieres un marco que reconecte solo sin que tus padres tengan que reiniciar nada? Consulta al Asesor IA de eligetumarco.com o compara Aura y Frameo en Amazon en esta página."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Fijar una IP estática en el router afecta a los teléfonos de casa?",
+      "a": "No, el resto de teléfonos y televisores siguen recibiendo su IP automática con total normalidad mientras el marco conserva siempre la suya."
+    },
+    {
+      "q": "¿Cuánto tarda un router de fibra promedio en volver a dar Wi‑Fi tras un corte?",
+      "a": "Entre 2 y 4 minutos; por eso muchos marcos que arrancan en 20 segundos fallan en el primer intento si no reintentan después."
+    },
+    {
+      "q": "¿Un enchufe inteligente funciona si el router también se apagó?",
+      "a": "El enchufe inteligente volverá a conectarse en cuanto el router termine de arrancar, permitiéndote reiniciar el marco desde tu celular."
+    }
+  ],
+  "related": [
+    "/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/",
+    "/marcos-para-padres-y-abuelos/mejores-marcos-digitales-wifi-para-padres-y-abuelos-amazon/",
+    "/solucion-de-problemas-wifi-y-apps/como-actualizar-el-firmware-y-software-del-marco-por-wifi-paso-a-paso-en-menos-de-3-minutos/",
+    "/solucion-de-problemas-wifi-y-apps/como-ayudar-a-tus-abuelos-por-videollamada-a-reconectar-el-marco-en-casa-de-abuelos-mayores/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/como-evitar-que-el-marco-pierda-el-wifi-tras-un-corte-electrico.webp"
+}

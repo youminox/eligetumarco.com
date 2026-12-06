@@ -1,0 +1,139 @@
+{
+  "slug": "por-que-fallan-las-fotos-heic-o-raw-al-enviarlas-al-marco",
+  "pillar": "solucion-de-problemas-wifi-y-apps",
+  "path": "/solucion-de-problemas-wifi-y-apps/por-que-fallan-las-fotos-heic-o-raw-al-enviarlas-al-marco/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "fallan fotos heic raw enviar marco digital",
+  "title": "Fotos HEIC de iPhone o RAW que No Cargan en el Marco Digital: Cómo Convertirlas",
+  "seoTitle": "Fotos HEIC de iPhone o RAW que No Cargan en el Marco Digital: Cómo Convertirlas | eligetumarco.com",
+  "metaDescription": "Soluciona errores al enviar fotos HEIC de iPhone o archivos RAW al marco digital. Configura JPEG automático y evita imágenes en negro hoy.",
+  "excerpt": "Las fotos HEIC de iPhone o los archivos RAW de cámara suelen dar error o verse en negro en marcos Frameo y Dragon Touch. Aprende a convertirlas sin perder calidad.",
+  "quickAnswer": "Muchos marcos económicos no decodifican archivos **HEIC** nativos de iOS ni **RAW** de cámaras réflex. En iPhone, ajusta **Cámara > Formatos > El más compatible** para disparar en **JPEG**, o deja que la app oficial (**Frameo** / **Aura**) convierta al vuelo antes de subir.",
+  "readingMinutes": 5,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: iPhone camera format settings screen set to Most Compatible JPEG for digital frame compatibility, warm natural daylight, authentic home details, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Ajustes de cámara en iPhone mostrando el formato El más compatible JPEG para marco digital"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Tomas un retrato precioso de los nietos con tu iPhone o con una cámara sin espejo, lo envías al marco y recibes un error de archivo no soportado o un recuadro gris. El culpable casi siempre es el formato: Apple guarda por defecto en **HEIC** (alta eficiencia) y las cámaras dedicadas generan **RAW** (.CR3, .NEF, .ARW) que pesan decenas de megabytes. Además de ahorrar espacio —clave si te preocupa [cuántas fotos caben en 16 GB, 32 GB y 64 GB](/almacenamiento-nube-microsd-y-privacidad/cuantas-fotos-caben-en-16gb-32gb-y-64gb-en-un-marco-digital/)— convertir a JPEG garantiza que [varios familiares envíen fotos al mismo marco](/enviar-fotos-desde-el-celular-y-familia/como-varios-familiares-pueden-enviar-fotos-al-mismo-marco-digital/) sin bloqueos."
+    },
+    {
+      "type": "h2",
+      "text": "Formatos aceptados y rechazados en los marcos más populares"
+    },
+    {
+      "type": "table",
+      "caption": "Compatibilidad de formatos de imagen en marcos digitales Wi‑Fi",
+      "headers": [
+        "Formato de archivo",
+        "Peso típico",
+        "Soporte en Frameo / Dragon Touch",
+        "Solución recomendada"
+      ],
+      "rows": [
+        [
+          "**JPEG / JPG**",
+          "1.5 – 4 MB",
+          "**Universal (100 % compatible)**",
+          "Formato ideal para enviar y archivar"
+        ],
+        [
+          "**HEIC (iPhone)**",
+          "1 – 2.5 MB",
+          "Parcial; falla al copiar por USB/SD",
+          "Enviar vía app actualizada o pasar a JPEG"
+        ],
+        [
+          "**RAW (.DNG, .CR3, .ARW)**",
+          "20 – 60 MB",
+          "**No soportado** en la mayoría",
+          "Revelar a JPEG 1920x1200 antes de enviar"
+        ],
+        [
+          "**PNG / WebP**",
+          "2 – 8 MB",
+          "A veces falla con transparencias",
+          "Exportar como JPG sin capa alfa"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo evitar fallos de HEIC en iPhone y de RAW en cámara"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Conversión automática al enviar por app vs. tarjeta SD",
+      "text": "Si usas la app de **Frameo** o **Aura** desde el iPhone, la aplicación suele transcodificar el HEIC a JPEG durante el envío. El fallo ocurre sobre todo cuando copias fotos por cable, USB o tarjeta MicroSD directamente desde el ordenador."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Cambia el formato futuro en iPhone (opcional)",
+          "text": "Ve a **Ajustes > Cámara > Formatos** y elige **El más compatible** para que las nuevas fotos se guarden directamente en JPEG."
+        },
+        {
+          "name": "Convierte álbumes HEIC antiguos en lote",
+          "text": "En Mac, selecciona las fotos en Fotos > Archivo > Exportar como **JPEG**. En Windows, usa la app Fotos o un conversor local sin subir a webs dudosas."
+        },
+        {
+          "name": "Exporta los RAW con perfil sRGB",
+          "text": "En Lightroom o Snapseed, exporta tus fotos RAW en **JPEG calidad 85-90 %**, espacio de color **sRGB** y lado largo de **2048 px**."
+        },
+        {
+          "name": "Reenvía en lotes pequeños",
+          "text": "Envía grupos de **10 a 15 fotos** por vez para evitar que la app móvil se cierre por falta de memoria RAM al convertir."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Ventajas ocultas de optimizar a JPEG sRGB antes de enviar"
+    },
+    {
+      "type": "p",
+      "text": "Un marco de 10.1 pulgadas tiene una resolución habitual de **1280×800** o **1920×1200**. Enviar un archivo de 45 MB no mejora la nitidez en pantalla, pero sí satura la memoria interna y ralentiza las transiciones. Convertir a JPEG sRGB mantiene colores fieles de piel y multiplica por diez la capacidad útil."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Live Photos de iPhone**: si envías vía app, se envía solo el fotograma principal; asegúrate de elegir la mejor pose antes.",
+        "**Capturas de WhatsApp**: suelen llegar en JPEG ligero y funcionan bien, aunque con menor nitidez si están muy comprimidas.",
+        "**Nombres de archivo simples**: evita tildes o símbolos raros si vas a cargar fotos mediante tarjeta MicroSD."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "¿Quieres un marco que gestione bien los formatos del iPhone sin configuraciones técnicas? Consulta al Asesor IA de eligetumarco.com o revisa los modelos recomendados en Amazon en esta página."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Pierdo calidad si cambio mi iPhone a formato JPEG «El más compatible»?",
+      "a": "Para pantallas de marcos digitales de 10 a 15 pulgadas la diferencia visual es imperceptible, aunque los archivos ocuparán un poco más de espacio en tu teléfono."
+    },
+    {
+      "q": "¿Por qué las fotos de WhatsApp sí cargan y las de mi cámara Sony no?",
+      "a": "Porque WhatsApp ya comprimió la imagen a un JPEG estándar ligero, mientras que tu cámara pudo guardar un archivo RAW (.ARW) o un JPEG de 40 megapíxeles que excede la RAM del marco."
+    },
+    {
+      "q": "¿Puedo ver archivos PNG con fondo transparente en Frameo?",
+      "a": "Muchos marcos los muestran con fondo negro sólido o dan error; lo más seguro es exportarlos siempre como JPEG."
+    }
+  ],
+  "related": [
+    "/almacenamiento-nube-microsd-y-privacidad/cuantas-fotos-caben-en-16gb-32gb-y-64gb-en-un-marco-digital/",
+    "/enviar-fotos-desde-el-celular-y-familia/como-varios-familiares-pueden-enviar-fotos-al-mismo-marco-digital/",
+    "/solucion-de-problemas-wifi-y-apps/como-actualizar-el-firmware-y-software-del-marco-por-wifi-paso-a-paso-en-menos-de-3-minutos/",
+    "/solucion-de-problemas-wifi-y-apps/como-ayudar-a-tus-abuelos-por-videollamada-a-reconectar-el-marco-en-casa-de-abuelos-mayores/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/por-que-fallan-las-fotos-heic-o-raw-al-enviarlas-al-marco.webp"
+}

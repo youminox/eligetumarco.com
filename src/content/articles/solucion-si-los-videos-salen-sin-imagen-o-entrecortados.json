@@ -1,0 +1,134 @@
+{
+  "slug": "solucion-si-los-videos-salen-sin-imagen-o-entrecortados",
+  "pillar": "solucion-de-problemas-wifi-y-apps",
+  "path": "/solucion-de-problemas-wifi-y-apps/solucion-si-los-videos-salen-sin-imagen-o-entrecortados/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "videos sin imagen entrecortados marco digital",
+  "title": "Videos Entrecortados o en Negro en el Marco Digital: Códec MP4 y Velocidad Wi‑Fi",
+  "seoTitle": "Videos Entrecortados o en Negro en el Marco Digital: Códec MP4 y Velocidad Wi‑Fi | eligetumarco.com",
+  "metaDescription": "Corrige videos entrecortados, sin imagen o congelados en marcos Frameo y Aura ajustando el códec MP4 H.264, bitrate y señal Wi-Fi estable.",
+  "excerpt": "Si envías videos de los nietos al marco digital y se oyen pero la pantalla queda en negro o dan tirones, el culpable suele ser el códec HEVC o la resolución 4K.",
+  "quickAnswer": "Los videos en negro o entrecortados en marcos **Frameo** y **Aura** suelen ocurrir al enviar clips en **4K o códec HEVC (H.265)** que el procesador económico del marco no puede decodificar. Exporta o comprime a **MP4 H.264 en 1080p a 30 fps** antes de enviar.",
+  "readingMinutes": 5,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: Smartphone compressing a 4K family video into smooth 1080p MP4 for a digital photo frame, warm natural daylight, authentic home details, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Teléfono comprimiendo un video familiar 4K a MP4 1080p fluido para marco digital"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Enviar un video corto de los nietos riendo es uno de los momentos más especiales de tener un marco conectado. Pero la ilusión se corta rápido cuando tus padres llaman diciendo que el clip se escucha pero la pantalla sale negra, o que va a saltos como una presentación de diapositivas. Esto pasa porque los teléfonos actuales graban en **4K a 60 fps con códec HEVC**, mientras que la mayoría de marcos utilizan procesadores pensados para **MP4 H.264 en 1080p**. Si ya revisaste cómo [varios familiares pueden enviar fotos y clips al mismo marco](/enviar-fotos-desde-el-celular-y-familia/como-varios-familiares-pueden-enviar-fotos-al-mismo-marco-digital/) y descartaste cortes en [qué hacer si el marco no conecta al Wi-Fi](/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/), aquí tienes la solución."
+    },
+    {
+      "type": "h2",
+      "text": "Por qué fallan los videos según el formato de grabación"
+    },
+    {
+      "type": "table",
+      "caption": "Compatibilidad de video en marcos digitales Frameo, Aura y Dragon Touch",
+      "headers": [
+        "Parámetro del video",
+        "Lo que suele fallar",
+        "Configuración ideal para el marco"
+      ],
+      "rows": [
+        [
+          "**Códec de video**",
+          "HEVC / H.265 o AV1 (solo audio, imagen negra)",
+          "**H.264 (AVC)** en contenedor **.MP4**"
+        ],
+        [
+          "**Resolución**",
+          "4K (3840×2160) o 60 fps",
+          "**1080p (1920×1080)** o 720p a **30 fps**"
+        ],
+        [
+          "**Duración máxima**",
+          "Clips de más de 15–30 segundos",
+          "**10 a 15 segundos** (límite estándar Frameo)"
+        ],
+        [
+          "**Red durante descarga**",
+          "Wi‑Fi débil corta el archivo a medias",
+          "Señal estable antes de reproducir"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo preparar videos fluidos en iPhone y Android"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "El truco de WhatsApp o editor ligero",
+      "text": "Si no quieres instalar conversores técnicos, pasar el video por un editor simple como **CapCut** o exportarlo a **1080p / 30 fps H.264** lo deja listo para cualquier marco en segundos."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Recorta el clip a 15 segundos o menos",
+          "text": "La mayoría de marcos como **Frameo** limitan los envíos de video a **15 segundos** (en Aura hasta 30 segundos)."
+        },
+        {
+          "name": "Baja la resolución a 1080p y 30 fps",
+          "text": "Antes de enviar clips pesados, exporta en **1080p / 30 fps** con códec **H.264 (Compatibilidad)** para que el procesador del marco no se ahogue."
+        },
+        {
+          "name": "Verifica el volumen del marco",
+          "text": "Si la imagen va bien pero no se oye, sube el deslizador de volumen en Ajustes del marco y comprueba que el modo «Silenciar videos» no esté activo."
+        },
+        {
+          "name": "Borra y reenvía el clip si se cortó",
+          "text": "Si un video se descargó corrupto por caída del Wi‑Fi, bórralo desde el marco y reenvíalo ya comprimido."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Aura vs. Frameo en reproducción de video"
+    },
+    {
+      "type": "p",
+      "text": "Si los videos familiares son prioridad en casa de tus padres, **Aura Mason** y **Aura Carver** manejan la transcodificación en su propia nube antes de bajarlos al marco, por lo que rara vez muestran pantallas negras. En marcos **Frameo 15.6\"** o **Dragon Touch**, respetar el formato MP4 H.264 marca la diferencia entre tirones y fluidez total."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Evita videos en cámara lenta (120/240 fps)**: suelen dar error de velocidad al reproducirse en marcos.",
+        "**Asegura espacio libre**: un video ocupa lo mismo que 50 fotos; revisa la memoria antes de mandar varios seguidos.",
+        "**Activa reproducción automática**: en Frameo puedes elegir si los videos se reproducen con sonido o silenciados por defecto."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "¿Quieres un marco que reproduzca videos de los nietos sin tener que convertir formatos? Consulta al Asesor IA de eligetumarco.com o compara Aura y Frameo en Amazon en esta página."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Por qué el video dura 15 segundos máximo en Frameo?",
+      "a": "Es un límite pensado para no saturar la memoria interna de 16 GB o 32 GB del marco ni sobrecargar el Wi‑Fi de casa."
+    },
+    {
+      "q": "¿Por qué escucho la voz de mis hijos pero la pantalla del marco se queda negra?",
+      "a": "Es el síntoma clásico de un archivo grabado en códec **HEVC (H.265)** o **4K** que el decodificador de video del marco no soporta."
+    },
+    {
+      "q": "¿Los videos se reproducen en bucle infinito?",
+      "a": "Normalmente el marco reproduce el video una vez (o según el intervalo configurado) y luego continúa con la siguiente foto de la presentación."
+    }
+  ],
+  "related": [
+    "/enviar-fotos-desde-el-celular-y-familia/como-varios-familiares-pueden-enviar-fotos-al-mismo-marco-digital/",
+    "/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/",
+    "/solucion-de-problemas-wifi-y-apps/como-actualizar-el-firmware-y-software-del-marco-por-wifi-paso-a-paso-en-menos-de-3-minutos/",
+    "/solucion-de-problemas-wifi-y-apps/como-ayudar-a-tus-abuelos-por-videollamada-a-reconectar-el-marco-en-casa-de-abuelos-mayores/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/solucion-si-los-videos-salen-sin-imagen-o-entrecortados.webp"
+}

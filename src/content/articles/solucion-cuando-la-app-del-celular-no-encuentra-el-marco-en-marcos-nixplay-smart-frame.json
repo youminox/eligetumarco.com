@@ -4,141 +4,118 @@
   "path": "/solucion-de-problemas-wifi-y-apps/solucion-cuando-la-app-del-celular-no-encuentra-el-marco-en-marcos-nixplay-smart-frame/",
   "isPillar": false,
   "isTransactional": false,
+  "llmAuthored": true,
   "primaryKeyword": "solucion cuando la app del celular no encuentra el marco en marcos nixplay smart frame",
   "title": "Qué Hacer Cuando la App del Celular Dice «Marco Sin Conexión / Offline» en Marcos Inteligentes Nixplay",
-  "seoTitle": "Qué Hacer Cuando la App del Celular Dice «Marco Sin Conexión / Offline» en Marcos Inteligentes Nixplay | EligeTuMarco.com",
-  "metaDescription": "Guía paso a paso sobre Qué Hacer Cuando la App del Celular Dice «Marco Sin Conexión / Offline» en Marcos Inteligentes Nixplay. Aprende guía de solución paso a paso sobre qué hacer cuando la app del celular dice «marco sin conexión / offline» en marcos inteligentes nixplay para que tus padres y abuelos disfruten las fotos enviadas desde el celular.",
-  "excerpt": "Tutorial práctico sobre Qué Hacer Cuando la App del Celular Dice «Marco Sin Conexión / Offline» en Marcos Inteligentes Nixplay: guía de solución paso a paso sobre qué hacer cuando la app del celular dice «marco sin conexión / offline» en marcos inteligentes nixplay.",
-  "quickAnswer": "Para aplicar correctamente Qué Hacer Cuando la App del Celular Dice «Marco Sin Conexión / Offline» en Marcos Inteligentes Nixplay, verifica primero si tu marco digital utiliza almacenamiento en la nube ilimitado gratis (como Aura Carver/Mason) o memoria interna de 32 GB con MicroSD (como Frameo). Con guía de solución paso a paso sobre qué hacer cuando la app del celular dice «marco sin conexión / offline» en marcos inteligentes nixplay, lograrás que tus padres o abuelos reciban las fotos enviadas desde el celular de toda la familia sin tocar menús complicados.",
+  "seoTitle": "Qué Hacer Cuando la App del Celular Dice «Marco Sin Conexión / Offline» en Marcos Inteligentes Nixplay | eligetumarco.com",
+  "metaDescription": "Qué hacer cuando la app de Nixplay muestra «Marco sin conexión / Offline»: distingue el sensor Hu‑Motion de fallos Wi‑Fi y reconéctalo sin perder playlists.",
+  "excerpt": "Aprende a distinguir el modo reposo del sensor Hu‑Motion de un fallo real «Offline» en marcos Nixplay y reconecta el Wi‑Fi sin perder tus playlists.",
+  "quickAnswer": "Si tu Nixplay Smart Frame aparece Offline en la app, primero comprueba que no sea una desconexión del router o un bloqueo DNS, ya que el sensor Hu‑Motion solo apaga la pantalla sin cortar el Wi‑Fi. Desenchúfalo 30 segundos y reconecta la red de 2.4 GHz desde Ajustes sin borrar tus listas en la nube.",
   "readingMinutes": 6,
   "image": {
-    "prompt": "Realistic editorial family technology photography, Overhead flat-lay composition showcasing a digital Wi-Fi photo frame, smartphone and natural textures (35mm lens): a clean living room table with a Wi-Fi digital photo frame and smartphone troubleshooting connection settings, on a rustic wooden coffee table with a woven coaster and warm bokeh lights, golden hour afternoon sunlight streaming into a cozy family home. Photorealistic textures, authentic materials, no text, no letters, no watermarks.",
+    "prompt": "Corner-framed architectural interior shot with warm ambient daylight: realistic scene illustrating 'Qué Hacer Cuando la App del Celular Dice «Marco Sin Conexión / Offline» en Marcos Inteligentes Nixplay' (solucion cuando la app del celular no encuentra el marco en marcos nixplay smart frame) for eligetumarco.com, featuring equipment in terracotta copper accent with matte slate body, on a clean stone countertop with neatly arranged accessories, bright diffused skylight with soft natural shadows. Photorealistic authentic details, natural proportions, zero text, zero letters, zero logos, zero watermarks.",
     "alt": "Qué Hacer Cuando la App del Celular Dice «Marco Sin Conexión / Offline» en Marcos Inteligentes Nixplay"
   },
   "blocks": [
     {
       "type": "p",
-      "text": "Aprender **Qué Hacer Cuando la App del Celular Dice «Marco Sin Conexión / Offline» en Marcos Inteligentes Nixplay** es fundamental cuando quieres que el marco digital con Wi‑Fi de tus padres o abuelos funcione siempre de forma impecable, incluso si vives a miles de kilómetros. En **EligeTuMarco.com** hemos preparado este tutorial paso a paso sobre **guía de solución paso a paso sobre qué hacer cuando la app del celular dice «marco sin conexión / offline» en marcos inteligentes nixplay**, comparando cómo se aplica en los modelos más populares de **Amazon Estados Unidos** (Aura Carver, Aura Mason, Frameo 32 GB, Skylight Frame y Nixplay)."
+      "text": "Los marcos inteligentes **Nixplay** destacan por su gestión centralizada desde la web y la app móvil, además de incorporar el sensor de movimiento **Hu‑Motion**, pensado para ahorrar energía cuando la sala queda vacía. Precisamente ese sensor suele confundirse con un fallo de red cuando la aplicación muestra estados irregulares o el marco parece no responder."
     },
     {
       "type": "h2",
-      "text": "Por qué es importante conocer Qué Hacer Cuando la App del Celular Dice «Marco Sin Conexión / Offline» en Marcos Inteligentes Nixplay"
+      "text": "Sensor de movimiento Hu‑Motion frente a una desconexión real de red"
     },
     {
       "type": "p",
-      "text": "El objetivo de un marco digital familiar es que tus padres o abuelos disfruten las fotos nuevas que envías desde tu celular sin preocuparse por ajustes técnicos. Cuando configuras correctamente **guía de solución paso a paso sobre qué hacer cuando la app del celular dice «marco sin conexión / offline» en marcos inteligentes nixplay**, te aseguras de que la pantalla muestre las fotografías con la proporción adecuada (`4:3` o `16:10` con *Smart Pairing*), que el almacenamiento (nube ilimitada o `32 GB` internos con MicroSD) esté siempre disponible y que todos los familiares puedan participar."
-    },
-    {
-      "type": "callout",
-      "variant": "tip",
-      "title": "Consejo práctico para hijos y nietos que configuran el marco",
-      "text": "Haz siempre una prueba desde tu propio celular iPhone o Android antes de dar por terminada la configuración: envía 2 fotos verticales y 1 horizontal con una breve dedicatoria para comprobar que se ven centradas y con el brillo ideal."
-    },
-    {
-      "type": "h2",
-      "text": "Tabla comparativa según marca y ecosistema de marco digital"
+      "text": "Cuando el sensor **Hu‑Motion** apaga la pantalla tras unos minutos sin movimiento, el marco entra en modo de espera (*Standby*) pero mantiene activo su enlace Wi‑Fi para recibir álbumes en segundo plano. Por el contrario, si tu aplicación **Nixplay** marca el dispositivo explícitamente como **Offline**, significa que perdió la comunicación con la nube de la marca. Si el marco figura en línea pero las imágenes demoran en aparecer, revisa nuestra guía sobre [fotos en cola en marcos Nixplay](/solucion-de-problemas-wifi-y-apps/por-que-las-fotos-enviadas-desde-el-celular-tardan-en-aparecer-en-marcos-nixplay-smart-frame/) o los pasos sencillos para [adultos mayores sin tecnicismos](/solucion-de-problemas-wifi-y-apps/por-que-las-fotos-enviadas-desde-el-celular-tardan-en-aparecer-en-casa-de-abuelos-mayores/)."
     },
     {
       "type": "table",
-      "caption": "Referencia rápida aplicada a Qué Hacer Cuando la App del Celular Dice «Marco Sin Conexión / Offline» en Marcos Inteligentes Nixplay",
       "headers": [
-        "Ecosistema / Modelo",
-        "Tamaño y Pantalla",
-        "Almacenamiento",
-        "Cómo se aplica en la práctica"
+        "Estado en app Nixplay",
+        "Pantalla física del marco",
+        "Diagnóstico y solución"
       ],
       "rows": [
         [
-          "**[Aura Carver 10.1\"](/resenas-marcos-digitales-wifi/aura-carver-10-pulgadas-marco-digital-wifi-resena/) / [Aura Mason 9\" 2K](/resenas-marcos-digitales-wifi/aura-mason-9-pulgadas-2k-marco-digital-formato-4-3-resena/)**",
-          "10.1\" Smart Pairing (16:10) o 9\" 2K (Formato 4:3)",
-          "Nube Ilimitada Gratis ($0/mes)",
-          "Se gestiona 100 % a distancia desde la App gratuita Aura en iOS/Android con código QR de regalo"
+          "En línea (Online)",
+          "Apagada sin movimiento cerca",
+          "Funcionamiento normal del sensor Hu‑Motion; agita la mano frente al marco"
         ],
         [
-          "**[Frameo 10.1\" y 15.6\" (32 GB)](/resenas-marcos-digitales-wifi/frameo-10-1-pulgadas-32gb-marco-digital-tactil-resena/)**",
-          "10.1\" HD o 15.6\" Full HD IPS Táctil",
-          "32 GB Internos (~80.000 fotos) + MicroSD ($0/mes)",
-          "Guarda las fotos físicamente en el marco, funciona con y sin Wi‑Fi y acepta copias en MicroSD"
+          "Sin conexión (Offline)",
+          "Encendida mostrando caché o mensaje de red",
+          "Desconexión Wi‑Fi o bloqueo de DNS/firewall en el router"
         ],
         [
-          "**[Skylight Frame 10\" Touch](/resenas-marcos-digitales-wifi/skylight-frame-10-pulgadas-envio-por-email-resena/)**",
-          "10\" Color Touch IPS (1280×800)",
-          "8/16 GB Internos + Modo Offline",
-          "Permite enviar fotos directamente por correo electrónico (@ourskylight.com) sin instalar apps"
-        ],
-        [
-          "**[Aura Walden 15\"](/marcos-por-tamano-y-pantalla/mejores-marcos-digitales-grandes-15-pulgadas-para-pared-y-abuelos/)**",
-          "15\" Formato 4:3 Mate Antirreflejos",
-          "Nube Ilimitada Gratis ($0/mes)",
-          "Ideal para colgar en la pared de la sala o para abuelos con baja visión con sensor nocturno"
+          "No aparece en lista de marcos",
+          "Iniciando asistente de bienvenida",
+          "Marco desvinculado de la cuenta; volver a emparejar con el PIN de 6 dígitos"
         ]
-      ]
+      ],
+      "caption": "Diagnóstico de estado en marcos inteligentes Nixplay Smart Frame"
     },
     {
       "type": "h2",
-      "text": "Tutorial paso a paso: Qué Hacer Cuando la App del Celular Dice «Marco Sin Conexión / Offline» en Marcos Inteligentes Nixplay"
+      "text": "Pasos para devolver la conexión a tu Nixplay sin perder tus listas de reproducción"
     },
     {
       "type": "steps",
       "items": [
         {
-          "name": "Revisa el modelo y la versión de la aplicación móvil",
-          "text": "Abre la aplicación oficial en tu celular (Aura Frames, Frameo, Skylight o Nixplay) y verifica que el marco figure vinculado a la red Wi‑Fi de casa (preferiblemente banda de 2.4 GHz si el router está lejos)."
+          "name": "Reinicio eléctrico de 30 segundos",
+          "text": "Desenchufa el cable de corriente de la pared, espera **30 segundos** y vuelve a conectarlo para forzar una nueva negociación con el router."
         },
         {
-          "name": "Aplica el ajuste recomendado para padres y abuelos",
-          "text": "Sigue el procedimiento de guía de solución paso a paso sobre qué hacer cuando la app del celular dice «marco sin conexión / offline» en marcos inteligentes nixplay asegurándote de dejar activado el apagado automático nocturno (por sensor de luz o por horario de sueño) y el ajuste inteligente de encuadre."
+          "name": "Reconectar mediante control remoto o táctil",
+          "text": "Según tu modelo Nixplay, abre **Ajustes > Red / Wi‑Fi**, selecciona la red de **2.4 GHz** (o **5 GHz** en modelos dual-band recientes) e introduce la clave."
         },
         {
-          "name": "Comparte el acceso con el resto de la familia",
-          "text": "Envía el código de invitación o la dirección de correo del marco a tus hermanos, hijos y sobrinos para que todos puedan mandar nuevas fotos desde su teléfono."
+          "name": "Comprobar actualizaciones de firmware pendientes",
+          "text": "Una vez conectado, deja el marco enchufado toda la noche para que descargue cualquier parche de firmware que estabilice la conexión en la nube."
         }
       ]
     },
     {
       "type": "h2",
-      "text": "Errores frecuentes que debes evitar para no complicar a los abuelos"
+      "text": "Bloqueos de firewall o DNS privado que afectan a Nixplay"
     },
     {
-      "type": "ul",
-      "items": [
-        "**Dejar que tus padres o abuelos tengan que escribir contraseñas en pantalla:** siempre que sea posible, utiliza la **[preconfiguración de regalo a distancia](/configuracion-facil-y-regalo-a-distancia/como-preconfigurar-un-marco-digital-wifi-para-regalar-a-distancia/)** antes de entregarlo.",
-        "**Olvidar la proporción de las fotos verticales del celular:** si eliges un marco panorámico `16:10`, activa el emparejamiento de dos fotos verticales (*Smart Pairing*) o el relleno inteligente de rostros; o elige directamente un marco `4:3` como el **[Aura Mason 9\" 2K](/resenas-marcos-digitales-wifi/aura-mason-9-pulgadas-2k-marco-digital-formato-4-3-resena/)**.",
-        "**No prever qué pasa si se corta el internet:** si en casa de tus abuelos el Wi‑Fi falla con frecuencia, un marco con **[32 GB de memoria interna y ranura MicroSD](/marcos-por-app-y-almacenamiento/mejores-marcos-digitales-frameo-32gb-con-ranura-microsd-amazon/)** seguirá mostrando todas las fotos guardadas sin interrupción."
-      ]
+      "type": "p",
+      "text": "En routers con filtros de seguridad estrictos o sistemas de bloqueo publicitario a nivel de red (como Pi-hole o DNS filtrados), los servidores de autenticación de **Nixplay** pueden quedar bloqueados, dejando el marco *Offline* pese a tener buena señal. Desactivar temporalmente el filtro en el router de tus padres suele restablecer el enlace al instante. Si tras sincronizar notas fotos volteadas, consulta cómo [corregir la orientación en marcos Nixplay](/solucion-de-problemas-wifi-y-apps/como-corregir-fotos-que-aparecen-giradas-o-de-cabeza-en-marcos-nixplay-smart-frame/) o explora el [hub de problemas Wi‑Fi y apps](/solucion-de-problemas-wifi-y-apps/)."
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "text": "La ventaja de la arquitectura en la nube de Nixplay es que todas tus listas de reproducción (*Playlists*) residen en tu cuenta web. Incluso si tuvieras que volver a emparejar el marco en casa de tus abuelos, las listas reaparecerán automáticamente al iniciar sesión.",
+      "title": "Tus listas de reproducción están seguras en la nube"
     },
     {
       "type": "cta",
-      "text": "¿Quieres saber qué marco digital con Wi‑Fi en Amazon EE. UU. resuelve mejor este punto para tu familia? Consulta ahora a nuestro Asesor de Marcos IA."
+      "text": "¿Buscas un marco inteligente Nixplay con sensor de movimiento y álbumes familiares compartidos? Consulta al Asesor IA de eligetumarco.com o verifica disponibilidad actual en las tarjetas de Amazon integradas en esta página."
     }
   ],
   "faqs": [
     {
-      "q": "¿Cómo puedo resolver Qué Hacer Cuando la App del Celular Dice «Marco Sin Conexión / Offline» en Marcos Inteligentes Nixplay si vivo lejos de mis padres o abuelos?",
-      "a": "En modelos con gestión en la nube como Aura Carver o Aura Mason puedes configurar la mayoría de opciones desde tu propio celular. En modelos con sistema Frameo de 32 GB puedes preconfigurarlo antes de enviarlo o guiar a tus padres en 2 pasos muy simples en su pantalla táctil en español."
+      "q": "¿El sensor de movimiento de Nixplay hace que aparezca Offline en la app?",
+      "a": "No. El modo reposo activado por el sensor Hu‑Motion solo apaga la retroiluminación de la pantalla para ahorrar energía, pero el marco permanece conectado al Wi‑Fi y recibe tus fotos en segundo plano."
     },
     {
-      "q": "¿Qué marco digital es más fácil para que mis abuelos no tengan que tocar ningún botón?",
-      "a": "El Aura Carver 10.1\" (con Smart Pairing) y el Aura Mason 9\" 2K son los más automáticos: se preconfiguran escaneando el código QR de la caja, tienen nube ilimitada gratis ($0/mes) y su sensor de luz apaga la pantalla por completo cuando apagan la luz del cuarto."
+      "q": "¿Se borran mis listas de reproducción si el Nixplay pasa días sin conexión?",
+      "a": "Las listas de reproducción se almacenan en tu cuenta de Nixplay en la nube, no solo en el hardware del marco. Al recuperar el Wi‑Fi o volver a vincularlo, los álbumes regresan intactos."
     },
     {
-      "q": "¿Qué modelo conviene si quiero que las fotos queden guardadas en memoria interna o tarjeta MicroSD?",
-      "a": "El Frameo de 10.1\" o 15.6\" Full HD con 32 GB de memoria interna (~80.000 fotos) y ranura para tarjeta MicroSD es la mejor alternativa, ya que funciona a $0/mes y sigue mostrando las fotografías incluso si se desconecta el Wi‑Fi."
-    }
-  ],
-  "sources": [
-    {
-      "label": "Amazon.com Digital Picture Frames Guide",
-      "url": "https://www.amazon.com/Best-Sellers-Electronics-Digital-Picture-Frames/zgbs/electronics/525460"
+      "q": "¿Influye tener el firmware desactualizado en los avisos de Offline?",
+      "a": "Sí. Muchos errores de desconexión intermitente se corrigen tras instalar la última versión de firmware o al evitar bloqueadores DNS agresivos en el router doméstico."
     }
   ],
   "related": [
-    "/solucion-de-problemas-wifi-y-apps/",
-    "/solucion-de-problemas-wifi-y-apps/por-que-un-video-enviado-no-tiene-sonido-en-el-marco-en-marcos-dragon-touch-y-arzopa/",
-    "/solucion-de-problemas-wifi-y-apps/por-que-un-video-enviado-no-tiene-sonido-en-el-marco-desde-tu-iphone-a-distancia/",
-    "/solucion-de-problemas-wifi-y-apps/por-que-un-video-enviado-no-tiene-sonido-en-el-marco-desde-tu-celular-android-a-distancia/"
+    "/solucion-de-problemas-wifi-y-apps/por-que-las-fotos-enviadas-desde-el-celular-tardan-en-aparecer-en-casa-de-abuelos-mayores/",
+    "/solucion-de-problemas-wifi-y-apps/como-corregir-fotos-que-aparecen-giradas-o-de-cabeza-en-marcos-aura-carver-y-mason/",
+    "/solucion-de-problemas-wifi-y-apps/como-corregir-fotos-que-aparecen-giradas-o-de-cabeza-en-marcos-nixplay-smart-frame/",
+    "/solucion-de-problemas-wifi-y-apps/como-corregir-fotos-que-aparecen-giradas-o-de-cabeza-desde-tu-celular-android-a-distancia/"
   ],
-  "datePublished": "2026-11-23",
-  "dateModified": "2026-11-23",
-  "imageUrl": null
+  "datePublished": "2026-11-22",
+  "dateModified": "2026-11-27",
+  "imageUrl": "/img/articulos/solucion-cuando-la-app-del-celular-no-encuentra-el-marco-en-marcos-nixplay-smart-frame.webp"
 }

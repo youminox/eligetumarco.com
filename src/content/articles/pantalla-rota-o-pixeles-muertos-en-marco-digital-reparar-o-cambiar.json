@@ -1,0 +1,135 @@
+{
+  "slug": "pantalla-rota-o-pixeles-muertos-en-marco-digital-reparar-o-cambiar",
+  "pillar": "solucion-de-problemas-wifi-y-apps",
+  "path": "/solucion-de-problemas-wifi-y-apps/pantalla-rota-o-pixeles-muertos-en-marco-digital-reparar-o-cambiar/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "pantalla rota pixeles muertos marco digital",
+  "title": "Pantalla Rota o Píxeles Muertos en un Marco Digital: ¿Se Puede Reparar o Conviene Cambiarlo?",
+  "seoTitle": "Pantalla Rota o Píxeles Muertos en un Marco Digital: ¿Se Puede Reparar o Conviene Cambiarlo? | eligetumarco.com",
+  "metaDescription": "Pantalla rota, líneas verticales o píxeles muertos en un marco digital: cuándo cubre la garantía, por qué casi nunca conviene reparar y qué elegir.",
+  "excerpt": "Guía honesta para decidir si reparar un marco digital con cristal roto, líneas verticales o píxeles muertos merece la pena frente a comprar uno nuevo.",
+  "quickAnswer": "En la inmensa mayoría de marcos digitales domésticos (entre $60 y $180 USD), **reparar una pantalla rota o con líneas verticales cuesta casi lo mismo o más que un marco nuevo**, ya que los paneles IPS no se venden sueltos fácilmente y la mano de obra supera el valor del equipo. Si tiene **menos de 1‑2 años** y apareció un **defecto de píxeles sin golpe**, tramita la **garantía** con la marca o Amazon; si sufrió una caída, conviene reemplazarlo.",
+  "readingMinutes": 5,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: Close-up inspection of a digital photo frame display checking pixel uniformity on a test bench, warm natural daylight, authentic home details, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Inspección de cerca de la pantalla de un marco digital comprobando la uniformidad de píxeles sobre una mesa"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Un golpe accidental al limpiar el polvo o una caída desde la estantería pueden dejar un marco digital con el cristal estrellado o líneas de colores permanentes. Cuando ocurre, surge la duda inmediata: ¿se puede llevar a una tienda de electrónica a cambiar la pantalla y se pierden las fotos? Aquí te damos una respuesta clara junto con consejos de nuestra guía de [solución de problemas](/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/) y la comparativa de modelos como [Aura Carver](/resenas-marcos-digitales-wifi/aura-carver-10-pulgadas-marco-digital-wifi-resena/)."
+    },
+    {
+      "type": "h2",
+      "text": "Diagnóstico rápido: ¿defecto cubierto o daño físico?"
+    },
+    {
+      "type": "table",
+      "caption": "Qué hacer según el tipo de fallo en la pantalla del marco",
+      "headers": [
+        "Síntoma en pantalla",
+        "Causa probable",
+        "¿Cubre garantía?",
+        "Acción recomendada"
+      ],
+      "rows": [
+        [
+          "1 o varios píxeles fijos (negro/verde)",
+          "Fallo de fábrica del panel IPS",
+          "Sí, según política de píxeles",
+          "Contactar soporte / garantía Amazon"
+        ],
+        [
+          "Líneas verticales tras caída",
+          "Golpe en el flex o panel LCD",
+          "No (daño accidental)",
+          "Rescatar fotos y reemplazar marco"
+        ],
+        [
+          "Cristal estrellado (táctil no responde)",
+          "Impacto físico frontal",
+          "No",
+          "Reemplazar marco (reparación inviable)"
+        ],
+        [
+          "Parpadeo intermitente sin golpe",
+          "Cable de corriente o firmware",
+          "Sí, si está en garantía",
+          "Probar otro cable compatible / reiniciar"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo recuperar tus fotos antes de desechar el marco roto"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Tus fotos NO se pierden si usabas nube o tienes puerto USB/PC",
+      "text": "En Aura o Nixplay todas las fotos siguen en tu app en la nube: al comprar un marco nuevo las recuperas al instante. En Frameo, si la pantalla no se ve pero el marco enciende, puedes conectar un cable USB a un PC (si el modelo soporta MTP) o sacar la tarjeta MicroSD."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Comprueba si es garantía vigente",
+          "text": "Revisa la fecha de compra en tu historial de Amazon; si no hay golpe y estás dentro del plazo de garantía, solicita reemplazo al fabricante."
+        },
+        {
+          "name": "Rescata fotos locales si es un Frameo",
+          "text": "Si habías guardado copias en tarjeta MicroSD, retírala con cuidado; si no, prueba conectarlo al ordenador o busca en tu móvil las fotos que enviaste."
+        },
+        {
+          "name": "Reemplaza por un modelo con base estable o montaje de pared",
+          "text": "Si se cayó por estar en un borde estrecho, elige un marco con base pesada (como Aura Carver/Mason) o cuélgalo seguro en la pared."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Cómo evitar caídas y golpes en casa de padres y abuelos"
+    },
+    {
+      "type": "p",
+      "text": "Los marcos más propensos a caerse son los ultraligeros con una patilla trasera endeble de plástico colocados en mesitas de paso. Modelos con **cuerpo sólido de base ancha** como Aura Carver o marcos con **anclaje VESA/pared** ofrecen mucha más estabilidad. Revisa las opciones recomendadas en Amazon en esta página."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Cuidado con los cables tensos:** deja holgura en el cable de alimentación para que un tirón involuntario o una mascota no arrastren el marco al suelo.",
+        "**Evita reparar en talleres genéricos:** rara vez tienen repuestos de paneles 4:3 o 16:10 específicos de marcos digitales.",
+        "**Reciclaje electrónico:** lleva el marco averiado a un punto limpio de electrónica tras hacer restablecimiento si aún enciende."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Si toca renovar el marco de tus padres, elige un modelo estable y resistente en las tarjetas de Amazon de esta página o consulta al Asesor IA."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Se puede cambiar solo el cristal táctil de un marco Frameo roto?",
+      "a": "En la práctica no hay repuestos oficiales sueltos de digitalizadores para la mayoría de marcas genéricas de Frameo, y el coste del envío y reparación supera el precio de un marco nuevo."
+    },
+    {
+      "q": "¿Si compro un marco Aura nuevo para reemplazar uno roto, pierdo las fotos?",
+      "a": "No pierdes las fotos originales que tienes en tu teléfono, aunque la galería de un marco roto no siempre se clona automáticamente salvo que añadas el nuevo marco en tu cuenta y subas los álbumes."
+    },
+    {
+      "q": "¿Un píxel atascado puede arreglarse por software?",
+      "a": "A veces un píxel atascado en rojo o verde se desbloquea tras varias horas mostrando cambios de color rápidos, pero un píxel muerto completamente negro es un fallo físico permanente."
+    }
+  ],
+  "related": [
+    "/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/",
+    "/resenas-marcos-digitales-wifi/aura-carver-10-pulgadas-marco-digital-wifi-resena/",
+    "/solucion-de-problemas-wifi-y-apps/como-actualizar-el-firmware-y-software-del-marco-por-wifi-con-routers-fibra-optica-y-mesh/",
+    "/solucion-de-problemas-wifi-y-apps/como-actualizar-el-firmware-y-software-del-marco-por-wifi-desde-tu-celular-android-a-distancia/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/pantalla-rota-o-pixeles-muertos-en-marco-digital-reparar-o-cambiar.webp"
+}

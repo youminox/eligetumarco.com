@@ -1,0 +1,129 @@
+{
+  "slug": "como-usar-power-bank-con-marco-digital-usb-c-en-apagones",
+  "pillar": "envios-internacionales-y-viajes",
+  "path": "/envios-internacionales-y-viajes/como-usar-power-bank-con-marco-digital-usb-c-en-apagones/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "usar power bank marco digital usb c apagones",
+  "title": "Cómo Conectar un Marco Digital USB‑C a un Power Bank Durante Cortes de Luz",
+  "seoTitle": "Cómo Conectar un Marco Digital USB‑C a un Power Bank Durante Cortes de Luz | eligetumarco.com",
+  "metaDescription": "Cómo mantener encendido un marco digital USB-C con un power bank portátil durante apagones o en lugares sin enchufe cercano, y cuántas horas dura la batería.",
+  "excerpt": "Aprende a alimentar un marco digital USB-C con un power bank durante cortes de luz o en mesas sin enchufe cercano, y calcula su autonomía real.",
+  "quickAnswer": "Si tu marco digital funciona con entrada **USB-C de 5V**, puedes conectarlo a cualquier **power bank de 10.000 mAh o 20.000 mAh** durante un apagón usando un cable USB-A a USB-C. Con un consumo promedio de 5W a 7W, un power bank de **20.000 mAh** mantiene la pantalla encendida entre **8 y 12 horas** seguidas.",
+  "readingMinutes": 5,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: Portable USB-C power bank neatly connected to a 10.1-inch digital photo frame on a table, warm natural daylight, authentic home details, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Power bank portátil conectado por cable USB-C a un marco digital de 10.1 pulgadas sobre una mesa"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "En muchas ciudades de Latinoamérica y el Caribe, los cortes de luz programados o las fallas eléctricas tras tormentas son parte de la rutina. Cuando se va la electricidad, los marcos digitales tradicionales se apagan al instante porque no llevan batería interna. Sin embargo, si elegiste un modelo con alimentación USB-C de 5V, tienes una ventaja enorme: puedes darle horas extra de vida con una batería portátil de celular. Antes de probarlo, revisa [cuántas fotos caben en la memoria interna sin conexión](/almacenamiento-nube-microsd-y-privacidad/cuantas-fotos-caben-en-16gb-32gb-y-64gb-en-un-marco-digital/) y [qué pasa cuando vuelve el Wi-Fi tras un corte](/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/)."
+    },
+    {
+      "type": "h2",
+      "text": "Autonomía estimada según la capacidad del power bank"
+    },
+    {
+      "type": "table",
+      "caption": "Duración aproximada en un marco de 10.1 pulgadas (brillo al 60 %)",
+      "headers": [
+        "Capacidad del Power Bank",
+        "Energía real útil (~65 %)",
+        "Horas de pantalla encendida",
+        "Uso recomendado"
+      ],
+      "rows": [
+        [
+          "10.000 mAh (37 Wh)",
+          "~24 Wh",
+          "4 a 6 horas",
+          "Apagones cortos o cenas familiares sin enchufe"
+        ],
+        [
+          "20.000 mAh (74 Wh)",
+          "~48 Wh",
+          "8 a 12 horas",
+          "Cortes eléctricos de jornada completa"
+        ],
+        [
+          "Estación portátil / UPS mini",
+          "100+ Wh",
+          "15 a 24+ horas",
+          "Respaldo conjunto para router Wi-Fi y marco"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Por qué bajar el brillo duplica la duración de la batería"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Ajuste rápido durante un apagón",
+      "text": "La retroiluminación de la pantalla consume casi el 80 % de la energía del marco. Durante un corte de luz de noche, bajar el brillo del 100 % al 40 % hace que la imagen se vea más agradable en la penumbra y alarga varias horas la autonomía del power bank."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Confirma que tu marco sea de 5V por USB-C",
+          "text": "Revisa la etiqueta del cargador original. Si dice Output: 5V 2A o 5V 3A, funcionará directo con un power bank común. Si usa 12V de clavija redonda, necesitarás un mini UPS de 12V."
+        },
+        {
+          "name": "Conecta el cable al puerto de salida de 2.4A o 3A",
+          "text": "Evita puertos lentos de 1A en baterías antiguas, ya que el marco podría parpadear o reiniciarse al reproducir videos cortos."
+        },
+        {
+          "name": "Ten en cuenta que sin Wi-Fi seguirá mostrando fotos locales",
+          "text": "Si se fue la luz en toda la cuadra, el router de casa estará apagado; los marcos Frameo seguirán pasando todas las fotos ya guardadas en su memoria de 32 GB."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Uso práctico también en eventos y mesas sin cables"
+    },
+    {
+      "type": "p",
+      "text": "Este mismo truco no solo sirve para emergencias eléctricas: es perfecto cuando quieres poner un marco digital en el centro de mesa de un almuerzo familiar en el jardín o en una fiesta donde no quieres cables atravesando el salón. Visita [Envíos Internacionales y Viajes](/envios-internacionales-y-viajes/) para descubrir más ideas portátiles."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "No uses cables dañados o demasiado finos: provocan caídas de voltaje con baterías portátiles.",
+        "Algunos power banks se apagan solos si detectan consumo muy bajo; los marcos de 10 pulgadas consumen suficiente (~1A) para mantenerlos activos.",
+        "Si conectas el router Wi-Fi a un mini UPS y el marco al power bank, seguirás recibiendo fotos nuevas incluso sin luz eléctrica."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Encuentra marcos con memoria local de 32 GB y entrada USB-C en las tarjetas de Amazon de esta página o pregúntale al Asesor IA."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Puedo dañar mi marco digital si lo conecto a un power bank?",
+      "a": "No, siempre que el marco trabaje a 5V por USB-C y utilices un power bank certificado. El marco solo tomará la corriente que necesita."
+    },
+    {
+      "q": "¿Funciona un power bank con marcos Aura Carver o Skylight?",
+      "a": "No de forma directa, ya que estos modelos suelen usar conectores de clavija DC dedicados en lugar de USB-C de 5V estándar."
+    },
+    {
+      "q": "¿Puedo dejar el power bank enchufado a la pared y al marco a la vez como un UPS?",
+      "a": "Solo si tu power bank soporta carga simultánea ('pass-through charging') sin cortar la salida cuando se va la luz; de lo contrario, el marco se reiniciará en cada corte."
+    }
+  ],
+  "related": [
+    "/solucion-de-problemas-wifi-y-apps/que-hacer-si-el-marco-digital-de-tus-padres-no-conecta-al-wifi/",
+    "/almacenamiento-nube-microsd-y-privacidad/cuantas-fotos-caben-en-16gb-32gb-y-64gb-en-un-marco-digital/",
+    "/envios-internacionales-y-viajes/diferencias-entre-marcos-con-enchufe-usb-c-vs-clavija-fija/",
+    "/envios-internacionales-y-viajes/como-llevar-fotos-en-microsd-en-la-cartera-si-visitas-sin-internet/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/como-usar-power-bank-con-marco-digital-usb-c-en-apagones.webp"
+}

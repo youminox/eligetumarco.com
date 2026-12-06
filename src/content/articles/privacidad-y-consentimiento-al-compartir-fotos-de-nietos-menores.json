@@ -1,0 +1,135 @@
+{
+  "slug": "privacidad-y-consentimiento-al-compartir-fotos-de-nietos-menores",
+  "pillar": "enviar-fotos-desde-el-celular-y-familia",
+  "path": "/enviar-fotos-desde-el-celular-y-familia/privacidad-y-consentimiento-al-compartir-fotos-de-nietos-menores/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "privacidad consentimiento fotos nietos menores marco",
+  "title": "Privacidad Infantil: Por Qué un Marco Digital Privado Supera a las Redes Sociales",
+  "seoTitle": "Privacidad Infantil: Por Qué un Marco Digital Privado Supera a las Redes Sociales | eligetumarco.com",
+  "metaDescription": "Por qué un marco digital Wi-Fi privado protege mejor la privacidad de tus hijos y nietos que Instagram o WhatsApp, y qué ajustes de seguridad revisar.",
+  "excerpt": "Guía para padres preocupados por la huella digital de sus hijos: cómo compartir fotos de los nietos con los abuelos en un entorno cerrado, privado y sin redes sociales.",
+  "quickAnswer": "Un **marco digital Wi‑Fi privado** (como Aura o Frameo) supera ampliamente a las redes sociales en **privacidad infantil** porque funciona en un **circuito cerrado por invitación**: las fotos no se indexan, no alimentan algoritmos públicos, no tienen comentarios abiertos de desconocidos y solo las ven los abuelos y familiares autorizados dentro de casa.",
+  "readingMinutes": 6,
+  "image": {
+    "prompt": "Editorial 35mm documentary photograph: Parents smiling safely as they send private newborn photos directly to grandparents' frame, warm natural daylight, authentic home details, photorealistic, zero text, zero letters, zero logos, zero watermarks.",
+    "alt": "Padres sonriendo tranquilos mientras envían fotos privadas de su bebé recién nacido al marco digital de los abuelos"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Cada vez más padres deciden no publicar fotos de sus hijos pequeños en Instagram, Facebook o estados públicos de WhatsApp para proteger su privacidad digital. Sin embargo, los abuelos siguen deseando ver crecer a sus nietos cada semana. Un marco digital resuelve esa tensión creando un álbum familiar privado en el salón de casa, complementando lo que explicamos sobre [capacidad y privacidad en el marco](/almacenamiento-nube-microsd-y-privacidad/cuantas-fotos-caben-en-16gb-32gb-y-64gb-en-un-marco-digital/) y [gestión de varios familiares](/enviar-fotos-desde-el-celular-y-familia/como-varios-familiares-pueden-enviar-fotos-al-mismo-marco-digital/)."
+    },
+    {
+      "type": "h2",
+      "text": "Marco digital privado vs. redes sociales y grupos de mensajería"
+    },
+    {
+      "type": "table",
+      "caption": "Comparativa de privacidad al compartir fotos de menores con la familia",
+      "headers": [
+        "Criterio de privacidad",
+        "Marco Digital Wi‑Fi (Aura / Frameo)",
+        "Redes Sociales (Instagram / FB)",
+        "Grupos de WhatsApp"
+      ],
+      "rows": [
+        [
+          "Acceso público o buscadores",
+          "Nulo (solo miembros invitados)",
+          "Alto riesgo si el perfil o álbum cambia",
+          "Limitado al grupo, pero fácil reenvío"
+        ],
+        [
+          "Control sobre quién entra",
+          "Aprobación o código temporal",
+          "Seguidores o amigos de amigos",
+          "Cualquier administrador del grupo"
+        ],
+        [
+          "Publicidad y perfilado",
+          "Sin anuncios en pantalla",
+          "Rastreo y anuncios constantes",
+          "Metadatos compartidos en plataforma"
+        ],
+        [
+          "Retirada remota de una foto",
+          "Inmediata desde tu app (en Aura)",
+          "Persiste si alguien hizo captura",
+          "Solo borrable por tiempo limitado"
+        ]
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Buenas prácticas para blindar la privacidad del marco familiar"
+    },
+    {
+      "type": "callout",
+      "variant": "tip",
+      "title": "Establece reglas claras con tíos y padrinos",
+      "text": "Al invitar a otros familiares al marco, pídeles amablemente que las fotos que compartan ahí se queden dentro del marco y no las suban a sus propias redes sociales."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Usa códigos de invitación temporales o privados",
+          "text": "No publiques el código de Frameo ni el enlace de Aura en grupos grandes; envíalo por mensaje directo únicamente a abuelos y familiares íntimos."
+        },
+        {
+          "name": "Activa el borrado o retirada a distancia si hace falta",
+          "text": "En ecosistemas como Aura puedes retirar una foto de la galería al instante desde tu celular si te das cuenta de que muestra un dato sensible (como el uniforme escolar)."
+        },
+        {
+          "name": "Desactiva funciones públicas o enlaces abiertos",
+          "text": "Revisa en los ajustes de la app que no haya enlaces compartidos de solo lectura activos para personas externas al hogar."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Nube cifrada vs. memoria local: qué prefieren los padres"
+    },
+    {
+      "type": "p",
+      "text": "Si buscas máxima tranquilidad porque prefieres que las fotos de tus hijos vivan físicamente dentro del marco de tus padres y no en servidores externos permanentes, un **Frameo con 32 GB internos** almacena las imágenes localmente tras la transferencia cifrada. Si valoras poder gestionar y retirar fotos de forma remota al instante desde cualquier país, **Aura** ofrece cifrado en la nube con acceso estrictamente privado. Consulta las opciones en Amazon en esta página."
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Evita fotos con ubicación o escudo escolar:** revisa el fondo antes de enviar fotos del primer día de colegio.",
+        "**Sin necesidad de redes para los abuelos:** tus padres ven a sus nietos a diario sin tener que abrir cuentas en Facebook ni recibir spam.",
+        "**Revisa la lista de miembros cada año:** elimina accesos antiguos si alguien cambió de teléfono o ya no forma parte del círculo cercano."
+      ]
+    },
+    {
+      "type": "cta",
+      "text": "Protege la privacidad de tus hijos mientras mantienes cerca a los abuelos: revisa los marcos seguros en Amazon o pregunta a nuestro Asesor IA."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Un marco digital Wi-Fi tiene cámara que pueda grabar a mis hijos o padres?",
+      "a": "No, los marcos digitales tradicionales como Aura Carver, Aura Mason, Frameo o Skylight no incorporan cámaras ni micrófonos activos de videollamada; son pantallas pasivas para mostrar fotos."
+    },
+    {
+      "q": "¿Pueden mis padres descargar o reenviar por error las fotos del marco a internet?",
+      "a": "En la gran mayoría de marcos (Aura, Frameo, Skylight), la pantalla del marco no tiene botones para publicar en redes sociales ni enviar por WhatsApp, lo que evita errores accidentales."
+    },
+    {
+      "q": "¿Dónde se guardan las fotos en Frameo frente a Aura?",
+      "a": "En Frameo las fotos viajan cifradas y se almacenan físicamente en la memoria interna del marco (32 GB). En Aura se almacenan de forma privada en sus servidores en la nube vinculados únicamente a tu marco."
+    }
+  ],
+  "related": [
+    "/almacenamiento-nube-microsd-y-privacidad/cuantas-fotos-caben-en-16gb-32gb-y-64gb-en-un-marco-digital/",
+    "/enviar-fotos-desde-el-celular-y-familia/como-varios-familiares-pueden-enviar-fotos-al-mismo-marco-digital/",
+    "/enviar-fotos-desde-el-celular-y-familia/administrar-multiples-marcos-padres-suegros-tios-desde-una-app/",
+    "/enviar-fotos-desde-el-celular-y-familia/automatizar-envio-de-fotos-con-atajos-de-siri-en-iphone/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06",
+  "imageUrl": "/img/articulos/privacidad-y-consentimiento-al-compartir-fotos-de-nietos-menores.webp"
+}
