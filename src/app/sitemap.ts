@@ -14,6 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
   const fixed = [
     { path: "/", p: 1, f: "weekly" as const },
+    { path: "/carlos-eden-lingan-borja/", p: 0.7, f: "monthly" as const, lastmod: new Date("2026-12-23") },
     { path: "/sobre-nosotros/", p: 0.6, f: "yearly" as const },
     { path: "/contacto/", p: 0.5, f: "yearly" as const },
     { path: "/divulgacion-de-afiliados/", p: 0.4, f: "yearly" as const },
@@ -23,7 +24,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/politica-de-cookies/", p: 0.3, f: "yearly" as const },
   ].map((r) => ({
     url: `${SITE_URL}${r.path}`,
-    lastModified: now,
+    lastModified: "lastmod" in r && r.lastmod ? r.lastmod : now,
     changeFrequency: r.f,
     priority: r.p,
   }));

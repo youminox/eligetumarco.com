@@ -2,7 +2,6 @@ import Link from "next/link";
 import {
   getCategories,
   getArticlesIn,
-  LEGAL_OWNER,
   LEGAL_LOCATION,
   LEGAL_EMAIL,
   FRAME_DISCLAIMER,
@@ -44,15 +43,22 @@ export default function Footer() {
               Para Padres y Abuelos
             </Link>
           </div>
-          <div className="mt-6 rounded-2xl border border-white/10 bg-white/[0.04] p-4 text-xs text-white/70">
-            <p className="font-bold text-white">Titular y Contacto Oficial:</p>
+          <div className="mt-6 rounded-2xl border border-white/10 bg-white/[0.04] p-4 text-xs text-white/75">
+            <p className="font-bold text-white">Titularidad y Contacto Oficial:</p>
             <p className="mt-1">
-              <strong>{LEGAL_OWNER}</strong> · Domiciliado en {LEGAL_LOCATION}
+              Esta web es Propiedad de{" "}
+              <Link
+                href="/carlos-eden-lingan-borja/"
+                className="font-semibold text-fxlime underline decoration-fxlime/50 underline-offset-4 hover:text-white"
+              >
+                CARLOS EDEN LINGAN BORJA
+              </Link>
+              .
             </p>
-            <p className="mt-0.5">
-              Email:{" "}
+            <p className="mt-1 text-white/65">
+              Domiciliado en {LEGAL_LOCATION} · Email:{" "}
               <a
-                href={`mailto:${LEGAL_EMAIL}`}
+                href="mailto:info@charlielingan.com"
                 className="text-fxlime hover:underline"
               >
                 {LEGAL_EMAIL}
@@ -92,8 +98,7 @@ export default function Footer() {
         <div className="rounded-2xl border border-white/10 bg-white/[0.04] p-5 text-xs leading-relaxed text-white/65">
           <p>
             <strong className="text-white/90">
-              Titular legal: {LEGAL_OWNER}, domiciliado en {LEGAL_LOCATION} ·
-              Contacto: {LEGAL_EMAIL}.
+              Nota editorial independiente:
             </strong>{" "}
             EligeTuMarco.com es una guía editorial independiente en español para
             elegir marcos digitales con Wi‑Fi para padres y abuelos a distancia.
@@ -115,10 +120,18 @@ export default function Footer() {
       <div className="mt-8 border-t border-white/10">
         <div className="wrap flex flex-col gap-3 py-6 text-xs text-white/55 md:flex-row md:items-center md:justify-between">
           <p>
-            © 2026 eligetumarco.com · {LEGAL_OWNER} ({LEGAL_LOCATION}) ·{" "}
-            {LEGAL_EMAIL}
+            © 2026 eligetumarco.com ({LEGAL_LOCATION}) ·{" "}
+            <a
+              href="mailto:info@charlielingan.com"
+              className="text-white/75 hover:text-fxlime"
+            >
+              {LEGAL_EMAIL}
+            </a>
           </p>
           <nav className="flex flex-wrap gap-x-5 gap-y-2" aria-label="Legal">
+            <Link href="/carlos-eden-lingan-borja/" className="hover:text-white">
+              Titularidad
+            </Link>
             <Link href="/sobre-nosotros/" className="hover:text-white">
               Sobre nosotros
             </Link>
