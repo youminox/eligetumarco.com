@@ -11,6 +11,7 @@ import {
 import EligeTuMarcoChatWidget from "@/components/EligeTuMarcoChatWidget";
 import SmoothScroll from "@/components/SmoothScroll";
 import { JsonLd } from "@/components/Breadcrumbs";
+import AmazonClickTracker from "./AmazonClickTracker";
 
 const outfit = Outfit({
   subsets: ["latin"],
@@ -112,6 +113,7 @@ export default function RootLayout({
         {children}
         <EligeTuMarcoChatWidget />
         <SmoothScroll />
+              <AmazonClickTracker />
       </body>
     </html>
   );
