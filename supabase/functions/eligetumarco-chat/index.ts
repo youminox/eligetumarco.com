@@ -19,6 +19,7 @@ const SITE = "https://eligetumarco.com";
 const ALLOWED_MODELS = ["gpt-4o-mini", "gpt-4o"];
 const AMAZON_TAG_US = "eligetumarco-20";
 const AMAZON_TAG_ES = "eligetumarco-21";
+const AMAZON_ENRICH_TIMEOUT_MS = 2200;
 
 export interface ArticleRow {
   slug: string;
@@ -42,109 +43,360 @@ export interface ArticleCard {
   excerpt: string;
 }
 
+interface CuratedAmazonProduct {
+  id: string;
+  badge: string;
+  title: string;
+  subtitle: string;
+  asinES?: string;
+  queryES: string;
+  urlUS: string;
+  urlES: string;
+}
+
 export interface AmazonProductCard {
   id: string;
   badge: string;
   title: string;
   subtitle: string;
-  rating: string;
-  reviewsCount: string;
   urlUS: string;
   urlES: string;
+  asin?: string | null;
+  image?: string | null;
+  priceDisplay?: string | null;
+  listPriceDisplay?: string | null;
+  savingsPercentage?: number | null;
+  inStock?: boolean;
+  isOutOfStock?: boolean;
+  fetchedAt?: string | null;
+  live?: boolean;
+  region?: "ES" | "US";
 }
 
-const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
+interface CreatorsItem {
+  asin?: string | null;
+  detail_page_url?: string | null;
+  image_large_url?: string | null;
+  image_medium_url?: string | null;
+  price_display?: string | null;
+  list_price_display?: string | null;
+  savings_percentage?: number | null;
+  availability_type?: string | null;
+  in_stock?: boolean;
+  is_out_of_stock?: boolean;
+  fetched_at?: string | null;
+}
+
+const AMAZON_PRODUCTS: Record<string, CuratedAmazonProduct> = {
   "aura-carver-10-wifi": {
     id: "aura-carver-10-wifi",
     badge: "🏆 #1 El Más Fácil para Padres y Abuelos · Nube Ilimitada Gratis",
-    title: "Aura Carver 10.1\" HD Wi‑Fi Digital Picture Frame — Preconfiguración de Regalo sin Abrir la Caja y Nube Ilimitada",
+    title:
+      "Aura Carver 10.1\" HD Wi‑Fi Digital Picture Frame — Preconfiguración de Regalo sin Abrir la Caja y Nube Ilimitada",
     subtitle:
       "Pantalla IPS antirreflejos de 10.1\" con Smart Pairing (muestra 2 fotos verticales juntas), almacenamiento en la nube ilimitado gratis y envío desde el celular de toda la familia.",
+    queryES: "Aura Carver 10.1 marco de fotos digital WiFi almacenamiento ilimitado",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Aura Carver 10.1 WiFi Digital Picture Frame Free Unlimited Cloud Storage")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Aura Carver 10.1 marco de fotos digital WiFi almacenamiento ilimitado")}&tag=${AMAZON_TAG_ES}`,
   },
   "aura-mason-9-2k": {
     id: "aura-mason-9-2k",
     badge: "📐 Mejor Pantalla 2K Formato 4:3 (Rotación Vertical y Horizontal)",
-    title: "Aura Mason 9\" 2K Full HD+ Wi‑Fi Digital Photo Frame — Proporción 4:3 Exacta a las Fotos del Celular (iPhone y Android)",
+    title:
+      "Aura Mason 9\" 2K Full HD+ Wi‑Fi Digital Photo Frame — Proporción 4:3 Exacta a las Fotos del Celular (iPhone y Android)",
     subtitle:
       "Resolución ultra nítida 2K (1600×1200) en formato 4:3 que evita barras negras, gira automáticamente en vertical u horizontal y se preconfigura a distancia.",
+    queryES: "Aura Mason marco digital WiFi 2K rotacion automatica",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Aura Mason 9 inch 2K WiFi Digital Picture Frame Free Standing")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Aura Mason marco digital WiFi 2K rotacion automatica")}&tag=${AMAZON_TAG_ES}`,
   },
   "frameo-akimart-10-32gb": {
     id: "frameo-akimart-10-32gb",
     badge: "💾 #1 Calidad-Precio con 32 GB Internos + MicroSD (Funciona con y sin Wi‑Fi)",
-    title: "Frameo 10.1\" Wi‑Fi Digital Picture Frame IPS Touch Screen (32 GB de Memoria Interna + Ranura MicroSD)",
+    title:
+      "Frameo 10.1\" Wi‑Fi Digital Picture Frame IPS Touch Screen (32 GB de Memoria Interna + Ranura MicroSD)",
     subtitle:
       "Ideal cuando tus padres o abuelos tienen Wi‑Fi inestable: guarda hasta 80.000 fotos en sus 32 GB internos y recibe fotos/videos gratis con la App Frameo.",
+    queryES: "Frameo 10.1 pulgadas marco digital WiFi 32GB pantalla tactil IPS",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Frameo 10.1 Inch WiFi Digital Picture Frame 32GB IPS Touch Screen Auto Rotate")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Frameo 10.1 pulgadas marco digital WiFi 32GB pantalla tactil IPS")}&tag=${AMAZON_TAG_ES}`,
   },
   "skylight-frame-10-touch": {
     id: "skylight-frame-10-touch",
     badge: "✉️ El Mejor para Enviar Fotos por Correo Electrónico sin Instalar Apps",
-    title: "Skylight Frame 10\" Wi‑Fi Touch Digital Photo Frame — Envío Directo de Fotos por Email en Segundos",
+    title:
+      "Skylight Frame 10\" Wi‑Fi Touch Digital Photo Frame — Envío Directo de Fotos por Email en Segundos",
     subtitle:
       "Cada marco tiene su propio correo (@ourskylight.com) para que tíos, primos y familiares envíen fotos desde cualquier celular o PC sin descargar aplicaciones.",
+    queryES: "Skylight Frame 10 pulgadas marco de fotos digital WiFi email",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Skylight Frame 10 Inch WiFi Digital Picture Frame Email Photos Touch Screen")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Skylight Frame 10 pulgadas marco de fotos digital WiFi email")}&tag=${AMAZON_TAG_ES}`,
   },
   "frameo-15-6-fhd-large": {
     id: "frameo-15-6-fhd-large",
     badge: "👵 Mejor Pantalla Grande 15.6\" Full HD para Abuelos con Baja Visión y Pared",
-    title: "Frameo 15.6\" Large Full HD (1920×1080) Wi‑Fi Digital Photo Frame — 32 GB Internos, Mesa o Pared",
+    title:
+      "Frameo 15.6\" Large Full HD (1920×1080) Wi‑Fi Digital Photo Frame — 32 GB Internos, Mesa o Pared",
     subtitle:
       "Pantalla gigante Full HD que permite a padres y abuelos ver cada rostro con claridad desde el sofá sin acercarse, con montaje VESA/pared y App Frameo gratuita.",
+    queryES: "Frameo 15.6 pulgadas marco digital WiFi Full HD 1920x1080 32GB pared",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Frameo 15.6 Inch Large WiFi Digital Picture Frame 1920x1080 FHD IPS Touch Screen 32GB")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Frameo 15.6 pulgadas marco digital WiFi Full HD 1920x1080 32GB pared")}&tag=${AMAZON_TAG_ES}`,
   },
   "aura-walden-15-wall": {
     id: "aura-walden-15-wall",
     badge: "🖼️ Mejor Marco de Pared 15\" Gama Alta con Acabado Mate Antirreflejos",
-    title: "Aura Walden 15\" Anti-Glare Mat Wi‑Fi Digital Frame — Formato 4:3 de Galería con Paspartú Texturizado",
+    title:
+      "Aura Walden 15\" Anti-Glare Mat Wi‑Fi Digital Frame — Formato 4:3 de Galería con Paspartú Texturizado",
     subtitle:
       "Parece un cuadro impreso real gracias a su cristal mate sin reflejos y paspartú interior; incluye nube ilimitada gratis y kit para colgar en pared o poner en mesa.",
+    queryES: "Aura Walden 15 pulgadas marco de fotos digital WiFi pared mate",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Aura Walden 15 Inch WiFi Digital Picture Frame Anti Glare Mat Wall Mount")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Aura Walden 15 pulgadas marco de fotos digital WiFi pared mate")}&tag=${AMAZON_TAG_ES}`,
   },
   "nixplay-10-touch-wifi": {
     id: "nixplay-10-touch-wifi",
     badge: "📱 Excelente para Álbumes Familiares Compartidos y Sensor Inteligente",
-    title: "Nixplay 10.1\" Smart Digital Picture Frame Wi‑Fi Touch — Preconfiguración de Regalo, App iOS/Android y Email",
+    title:
+      "Nixplay 10.1\" Smart Digital Picture Frame Wi‑Fi Touch — Preconfiguración de Regalo, App iOS/Android y Email",
     subtitle:
       "Permite crear listas de reproducción compartidas entre hermanos y nietos, preconfigurar el regalo en la app y encenderse automáticamente al detectar presencia.",
+    queryES: "Nixplay 10.1 pulgadas marco digital de fotos WiFi pantalla tactil",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Nixplay 10.1 Inch Touch Screen Digital Picture Frame WiFi Share Photos via App Email")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Nixplay 10.1 pulgadas marco digital de fotos WiFi pantalla tactil")}&tag=${AMAZON_TAG_ES}`,
   },
   "dragon-touch-classic-10": {
     id: "dragon-touch-classic-10",
     badge: "💵 Mejor Marco Económico con 16/32 GB, MicroSD y USB",
-    title: "Dragon Touch Classic 10 / Arzopa 10.1\" Wi‑Fi Digital Frame — Pantalla Táctil HD, Memoria Interna y Efecto Madera",
+    title:
+      "Dragon Touch Classic 10 / Arzopa 10.1\" Wi‑Fi Digital Frame — Pantalla Táctil HD, Memoria Interna y Efecto Madera",
     subtitle:
       "Opción accesible con estética cálida de portarretrato tradicional: admite envío por App, correo electrónico, tarjeta MicroSD y memoria USB sin cuotas mensuales.",
+    queryES: "Dragon Touch Classic 10 marco de fotos digital WiFi tactil",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Dragon Touch Classic 10 Digital Picture Frame WiFi IPS Touch Screen")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Dragon Touch Classic 10 marco de fotos digital WiFi tactil")}&tag=${AMAZON_TAG_ES}`,
   },
   "echo-show-8-10-photos": {
     id: "echo-show-8-10-photos",
     badge: "📞 Mejor 2-en-1: Marco Digital con Amazon Photos + Videollamadas a Abuelos",
-    title: "Amazon Echo Show 8 / Echo Show 15 — Marco de Fotos con Amazon Photos, Alexa en Español y Videollamadas Drop In",
+    title:
+      "Amazon Echo Show 8 / Echo Show 15 — Marco de Fotos con Amazon Photos, Alexa en Español y Videollamadas Drop In",
     subtitle:
       "Convierte la pantalla en un marco digital continuo con el álbum familiar de Amazon Photos y permite llamar en video a tus padres o abuelos sin que tengan que pulsar nada.",
+    queryES: "Amazon Echo Show 8 pantalla inteligente con Alexa y marco de fotos",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Amazon Echo Show 8 Smart Display with Alexa and Amazon Photos Digital Frame")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Amazon Echo Show 8 pantalla inteligente con Alexa y marco de fotos")}&tag=${AMAZON_TAG_ES}`,
   },
   "sandisk-microsd-cable-kit": {
     id: "sandisk-microsd-cable-kit",
-    badge: "🔌 Accesorio Imprescindible: MicroSD 64/128 GB +Respaldo Local de Fotos",
-    title: "Tarjeta MicroSD SanDisk Ultra 64 GB / 128 GB Clase 10 A1 + Adaptador SD para Marcos Digitales Frameo y Kodak",
+    badge: "🔌 Accesorio Imprescindible: MicroSD 64/128 GB + Respaldo Local de Fotos",
+    title:
+      "Tarjeta MicroSD SanDisk Ultra 64 GB / 128 GB Clase 10 A1 + Adaptador SD para Marcos Digitales Frameo y Kodak",
     subtitle:
       "Ideal para pre-cargar miles de fotos antiguas escaneadas y videos familiares antes de entregar el marco a tus abuelos o ampliar la memoria de cualquier marco Frameo.",
+    queryES: "SanDisk Ultra 64GB tarjeta microSDXC con adaptador para marco digital",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("SanDisk 64GB Ultra microSDXC UHS-I Memory Card with Adapter for Digital Photo Frame")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("SanDisk Ultra 64GB tarjeta microSDXC con adaptador para marco digital")}&tag=${AMAZON_TAG_ES}`,
   },
 };
+
+function applyEsTag(rawUrl: string | null | undefined, fallback: string): string {
+  if (!rawUrl) return fallback;
+  try {
+    const parsed = new URL(rawUrl);
+    parsed.searchParams.set("tag", AMAZON_TAG_ES);
+    return parsed.toString();
+  } catch {
+    return fallback;
+  }
+}
+
+function deriveStockFlags(item: CreatorsItem): {
+  inStock: boolean;
+  isOutOfStock: boolean;
+} {
+  if (typeof item.in_stock === "boolean" && typeof item.is_out_of_stock === "boolean") {
+    return { inStock: item.in_stock, isOutOfStock: item.is_out_of_stock };
+  }
+  const avail = String(item.availability_type || "").toUpperCase();
+  const isOut =
+    avail === "OUT_OF_STOCK" ||
+    avail === "UNAVAILABLE" ||
+    avail === "PREORDER_UNAVAILABLE";
+  const inStock =
+    !isOut &&
+    (avail === "IN_STOCK" ||
+      avail === "IN_STOCK_SCARCE" ||
+      Boolean(item.price_display));
+  return { inStock, isOutOfStock: isOut };
+}
+
+function toBaseCard(
+  p: CuratedAmazonProduct,
+  region: "ES" | "US"
+): AmazonProductCard {
+  return {
+    id: p.id,
+    badge: p.badge,
+    title: p.title,
+    subtitle: p.subtitle,
+    urlUS: p.urlUS,
+    urlES: p.urlES,
+    live: false,
+    region,
+  };
+}
+
+function applyCreatorsItemToCard(
+  base: CuratedAmazonProduct,
+  item: CreatorsItem
+): AmazonProductCard {
+  const { inStock, isOutOfStock } = deriveStockFlags(item);
+  const image = item.image_large_url || item.image_medium_url || null;
+  const priceDisplay = item.price_display || null;
+  const live = Boolean(priceDisplay || image);
+
+  return {
+    id: base.id,
+    badge: base.badge,
+    title: base.title,
+    subtitle: base.subtitle,
+    urlUS: base.urlUS,
+    urlES: applyEsTag(item.detail_page_url, base.urlES),
+    asin: item.asin || base.asinES || null,
+    image,
+    priceDisplay,
+    listPriceDisplay: item.list_price_display || null,
+    savingsPercentage:
+      typeof item.savings_percentage === "number"
+        ? item.savings_percentage
+        : null,
+    inStock,
+    isOutOfStock,
+    fetchedAt: item.fetched_at || null,
+    live,
+    region: "ES",
+  };
+}
+
+function pickBestCreatorsItem(items: CreatorsItem[]): CreatorsItem | null {
+  if (!Array.isArray(items) || items.length === 0) return null;
+  const withStockAndPrice = items.find((it) => {
+    const f = deriveStockFlags(it);
+    return f.inStock && Boolean(it.price_display);
+  });
+  if (withStockAndPrice) return withStockAndPrice;
+  const withStock = items.find((it) => deriveStockFlags(it).inStock);
+  if (withStock) return withStock;
+  return items[0] || null;
+}
+
+async function enrichProductForES(
+  curated: CuratedAmazonProduct
+): Promise<AmazonProductCard> {
+  const fallback = toBaseCard(curated, "ES");
+  const nowIso = new Date().toISOString();
+
+  try {
+    // 1. Check amazon_products_cache if ASIN is configured
+    if (curated.asinES) {
+      const { data: prodRow } = await supabase
+        .from("amazon_products_cache")
+        .select(
+          "asin,detail_page_url,image_large_url,image_medium_url,price_display,list_price_display,savings_percentage,availability_type,fetched_at"
+        )
+        .eq("country", "ES")
+        .eq("partner_tag", AMAZON_TAG_ES)
+        .eq("asin", curated.asinES.toUpperCase())
+        .gt("expires_at", nowIso)
+        .maybeSingle();
+
+      if (prodRow) {
+        return applyCreatorsItemToCard(curated, prodRow as CreatorsItem);
+      }
+    }
+
+    // 2. Check amazon_search_cache for queryES
+    const cleanKeywords = curated.queryES.trim().slice(0, 140);
+    const queryKey = `all:${cleanKeywords.toLowerCase()}`;
+    const { data: searchRow } = await supabase
+      .from("amazon_search_cache")
+      .select("items")
+      .eq("country", "ES")
+      .eq("partner_tag", AMAZON_TAG_ES)
+      .eq("query_key", queryKey)
+      .gt("expires_at", nowIso)
+      .maybeSingle();
+
+    if (searchRow && Array.isArray(searchRow.items) && searchRow.items.length > 0) {
+      const best = pickBestCreatorsItem(searchRow.items as CreatorsItem[]);
+      if (best) return applyCreatorsItemToCard(curated, best);
+    }
+
+    // 3. Live call to amazon-products (action: "search", country: "ES", timeout 2200ms)
+    if (!SUPABASE_URL) return fallback;
+    const controller = new AbortController();
+    const timeoutId = setTimeout(
+      () => controller.abort(),
+      AMAZON_ENRICH_TIMEOUT_MS
+    );
+
+    try {
+      const res = await fetch(`${SUPABASE_URL}/functions/v1/amazon-products`, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          ...(SUPABASE_SERVICE_ROLE_KEY
+            ? { Authorization: `Bearer ${SUPABASE_SERVICE_ROLE_KEY}` }
+            : {}),
+        },
+        body: JSON.stringify({
+          action: "search",
+          country: "ES",
+          partner_tag: AMAZON_TAG_ES,
+          keywords: cleanKeywords,
+          limit: 3,
+        }),
+        signal: controller.signal,
+      });
+
+      if (!res.ok) return fallback;
+      const data = await res.json().catch(() => null);
+      const results = Array.isArray(data?.results)
+        ? (data.results as CreatorsItem[])
+        : [];
+      const best = pickBestCreatorsItem(results);
+      if (best) {
+        return applyCreatorsItemToCard(curated, best);
+      }
+      return fallback;
+    } finally {
+      clearTimeout(timeoutId);
+    }
+  } catch {
+    return fallback;
+  }
+}
+
+async function resolveRecommendedProducts(
+  productIds: string[],
+  region: "ES" | "US"
+): Promise<AmazonProductCard[]> {
+  const curatedList = productIds
+    .map((id) => AMAZON_PRODUCTS[id])
+    .filter((p): p is CuratedAmazonProduct => Boolean(p));
+
+  const finalCurated =
+    curatedList.length > 0
+      ? curatedList
+      : [AMAZON_PRODUCTS["aura-carver-10-wifi"]];
+
+  if (region !== "ES") {
+    return finalCurated.map((p) => toBaseCard(p, "US"));
+  }
+
+  return await Promise.all(finalCurated.map((p) => enrichProductForES(p)));
+}
 
 function calculateCostUsd(
   model: string,
@@ -476,7 +728,7 @@ Deno.serve(async (req: Request) => {
     const visitorId = String(
       body.visitor_id || "etm-" + crypto.randomUUID().slice(0, 8)
     ).slice(0, 80);
-    const region = body.region === "ES" ? "ES" : "US";
+    const region: "ES" | "US" = body.region === "ES" ? "ES" : "US";
     const storeName = region === "ES" ? "Amazon.es" : "Amazon.com";
     const pageUrl = String(body.page_url || SITE + "/").slice(0, 500);
     const userAgent = String(
@@ -568,6 +820,7 @@ Tu doble misión es:
 2. AYUDAR ACTIVAMENTE A QUE COMPREN EL MARCO DIGITAL EN AMAZON (${storeName}):
    - Recomienda siempre 1 o 2 marcos exactos de nuestro CATÁLOGO AMAZON OFICIAL de abajo.
    - Incluye en tu texto un enlace Markdown directo al producto en ${storeName} usando su URL_${region} exacta y añade entre 1 y 2 IDs en "recommended_product_ids".
+   - No inventes precios concretos en texto libre: invita a consultar la tarjeta actualizada o el enlace en ${storeName}.
 
 CATÁLOGO AMAZON OFICIAL (${storeName}):
 ${amazonCatalogPrompt}
@@ -646,9 +899,9 @@ Responde ÚNICAMENTE con un objeto JSON válido con estas 4 llaves exactas:
     const productIds: string[] = Array.isArray(parsed.recommended_product_ids)
       ? parsed.recommended_product_ids.slice(0, 2)
       : ["aura-carver-10-wifi"];
-    const recommendedProducts: AmazonProductCard[] = productIds
-      .map((id) => AMAZON_PRODUCTS[id])
-      .filter((p): p is AmazonProductCard => Boolean(p));
+
+    const recommendedProducts: AmazonProductCard[] =
+      await resolveRecommendedProducts(productIds, region);
 
     const suggestedOptions: string[] = Array.isArray(parsed.suggested_options)
       ? parsed.suggested_options
@@ -676,6 +929,7 @@ Responde ÚNICAMENTE con un objeto JSON válido con estas 4 llaves exactas:
         role: "assistant",
         content: replyText,
         recommended_articles: recommendedArticles,
+        recommended_products: recommendedProducts,
         suggested_options: suggestedOptions,
         model: activeModel,
         prompt_tokens: promptTokens,

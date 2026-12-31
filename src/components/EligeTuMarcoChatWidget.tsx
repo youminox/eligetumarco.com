@@ -40,6 +40,16 @@ export interface ChatAmazonProductCard {
   subtitle: string;
   urlUS: string;
   urlES: string;
+  asin?: string | null;
+  image?: string | null;
+  priceDisplay?: string | null;
+  listPriceDisplay?: string | null;
+  savingsPercentage?: number | null;
+  inStock?: boolean;
+  isOutOfStock?: boolean;
+  fetchedAt?: string | null;
+  live?: boolean;
+  region?: AmazonStoreRegion;
 }
 
 interface ChatMessage {
@@ -485,15 +495,78 @@ export default function EligeTuMarcoChatWidget() {
                     <div className="space-y-2 pl-1">
                       {m.recommendedProducts.map((prod) => {
                         const prodUrl = region === "ES" ? prod.urlES : prod.urlUS;
+                        const showEsLive =
+                          region === "ES" &&
+                          Boolean(prod.live) &&
+                          Boolean(prod.priceDisplay);
+                        const showListPrice =
+                          showEsLive &&
+                          Boolean(prod.listPriceDisplay) &&
+                          prod.listPriceDisplay !== prod.priceDisplay;
+                        const showDiscount =
+                          showEsLive &&
+                          typeof prod.savingsPercentage === "number" &&
+                          prod.savingsPercentage > 0;
                         return (
                           <div
                             key={prod.id}
                             className="rounded-2xl border border-[#E7DFD3] bg-white p-3 shadow-sm"
                           >
-                            <p className="mt-1 font-display text-xs font-extrabold text-slate-900 leading-snug">
-                              {prod.title}
-                            </p>
-                            <p className="mt-0.5 text-[11px] text-slate-600 line-clamp-2">
+                            <div className="flex items-start gap-2.5">
+                              {prod.image && (
+                                <div className="h-16 w-16 shrink-0 overflow-hidden rounded-xl border border-slate-200 bg-white p-1.5 flex items-center justify-center">
+                                  <img
+                                    src={prod.image}
+                                    alt={prod.title}
+                                    loading="lazy"
+                                    onError={(e) => {
+                                      const parent = e.currentTarget.parentElement;
+                                      if (parent) parent.style.display = "none";
+                                    }}
+                                    className="h-full w-full object-contain"
+                                  />
+                                </div>
+                              )}
+                              <div className="min-w-0 flex-1">
+                                {prod.badge && (
+                                  <span className="inline-block rounded-full bg-amber-100 px-2 py-0.5 text-[10px] font-extrabold text-amber-950 leading-tight">
+                                    {prod.badge}
+                                  </span>
+                                )}
+                                <p className="mt-1 font-display text-xs font-extrabold text-slate-900 leading-snug">
+                                  {prod.title}
+                                </p>
+                                {showEsLive && (
+                                  <div className="mt-1.5 flex flex-wrap items-center gap-1.5">
+                                    <span className="font-display text-sm font-extrabold text-[#9A3412]">
+                                      {prod.priceDisplay}
+                                    </span>
+                                    {showListPrice && (
+                                      <span className="text-[10px] text-slate-400 line-through">
+                                        {prod.listPriceDisplay}
+                                      </span>
+                                    )}
+                                    {showDiscount && (
+                                      <span className="rounded-full bg-emerald-600 px-1.5 py-0.5 text-[10px] font-extrabold text-white">
+                                        -{prod.savingsPercentage}%
+                                      </span>
+                                    )}
+                                    {prod.isOutOfStock ? (
+                                      <span className="rounded-full bg-amber-100 px-1.5 py-0.5 text-[10px] font-bold text-amber-900">
+                                        ⚠️ Sin stock
+                                      </span>
+                                    ) : (
+                                      prod.inStock && (
+                                        <span className="rounded-full bg-emerald-50 border border-emerald-200 px-1.5 py-0.5 text-[10px] font-bold text-emerald-800">
+                                          ✓ En stock
+                                        </span>
+                                      )
+                                    )}
+                                  </div>
+                                )}
+                              </div>
+                            </div>
+                            <p className="mt-1.5 text-[11px] text-slate-600 line-clamp-2">
                               {prod.subtitle}
                             </p>
                             <a
@@ -503,7 +576,7 @@ export default function EligeTuMarcoChatWidget() {
                               onClick={() =>
                                 trackClick("chat-product-card", {
                                   session_id: sessionId,
-                                  article_slug: prod.id,
+                                  article_slug: prod.asin || prod.id,
                                   article_title: prod.title,
                                   category: "amazon",
                                   target_url: prodUrl,
@@ -511,7 +584,12 @@ export default function EligeTuMarcoChatWidget() {
                               }
                               className="mt-2 flex w-full items-center justify-center gap-1.5 rounded-xl bg-[#C2410C] px-3 py-2 text-xs font-extrabold text-white hover:bg-[#9A3412] transition"
                             >
-                              <span>🖼️ Ver precio hoy en {storeName}</span>
+                              <span>
+                                🖼️{" "}
+                                {showEsLive
+                                  ? `Ver en ${storeName} (${prod.priceDisplay})`
+                                  : `Ver precio hoy en ${storeName}`}
+                              </span>
                               <span>↗</span>
                             </a>
                           </div>
