@@ -83,7 +83,7 @@ export default function EligeTuMarcoChatWidget() {
   const [messages, setMessages] = useState<ChatMessage[]>([]);
   const [input, setInput] = useState("");
   const [isLoading, setIsLoading] = useState(false);
-  const [region, setRegion] = useState<AmazonStoreRegion>("US");
+  const [region, setRegion] = useState<AmazonStoreRegion>("ES");
 
   const messagesEndRef = useRef<HTMLDivElement>(null);
   const pendingPromptRef = useRef<string | null>(null);

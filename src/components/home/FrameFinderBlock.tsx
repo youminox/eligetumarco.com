@@ -36,7 +36,7 @@ export default function FrameFinderBlock({
 }) {
   const [k, setK] = useState(options[0].key);
   const [familyMembersCount, setFamilyMembersCount] = useState(6);
-  const [region, setRegion] = useState<AmazonStoreRegion>("US");
+  const [region, setRegion] = useState<AmazonStoreRegion>("ES");
 
   useEffect(() => {
     setRegion(detectUserAmazonRegion());
